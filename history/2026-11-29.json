@@ -152,14 +152,14 @@
   "revenue": 4574750
  },
  "unpaid": {
-  "checked_at": "21:05 ngày 29/11/2026",
+  "checked_at": "21:24 ngày 29/11/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 10,
-     "total": 472500
+     "total": 553500
     },
     {
      "channel": "Mang đi",
@@ -178,10 +178,10 @@
     }
    ],
    "count": 10,
-   "total": 472500
+   "total": 553500
   }
  },
- "updated_label": "Live 21:05 ngày 29/11/2026",
+ "updated_label": "Live 21:24 ngày 29/11/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
