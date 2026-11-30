@@ -6,7 +6,7 @@
   "revenue": 4208000
  },
  "ca2": {
-  "closed": false,
+  "closed": true,
   "invoices": 19,
   "items": 69,
   "revenue": 2201500
@@ -152,7 +152,7 @@
   "revenue": 6409500
  },
  "unpaid": {
-  "checked_at": "06:33 ngày 30/11/2026",
+  "checked_at": "07:19 ngày 30/11/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -181,7 +181,7 @@
   },
   "orders": []
  },
- "updated_label": "Live 06:33 ngày 30/11/2026",
+ "updated_label": "Chốt ngày 07:23 ngày 30/11/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
