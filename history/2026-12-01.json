@@ -40,17 +40,17 @@
   "revenue": 389250
  },
  "unpaid": {
-  "checked_at": "14:58 ngày 01/12/2026",
-  "count": 0,
-  "total": 0,
+  "checked_at": "15:04 ngày 01/12/2026",
+  "count": 8,
+  "total": 396250,
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 8,
+   "total": 396250,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 8,
+     "total": 396250
     },
     {
      "channel": "Mang đi",
@@ -71,7 +71,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét Sapo 14:53-14:58 ngày 01/12/2026: ngày vận hành 01/12 không đổi 389.250đ/8 HĐ/14 món (Ca 1); chưa thanh toán không đổi 0 đơn/0đ; tháng 12 389.250đ/8 HĐ",
+ "updated_label": "Quét Sapo 15:02-15:05 ngày 01/12/2026: ngày vận hành 01/12 không đổi 389.250đ/8 HĐ/14 món (Ca 1); chưa thanh toán TĂNG 0 đơn/0đ → 8 đơn/396.250đ (Tại bàn); tháng 12 389.250đ/8 HĐ",
  "views": {
   "ca1": [],
   "ca_ngay": []
