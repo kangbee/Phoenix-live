@@ -40,7 +40,7 @@
     "revenue": 666000
   },
   "unpaid": {
-    "checked_at": "15:46 ngày 01/12/2026",
+    "checked_at": "15:51 ngày 01/12/2026",
     "count": 5,
     "total": 250000,
     "unfinished": {
@@ -71,7 +71,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét Sapo 15:45-15:47 ngày 01/12/2026: ngày vận hành 01/12 tăng 449.250đ/10 HĐ/16 món → 666.000đ/12 HĐ/21 món (Ca 1, +2 HĐ mới #2400004498 lúc 15:44, 76.000đ và #2400004499 lúc 15:45, 140.750đ); chưa thanh toán giảm 7 đơn/346.250đ → 5 đơn/250.000đ (Tại bàn); tháng 12 666.000đ/12 HĐ",
+  "updated_label": "Quét Sapo 15:50-15:51 ngày 01/12/2026: ngày vận hành 01/12 không đổi 666.000đ/12 HĐ/21 món (Ca 1); chưa thanh toán không đổi 5 đơn/250.000đ (Tại bàn); tháng 12 666.000đ/12 HĐ",
   "views": {
     "ca1": [],
     "ca_ngay": []
