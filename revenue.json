@@ -35,16 +35,16 @@
     "revenue": 0
   },
   "unpaid": {
-    "checked_at": "08:26 ngày 01/12/2026",
-    "count": 1,
+    "checked_at": "08:41 ngày 01/12/2026",
+    "count": 0,
     "total": 0,
     "unfinished": {
-      "count": 1,
+      "count": 0,
       "total": 0,
       "channels": [
         {
           "channel": "Tại bàn",
-          "count": 1,
+          "count": 0,
           "total": 0
         },
         {
@@ -66,7 +66,7 @@
     },
     "orders": []
   },
-  "updated_label": "08:26 ngày 01/12/2026",
+  "updated_label": "08:41 ngày 01/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
