@@ -35,17 +35,17 @@
   "revenue": 0
  },
  "unpaid": {
-  "checked_at": "09:07 ngày 01/12/2026",
-  "count": 0,
-  "total": 0,
+  "checked_at": "09:19 ngày 01/12/2026",
+  "count": 2,
+  "total": 98250,
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 2,
+   "total": 98250,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 2,
+     "total": 98250
     },
     {
      "channel": "Mang đi",
@@ -66,7 +66,7 @@
   },
   "orders": []
  },
- "updated_label": "09:07 ngày 01/12/2026",
+ "updated_label": "09:19 ngày 01/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
