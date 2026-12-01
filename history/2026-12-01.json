@@ -1,6 +1,6 @@
 {
  "ca1": {
-  "closed": false,
+  "closed": true,
   "invoices": 18,
   "items": 31,
   "revenue": 1121000
@@ -40,7 +40,7 @@
   "revenue": 1121000
  },
  "unpaid": {
-  "checked_at": "18:31 ngày 01/12/2026",
+  "checked_at": "19:16 ngày 01/12/2026",
   "count": 0,
   "total": 0,
   "unfinished": {
@@ -71,7 +71,7 @@
   },
   "orders": []
  },
- "updated_label": "18:31 ngày 01/12/2026",
+ "updated_label": "Chốt Ca 1 19:16 ngày 01/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
