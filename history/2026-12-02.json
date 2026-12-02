@@ -37,14 +37,14 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 05:31–05:34 ngày 03/12/2026 (browser-task c2443ea1-769f-51f1-925b-713900ed3cb9; runtime đo 05:31–05:34; số live đọc 05:31–05:32, đơn chưa thanh toán 05:32–05:33) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 05:28: 3.032.250đ/29 HĐ/88 món (Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.506.000đ/20/71; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ; dãy #2400004525–#2400004553 liên tục; giảm giá 0đ; Giờ chơi 1.756.250đ/23, Đồ Uống 611.000đ/41, Combo 289.000đ/5, Thuốc Lá 255.000đ/11, Đồ Ăn 24.000đ/3, Khác 97.000đ/5; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; toàn bộ tiền mặt; không bán hàng từ 01:46 đến 05:34). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0). Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12). Bảng nhân viên trên Tổng quan vẫn lệch theo thu ngân (nviên mới 1.802.500đ / Hoàng Hà 1.229.750đ so với cột thu ngân hóa đơn 526.250đ/2.506.000đ) — cờ cũ, không dùng để chốt lương.",
+  "source_note": "Quét live 05:37–05:39 ngày 03/12/2026 (browser-task 0f909488-9a7f-56f1-9d92-8d27474509f6; runtime đo 05:37–05:39; số live đọc 05:37–05:38, đơn chưa thanh toán 05:38) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 05:34: 3.032.250đ/29 HĐ/88 món (Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.506.000đ/20/71; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ; dãy #2400004525–#2400004553 liên tục; giảm giá 0đ; Giờ chơi 1.756.250đ/23, Đồ Uống 611.000đ/41, Combo 289.000đ/5, Thuốc Lá 255.000đ/11, Đồ Ăn 24.000đ/3, Khác 97.000đ/5; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; không bán hàng từ 01:46 đến 05:38). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0). Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12). Bảng nhân viên trên Tổng quan vẫn lệch theo thu ngân (nviên mới 1.802.500đ / Hoàng Hà 1.229.750đ so với cột thu ngân hóa đơn 526.250đ/2.506.000đ) — cờ cũ, không dùng để chốt lương.",
   "totals": {
     "invoices": 29,
     "items": 88,
     "revenue": 3032250
   },
   "unpaid": {
-    "checked_at": "05:34 ngày 03/12/2026",
+    "checked_at": "05:38 ngày 03/12/2026",
     "unfinished": {
       "count": 0,
       "total": 0,
@@ -73,7 +73,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 05:34 ngày 03/12/2026",
+  "updated_label": "Quét live 05:39 ngày 03/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
