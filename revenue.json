@@ -37,14 +37,14 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 17:15–17:17 ngày 02/12/2026 (browser-task ed734ba2-d1e4-50fc-95bd-7ba3cb7fbbc5; runtime đo 17:15–17:16; số live đọc 17:15–17:16, đơn chưa thanh toán 17:16–17:17) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 17:13: 459.250đ/7 HĐ/15 món, toàn bộ Ca 1 (HĐ mới nhất #2400004531 lúc 16:19, 54.000đ; dãy #2400004525–#2400004531 liên tục; giảm giá 0đ; Giờ chơi 187.250đ/4, Đồ Uống 116.000đ/8, Combo 156.000đ/3) — KHÔNG gọi importsapodata; getlive xác nhận 02/12 459.250đ/7/15. Đơn chưa hoàn tất KHÔNG ĐỔI 1 đơn/50.000đ (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T17:17:00+07:00, OK); getunpaidorders xác nhận 1/50.000đ. Tháng 12 3.282.250đ/44 HĐ (getmonthsummary, đến hết 02/12).",
+  "source_note": "Quét live 17:20–17:21 ngày 02/12/2026 (browser-task e7fae957-9ec6-5c08-829b-17742d1020d1; runtime đo 17:20–17:21; số live đọc 17:20–17:21, đơn chưa thanh toán 17:21) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 17:17: 459.250đ/7 HĐ/15 món, toàn bộ Ca 1 (HĐ mới nhất #2400004531 lúc 16:19, 54.000đ; dãy #2400004525–#2400004531 liên tục; giảm giá 0đ; Giờ chơi 187.250đ/4, Đồ Uống 116.000đ/8, Combo 156.000đ/3) — KHÔNG gọi importsapodata; getlive xác nhận 02/12 459.250đ/7/15. 4 HĐ rạng sáng 02/12 (#2400004521–#2400004524) tổng 437.500đ — khớp lần quét 17:13, số 214.250đ ở lần 17:17 là sai (cả 4 đều thuộc Ca 2 ngày 01/12, không ảnh hưởng số ngày 02/12). Đơn chưa hoàn tất KHÔNG ĐỔI 1 đơn/50.000đ (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T17:21:00+07:00, OK); getunpaidorders xác nhận 1/50.000đ. Tháng 12 3.282.250đ/44 HĐ (getmonthsummary, đến hết 02/12).",
   "totals": {
     "invoices": 7,
     "items": 15,
     "revenue": 459250
   },
   "unpaid": {
-    "checked_at": "17:17 ngày 02/12/2026",
+    "checked_at": "17:21 ngày 02/12/2026",
     "count": 1,
     "total": 50000,
     "unfinished": {
@@ -75,7 +75,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 17:17 ngày 02/12/2026",
+  "updated_label": "Quét live 17:21 ngày 02/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
