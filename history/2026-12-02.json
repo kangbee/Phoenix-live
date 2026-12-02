@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 4,
-  "items": 12,
-  "revenue": 301250
+  "invoices": 5,
+  "items": 13,
+  "revenue": 353250
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 3124250,
-  "invoices": 41,
+  "revenue": 3176250,
+  "invoices": 42,
   "note": "Tính đến hết ngày vận hành 02/12/2026",
   "daily": [
    {
@@ -31,30 +31,30 @@
    },
    {
     "date": "02/12",
-    "revenue": 301250
+    "revenue": 353250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 15:30–15:31 ngày 02/12/2026 (browser-task ecc6d254-a556-59e2-bb9f-3343b952f258; runtime đo 15:30–15:31; số live đọc 15:30–15:31, đơn chưa thanh toán 15:31) — phiên đăng nhập còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 15:26: 301.250đ/4 HĐ/12 món, toàn bộ Ca 1 (HĐ mới nhất #2400004528 lúc 13:30, 88.000đ; dãy #2400004525–#2400004528 lúc 09:47–13:30; giảm giá 0đ; Giờ chơi 135.250đ/3 món, Đồ Uống 116.000đ/8 món, Combo 50.000đ/1 món) — KHÔNG gọi importsapodata; getlive xác nhận ngày 02/12 301.250đ/4/12 (Ca 1 301.250đ, Ca 2 0đ). Đơn chưa hoàn tất KHÔNG ĐỔI 3 đơn/102.000đ (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T15:31:00+07:00, OK); getunpaidorders xác nhận 3/102.000đ. LƯU Ý: dashboard ghi 3 đơn chưa hoàn tất/102.000đ nhưng cả 2 tab Chờ xác nhận thanh toán và Ghi nợ đều 0 đơn nên không đọc được chi tiết (mã, bàn, giờ, món) của 3 đơn này — theo dõi lần quét sau. Tháng 12 3.124.250đ/41 HĐ (getmonthsummary, đến hết 02/12: 01/12 2.823.000đ + 02/12 301.250đ). CỜ VẪN MỞ: chênh 6.000đ (3 đơn chưa hoàn tất 137.250đ lúc 09:46 vs 2 HĐ #4525+#4526 = 131.250đ); 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 27–30/11 vẫn chưa gửi.",
+ "source_note": "Quét live 16:10–16:12 ngày 02/12/2026 (browser-task 788b92f5-a167-5236-877d-ca0ea72f9315; runtime đo 16:10–16:12; số live đọc 16:10–16:11, đơn chưa thanh toán 16:11–16:12) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 ĐỔI so với quét 16:07: 353.250đ/5 HĐ/13 món (từ 301.250đ/4 HĐ/12 món), toàn bộ Ca 1 (HĐ mới #2400004529 lúc 16:09, 52.000đ, Bàn Chơi-5; Giờ Thường +1/+52.000đ; dãy #2400004525–#2400004529 liên tục; giảm giá 0đ; Giờ chơi 187.250đ/4 món, Đồ Uống 116.000đ/8 món, Combo 50.000đ/1 món) — ĐÃ gọi importsapodata (Ca 1, shiftId 40, total 353.250đ); getlive xác nhận ngày 02/12 353.250đ/5/13 (Ca 1 353.250đ, Ca 2 0đ). Đơn chưa hoàn tất ĐỔI 3 đơn/102.000đ lúc 16:07 → 2 đơn/100.000đ lúc 16:12 (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T16:12:00+07:00, OK); getunpaidorders xác nhận 2/100.000đ. LƯU Ý MỚI: 1 đơn/2.000đ biến mất 16:07→16:12 (3 đơn/102.000đ → 2 đơn/100.000đ) mà không có HĐ mới tương ứng (HĐ mới duy nhất #4529 là 52.000đ) — theo dõi lần quét sau. Tháng 12 3.176.250đ/42 HĐ (getmonthsummary, đến hết 02/12: 01/12 2.823.000đ + 02/12 353.250đ). CỜ VẪN MỞ: chênh 6.000đ (3 đơn chưa hoàn tất 137.250đ lúc 09:46 vs 2 HĐ #4525+#4526 = 131.250đ); 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 27–30/11 vẫn chưa gửi.",
  "totals": {
-  "invoices": 4,
-  "items": 12,
-  "revenue": 301250
+  "invoices": 5,
+  "items": 13,
+  "revenue": 353250
  },
  "unpaid": {
-  "checked_at": "16:07 ngày 02/12/2026",
-  "count": 3,
-  "total": 102000,
+  "checked_at": "16:12 ngày 02/12/2026",
+  "count": 2,
+  "total": 100000,
   "unfinished": {
-   "count": 3,
-   "total": 102000,
+   "count": 2,
+   "total": 100000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 102000
+     "count": 2,
+     "total": 100000
     },
     {
      "channel": "Mang đi",
@@ -75,7 +75,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:07 ngày 02/12/2026",
+ "updated_label": "Quét live 16:12 ngày 02/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
