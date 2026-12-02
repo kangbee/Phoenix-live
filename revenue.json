@@ -33,14 +33,14 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 07:30–07:34 ngày 02/12/2026 (browser-task fa13069e-3ea1-56de-91b7-90d5ed05e645; runtime đo 07:30–07:34; số live đọc 07:31–07:33, đơn chưa thanh toán 07:32–07:33) — phiên đăng nhập Chị Hiền (Gói Pro) còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12: 0đ/0 HĐ/0 món, KHÔNG ĐỔI so với quét 07:23 (Ca 1 mới bắt đầu, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0, khớp nhau; HĐ mới nhất vẫn #2400004524 lúc 02:13 ngày 02/12, chưa có #2400004525; 4 HĐ rạng sáng 00:02–02:13 thuộc ngày vận hành 01/12 đã chốt) — KHÔNG gọi importsapodata. Đơn chưa hoàn tất 0 đơn/0đ (đã tải lại trang Tổng quan; cả 4 kênh đều 0; chờ xác nhận thanh toán 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T07:33:00+07:00, OK, snapshot rỗng). Tháng 12 2.823.000đ/37 HĐ (getmonthsummary, đến hết 01/12).",
+  "source_note": "Quét live 07:37–07:40 ngày 02/12/2026 (browser-task 0220ae09-ee08-5428-86a1-e31288f9b261; runtime đo 07:37–07:40; số live đọc 07:37–07:38, đơn chưa thanh toán 07:39–07:40) — phiên đăng nhập Chị Hiền (Gói Pro) còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12: 0đ/0 HĐ/0 món, KHÔNG ĐỔI so với quét 07:33 (Ca 1 mới bắt đầu 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0, khớp nhau; HĐ mới nhất vẫn #2400004524 lúc 02:13 ngày 02/12, chưa có #2400004525; 4 HĐ rạng sáng 00:02–02:13 thuộc ngày vận hành 01/12 đã chốt) — KHÔNG gọi importsapodata; getlive xác nhận ngày 02/12 0đ/0/0. Đơn chưa hoàn tất 0 đơn/0đ (đã tải lại trang Tổng quan + cuộn; cả 4 kênh đều 0; chờ xác nhận thanh toán 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T07:40:00+07:00, OK, snapshot rỗng); getunpaidorders xác nhận 0/0đ. Tháng 12 2.823.000đ/37 HĐ (getmonthsummary, đến hết 01/12). Không có cờ mới. CỜ VẪN MỞ: 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 27–30/11 vẫn chưa gửi.",
   "totals": {
     "invoices": 0,
     "items": 0,
     "revenue": 0
   },
   "unpaid": {
-    "checked_at": "07:33 ngày 02/12/2026",
+    "checked_at": "07:40 ngày 02/12/2026",
     "count": 0,
     "total": 0,
     "unfinished": {
@@ -71,7 +71,7 @@
     },
     "orders": []
   },
-  "updated_label": "07:33 ngày 02/12/2026",
+  "updated_label": "07:40 ngày 02/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
