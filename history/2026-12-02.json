@@ -37,21 +37,21 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 00:11–00:13 ngày 03/12/2026 (browser-task 8af70e22-e2bc-59d1-b118-cd8fd1d9c7df; runtime đo 00:10–00:15; số live đọc 00:11–00:13, đơn chưa thanh toán 00:11 và 00:15) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 TĂNG +277.250đ: 2.566.250đ/26 HĐ/72 món (HĐ mới #2400004550 lúc 00:08, 277.250đ; dãy #2400004525–#2400004550 liên tục; giảm giá 0đ; Giờ chơi 1.486.250đ/20, Đồ Uống 528.000đ/35, Combo 289.000đ/5, Thuốc Lá 195.000đ/8, Khác 68.000đ/4; Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.040.000đ/17/55) — ĐÃ gọi importsapodata Ca 2; getlive xác nhận ngày 02/12 2.566.250đ/26/72 (Ca 1 526.250đ + Ca 2 2.040.000đ; món khớp đúng số đã quét). Đơn chưa hoàn tất GIẢM 3 đơn/322.750đ → 2 đơn/140.000đ (Tại bàn; đã tải lại Tổng quan + cuộn, kiểm tra 2 lần 00:11 và 00:15, số ổn định; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T00:15:00+07:00, OK); getunpaidorders xác nhận 2/140.000đ. Tháng 12 5.389.250đ/63 HĐ (getmonthsummary, đến hết 02/12). CỜ MỚI: chưa hoàn tất giảm 182.750đ trong khi HĐ mới #2400004550 là 277.250đ, chênh 94.500đ chưa giải thích được hoàn toàn (có thể Bò Húc gọi thêm sau 00:06 + giờ Vip tăng) — theo dõi lần quét sau, hỏi nhân viên khi đối chiếu. CỜ VẪN MỞ: chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07→16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; cờ giảm 1 đơn nhưng tăng 11.000đ từ lần quét 23:53; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 ngày 02/12 chưa gửi.",
+  "source_note": "Quét live 00:21–00:24 ngày 03/12/2026 (browser-task 6df4a5ea-17ab-5a75-8e97-c640ecbf8bb9; runtime đo 00:21–00:24; số live đọc 00:21–00:22, đơn chưa thanh toán 00:23–00:24) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 00:11–00:13: 2.566.250đ/26 HĐ/72 món (HĐ mới nhất #2400004550 lúc 00:08, 277.250đ, không đổi; giảm giá 0đ; Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.040.000đ/17/55) — KHÔNG gọi importsapodata vì số live không đổi. Đơn chưa hoàn tất TĂNG 140.000đ → 191.000đ (+51.000đ, vẫn 2 đơn Tại bàn; lần tải đầu Tổng quan hiện 0 sai, tải lại + cuộn mới hiện đúng; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T00:23:00+07:00, OK); getunpaidorders xác nhận 2/191.000đ. Tháng 12 5.389.250đ/63 HĐ (getmonthsummary, đến hết 02/12). CỜ MỚI: chưa hoàn tất tăng 51.000đ trong khi không có HĐ mới — có thể giờ chơi của 2 bàn đang chơi tăng; theo dõi lần quét sau. CỜ VẪN MỞ: chênh 94.500đ (chưa hoàn tất giảm 182.750đ lúc 00:15 trong khi HĐ #2400004550 là 277.250đ); chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07→16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; cờ giảm 1 đơn nhưng tăng 11.000đ từ lần quét 23:53; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 ngày 02/12 chưa gửi.",
   "totals": {
     "invoices": 26,
     "items": 72,
     "revenue": 2566250
   },
   "unpaid": {
-    "checked_at": "00:15 ngày 03/12/2026",
+    "checked_at": "00:23 ngày 03/12/2026",
     "orders": [],
     "unfinished": {
       "channels": [
         {
           "channel": "Tại bàn",
           "count": 2,
-          "total": 140000
+          "total": 191000
         },
         {
           "channel": "Mang đi",
@@ -70,10 +70,10 @@
         }
       ],
       "count": 2,
-      "total": 140000
+      "total": 191000
     }
   },
-  "updated_label": "Quét live 00:15 ngày 03/12/2026",
+  "updated_label": "Quét live 00:23 ngày 03/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
