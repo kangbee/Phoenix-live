@@ -20,6 +20,10 @@
     "revenue": 528000
   },
   "month": {
+    "label": "Tháng 12/2026 lũy kế",
+    "revenue": 5389250,
+    "invoices": 63,
+    "note": "Tính đến hết ngày vận hành 02/12/2026",
     "daily": [
       {
         "date": "01/12",
@@ -29,30 +33,26 @@
         "date": "02/12",
         "revenue": 2566250
       }
-    ],
-    "invoices": 63,
-    "label": "Tháng 12/2026 lũy kế",
-    "note": "Tính đến hết ngày vận hành 02/12/2026",
-    "revenue": 5389250
+    ]
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 00:27–00:30 ngày 03/12/2026 (browser-task 5d0b502c-53ba-5d16-b5af-932ef878e0ad; runtime đo 00:27–00:30; số live đọc 00:27–00:29, đơn chưa thanh toán 00:27–00:29) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 00:23: 2.566.250đ/26 HĐ/72 món (HĐ mới nhất #2400004550 lúc 00:08, 277.250đ, không đổi; giảm giá 0đ; Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.040.000đ/17/55) — KHÔNG gọi importsapodata vì số live không đổi. Đơn chưa hoàn tất TĂNG 2 đơn/191.000đ → 3 đơn/193.000đ (+1 đơn, +2.000đ, Tại bàn; lần tải đầu Tổng quan hiện 0 sai, tải lại + cuộn mới hiện đúng; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T00:30:00+07:00, OK); getunpaidorders xác nhận 3/193.000đ. Tháng 12 5.389.250đ/63 HĐ (getmonthsummary, đến hết 02/12). CỜ MỚI: chưa hoàn tất tăng 1 đơn/2.000đ trong khi không có HĐ mới — có thể bàn mới vào chơi (mức tối thiểu 2.000đ); theo dõi lần quét sau. CỜ VẪN MỞ: chênh 94.500đ (chưa hoàn tất giảm 182.750đ lúc 00:15 trong khi HĐ #2400004550 là 277.250đ); chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07→16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; cờ giảm 1 đơn nhưng tăng 11.000đ từ lần quét 23:53; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 ngày 02/12 chưa gửi.",
+  "source_note": "Quét live 00:27–00:30 ngày 03/12/2026 (browser-task 5d0b502c-53ba-5d16-b5af-932ef878e0ad; runtime đo 00:27–00:30; số live đọc 00:27–00:29, đơn chưa thanh toán 00:27–00:29) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 00:23: 2.566.250đ/26 HĐ/72 món (HĐ mới nhất #2400004550 lúc 00:08, 277.250đ, không đổi; giảm giá 0đ; Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.040.000đ/17/55) — KHÔNG gọi importsapodata vì số live không đổi. Đơn chưa hoàn tất TĂNG 2 đơn/191.000đ → 3 đơn/193.000đ (+1 đơn, +2.000đ, Tại bàn; lần tải đầu Tổng quan hiện 0 sai, tải lại + cuộn mới hiện đúng; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T00:30:00+07:00, OK); getunpaidorders xác nhận 3/193.000đ. Tháng 12 5.389.250đ/63 HĐ (getmonthsummary, đến hết 02/12). CỜ MỚI: chưa hoàn tất tăng 1 đơn/2.000đ trong khi không có HĐ mới — có thể bàn mới vào chơi (mức tối thiểu 2.000đ); theo dõi lần quét sau. CỜ VẪN MỞ: chênh 94.500đ (chưa hoàn tất giảm 182.750đ lúc 00:15 trong khi HĐ #2400004550 là 277.250đ); chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07→16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; cờ giảm 1 đơn nhưng tăng 11.000đ từ lần quét 23:53; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 ngày 02/12 chưa gửi.\n\nQuet live 00:34-00:38 ngay 03/12/2026 (browser-task d45c1a38-13aa-571c-9b25-dd682bc830d8; runtime do 00:34-00:38; so live doc 00:34-00:38, don chua thanh toan 00:34-00:37) - phien dang nhap con hieu luc (Chi Hien, Goi Pro), khong bi Turnstile chan; chi doc, khong tao/sua/xoa don. Ngay van hanh 02/12 KHONG DOI so voi quet 00:30: 2.566.250d/26 HD/72 mon (Ca 1 da chot 526.250d/9/17, Ca 2 2.040.000d/17/55; HD moi nhat #2400004550 luc 00:08, 277.250d; day #2400004525-#2400004550 lien tuc; giam gia 0d; Tong quan = Bao cao doanh thu = Bao cao mat hang = danh sach Hoa don khop nhau) - KHONG goi importsapodata; getlive xac nhan 02/12 2.566.250d/26/72 (Ca 1 526.250d + Ca 2 2.040.000d). Don chua hoan tat GIAM 3 don/193.000d (00:30) -> 0 don/0d (00:36-00:37; lan tai dau hien 0, sau tai lai + cuon van 0, mo moi luc 00:37 van 0; Cho xac nhan 0, Ghi no 0; tab Da huy 0) - DA goi importUnpaidOrders (scannedAt 2026-12-03T00:38:00+07:00, OK, snapshot rong); getunpaidorders xac nhan 0/0d. Thang 12 5.389.250d/63 HD (getmonthsummary, den het 02/12). CO MOI: 3 don chua hoan tat/193.000d (toan bo Tai ban) bien mat 00:30-00:36 ma KHONG thanh hoa don moi (so live khong doi, HD moi nhat van #4550 luc 00:08, khong co #4551) va KHONG thanh hoa don huy (0 HD huy) - 2 nguon doc lap (Tong quan sau tai lai + ca 2 tab Hoa don) cung cho 0 nen khong phai so 0 nhap nhay lan tai dau; tu giao dien quan tri khong xac dinh duoc 3 don do bi xoa/huy o POS, bi gop hay loi hien thi - can doi chieu voi quay/POS. Cac khoi duoi Tong quan (Doanh thu nhan vien, Phuong thuc thanh toan, Hinh thuc phuc vu, Mat hang theo danh muc) van hien 'Chua co doanh thu ngay hom nay' du tong doanh thu la 2.566.250d - khoi Tong quan tai khong on dinh. CO VAN MO: chenh 94.500d (chua hoan tat giam 182.750d luc 00:15 trong khi HD #2400004550 la 277.250d); chenh 4.000d (21:03->21:06); chenh 46.000d; 1 don/2.000d bien mat 16:07->16:12; chenh 6.000d; 2 don/165.000d bien mat 02:06->02:14 ngay 02/12; 3 don/10.750d bien mat 23:39->23:44 ngay 01/12; co giam 1 don nhung tang 11.000d tu lan quet 23:53; cac co ngay 01/12 va 30/11; anh so chot Ca 1 ngay 02/12 chua gui.",
   "totals": {
     "invoices": 26,
     "items": 72,
     "revenue": 2566250
   },
   "unpaid": {
-    "checked_at": "00:30 ngày 03/12/2026",
+    "checked_at": "00:38 ngày 03/12/2026",
     "unfinished": {
-      "count": 3,
-      "total": 193000,
+      "count": 0,
+      "total": 0,
       "channels": [
         {
           "channel": "Tại bàn",
-          "count": 3,
-          "total": 193000
+          "count": 0,
+          "total": 0
         },
         {
           "channel": "Mang đi",
@@ -73,7 +73,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 00:30 ngày 03/12/2026",
+  "updated_label": "Quét live 00:38 ngày 03/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
