@@ -1,0 +1,79 @@
+{
+  "ca1": {
+    "closed": false,
+    "invoices": 0,
+    "items": 0,
+    "revenue": 0
+  },
+  "ca2": {
+    "closed": false,
+    "invoices": 0,
+    "items": 0,
+    "revenue": 0
+  },
+  "costs": {},
+  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+  "day": "2026-12-02",
+  "day_label": "Thứ tư, 02/12/2026",
+  "drinks": {
+    "qty": 0,
+    "revenue": 0
+  },
+  "month": {
+    "label": "Tháng 12/2026 lũy kế",
+    "revenue": 2823000,
+    "invoices": 37,
+    "note": "Tính đến hết ngày vận hành 01/12/2026",
+    "daily": [
+      {
+        "date": "01/12",
+        "revenue": 2823000
+      }
+    ]
+  },
+  "provisional": false,
+  "schema": 1,
+  "source_note": "Quét live 07:21–07:24 ngày 02/12/2026 (browser-task 171c2902-46f6-5339-a4b8-989720a16729; runtime đo 07:21–07:24; số live đọc 07:21–07:23, đơn chưa thanh toán 07:21–07:23) — phiên đăng nhập Chị Hiền (Gói Pro) còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành mới 02/12: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu lúc 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0; HĐ tiếp theo dự kiến #2400004525; 4 HĐ rạng sáng 00:02–02:13 ngày 02/12 (#2400004521–#2400004524, 437.500đ) thuộc ngày vận hành 01/12 theo khung 07:15–07:15, đã chốt trong 01/12 2.823.000đ/37 HĐ) — KHÔNG gọi importsapodata (số live 0, không đổi so với baseline getlive 02/12 0đ). Đơn chưa hoàn tất 0 đơn/0đ (đã tải lại trang Tổng quan 2 lần, số ổn định; cả 4 kênh đều 0; chờ xác nhận thanh toán 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T07:23:00+07:00, OK, snapshot rỗng). Tháng 12 2.823.000đ/37 HĐ (getmonthsummary, đến hết 01/12).",
+  "totals": {
+    "invoices": 0,
+    "items": 0,
+    "revenue": 0
+  },
+  "unpaid": {
+    "checked_at": "07:23 ngày 02/12/2026",
+    "count": 0,
+    "total": 0,
+    "unfinished": {
+      "count": 0,
+      "total": 0,
+      "channels": [
+        {
+          "channel": "Tại bàn",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Mang đi",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Giao hàng",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Đối tác tích hợp",
+          "count": 0,
+          "total": 0
+        }
+      ]
+    },
+    "orders": []
+  },
+  "updated_label": "07:23 ngày 02/12/2026",
+  "views": {
+    "ca1": [],
+    "ca_ngay": []
+  }
+}
