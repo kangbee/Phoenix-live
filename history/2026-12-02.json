@@ -37,14 +37,14 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 14:27–14:29 ngày 02/12/2026 (browser-task cd44b8e4-ae3c-567c-9536-732032f682a7; runtime đo 14:27–14:29; so live doc 14:27–14:28, don chua thanh toan 14:28–14:29) — phiên đăng nhập Chị Hiền (Gói Pro) còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 14:23: 301.250đ/4 HĐ/12 món, toàn bộ Ca 1 (HĐ mới nhất #2400004528 lúc 13:30, 88.000đ; dãy #2400004525–#2400004528 liên tục; giảm giá 0đ; Giờ chơi 135.250đ/3 món, Đồ Uống 116.000đ/8 món, Combo 50.000đ/1 món; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau) — KHÔNG gọi importsapodata; getlive xác nhận ngày 02/12 301.250đ/4/12 (Ca 1 301.250đ, Ca 2 0đ). Đơn chưa hoàn tất KHÔNG ĐỔI 2 đơn/100.000đ (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T14:29:00+07:00, OK); getunpaidorders xác nhận 2/100.000đ. LƯU Ý: dashboard ghi 2 đơn chưa hoàn tất/100.000đ nhưng cả 2 tab Chờ xác nhận thanh toán và Ghi nợ đều 0 đơn nên không đọc được chi tiết (mã, bàn, giờ, món) của 2 đơn này; dashboard cũng ghi 'Bàn đang phục vụ: 0 bàn' — theo dõi lần quét sau. Tháng 12 3.124.250đ/41 HĐ (getmonthsummary, đến hết 02/12: 01/12 2.823.000đ + 02/12 301.250đ). CỜ VẪN MỞ: chênh 6.000đ (3 đơn chưa hoàn tất 137.250đ lúc 09:46 vs 2 HĐ #4525+#4526 = 131.250đ); 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 27–30/11 vẫn chưa gửi.",
+  "source_note": "Quét live 14:38–14:40 ngày 02/12/2026 (browser-task 02478c72-f98f-5e0e-8f79-6feb97250232; runtime đo 14:38–14:40; số live đọc 14:38–14:40, đơn chưa thanh toán 14:40) — phiên đăng nhập Chị Hiền (Gói Pro) còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 14:34: 301.250đ/4 HĐ/12 món, toàn bộ Ca 1 (HĐ mới nhất #2400004528 lúc 13:30, 88.000đ; dãy #2400004525–#2400004528 liên tục; giảm giá 0đ; Giờ chơi 135.250đ/3 món, Đồ Uống 116.000đ/8 món, Combo 50.000đ/1 món; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau) — KHÔNG gọi importsapodata; getlive xác nhận ngày 02/12 301.250đ/4/12 (Ca 1 301.250đ, Ca 2 0đ). Đơn chưa hoàn tất KHÔNG ĐỔI 2 đơn/100.000đ (toàn bộ Tại bàn; đã tải lại Tổng quan + cuộn; lần tải đầu hiện 0 sai; chờ xác nhận 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T14:40:00+07:00, OK); getunpaidorders xác nhận 2/100.000đ. LƯU Ý: dashboard ghi 2 đơn chưa hoàn tất/100.000đ nhưng cả 2 tab Chờ xác nhận thanh toán và Ghi nợ đều 0 đơn nên không đọc được chi tiết (mã, bàn, giờ, món) của 2 đơn này — theo dõi lần quét sau; tab Chờ xác nhận lúc mới bấm hiện thoáng danh sách chưa lọc (4.485 HĐ) trước khi bộ lọc áp dụng, chỉ là hiển thị tải chậm. Tháng 12 3.124.250đ/41 HĐ (getmonthsummary, đến hết 02/12: 01/12 2.823.000đ + 02/12 301.250đ). CỜ VẪN MỞ: chênh 6.000đ (3 đơn chưa hoàn tất 137.250đ lúc 09:46 vs 2 HĐ #4525+#4526 = 131.250đ); 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 27–30/11 vẫn chưa gửi.",
   "totals": {
     "invoices": 4,
     "items": 12,
     "revenue": 301250
   },
   "unpaid": {
-    "checked_at": "14:34 ngày 02/12/2026",
+    "checked_at": "14:40 ngày 02/12/2026",
     "count": 2,
     "total": 100000,
     "unfinished": {
@@ -75,7 +75,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 14:34 ngày 02/12/2026",
+  "updated_label": "Quét live 14:40 ngày 02/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
