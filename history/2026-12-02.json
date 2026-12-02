@@ -44,7 +44,7 @@
     "revenue": 301250
   },
   "unpaid": {
-    "checked_at": "14:29 ngày 02/12/2026",
+    "checked_at": "14:34 ngày 02/12/2026",
     "count": 2,
     "total": 100000,
     "unfinished": {
@@ -75,7 +75,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 14:29 ngày 02/12/2026",
+  "updated_label": "Quét live 14:34 ngày 02/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
