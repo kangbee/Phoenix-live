@@ -37,14 +37,14 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 04:40–04:41 ngày 03/12/2026 (browser-task 56f83003-744f-521d-adb5-66e9bd1d5dd2; runtime đo 04:40–04:42; số live đọc 04:40–04:41, đơn chưa thanh toán 04:40–04:41) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 04:36: 3.032.250đ/29 HĐ/88 món (Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.506.000đ/20/71; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ; dãy #2400004525–#2400004553 liên tục; giảm giá 0đ; Giờ chơi 1.756.250đ/23, Đồ Uống 611.000đ/41, Combo 289.000đ/5, Thuốc Lá 255.000đ/11, Đồ Ăn 24.000đ/3, Khác 97.000đ/5; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; toàn bộ tiền mặt; không bán hàng từ 01:46 đến 04:41; lưu ý: Báo cáo mặt hàng lần này gom Tiền Hải Ngọt (10.000đ/1) sang Thuốc Lá→Đồ Uống khác và Bimbim Oishi (16.000đ/2) không danh mục nên Đồ Uống hiện 621.000đ/42, Thuốc Lá 245.000đ/10, Đồ Ăn 8.000đ/1 — chỉ khác cách gom danh mục, tổng tiền/số HĐ/số món/từng món đều khớp, không có bán thêm) — KHÔNG gọi importsapodata; getlive xác nhận 02/12 3.032.250đ/29/88 (Ca 1 526.250đ + Ca 2 2.506.000đ). Đơn chưa hoàn tất KHÔNG ĐỔI 0 đơn/0đ (Tổng quan tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T04:41:00+07:00, OK, snapshot rỗng); getunpaidorders xác nhận 0/0đ. Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12).",
+  "source_note": "Quét live 04:40–04:41 ngày 03/12/2026 (browser-task 56f83003-744f-521d-adb5-66e9bd1d5dd2; runtime đo 04:40–04:42; số live đọc 04:40–04:41, đơn chưa thanh toán 04:40–04:41) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 04:36: 3.032.250đ/29 HĐ/88 món (Ca 1 đã chốt 526.250đ/9/17 không đổi; Ca 2 2.506.000đ/20/71; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ; dãy #2400004525–#2400004553 liên tục; giảm giá 0đ; Giờ chơi 1.756.250đ/23, Đồ Uống 611.000đ/41, Combo 289.000đ/5, Thuốc Lá 255.000đ/11, Đồ Ăn 24.000đ/3, Khác 97.000đ/5; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; toàn bộ tiền mặt; không bán hàng từ 01:46 đến 04:41; lưu ý: Báo cáo mặt hàng lần này gom Tiền Hải Ngọt (10.000đ/1) sang Thuốc Lá→Đồ Uống khác và Bimbim Oishi (16.000đ/2) không danh mục nên Đồ Uống hiện 621.000đ/42, Thuốc Lá 245.000đ/10, Đồ Ăn 8.000đ/1 — chỉ khác cách gom danh mục, tổng tiền/số HĐ/số món/từng món đều khớp, không có bán thêm) — KHÔNG gọi importsapodata; getlive xác nhận 02/12 3.032.250đ/29/88 (Ca 1 526.250đ + Ca 2 2.506.000đ). Đơn chưa hoàn tất KHÔNG ĐỔI 0 đơn/0đ (Tổng quan tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T04:41:00+07:00, OK, snapshot rỗng); getunpaidorders xác nhận 0/0đ. Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12).\n\nQuét live 04:45–04:52 ngày 03/12/2026 (browser-task 88f523cc-86e4-5929-9640-12b29ce6096a; runtime đo 04:45–04:52; số live đọc 04:45–04:46, đơn chưa thanh toán 04:46/04:49/04:52) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 02/12 KHÔNG ĐỔI so với quét 04:41: 3.032.250đ/29 HĐ/88 món (Ca 1 đã chốt 526.250đ/9/17; Ca 2 2.506.000đ/20/71; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ; dãy #2400004525–#2400004553 liên tục; giảm giá 0đ; Giờ chơi 1.756.250đ/23, Đồ Uống 621.000đ/42, Combo 289.000đ/5, Thuốc Lá 245.000đ/10, Đồ Ăn 8.000đ/1 + Bimbim Oishi 16.000đ/2 chưa gắn danh mục, Khác 97.000đ/5; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; toàn bộ tiền mặt) — KHÔNG gọi importsapodata; getlive xác nhận 02/12 3.032.250đ/29/88. Đơn chưa hoàn tất KHÔNG ĐỔI 0 đơn/0đ (đọc 3 lần 04:46/04:49/04:52 sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T04:52:00+07:00, OK, snapshot rỗng); getunpaidorders xác nhận 0/0đ. Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12). CỜ VẪN MỞ: 2 đơn/259.000đ về 0 lúc 01:53 trong khi 2 HĐ mới 319.000đ, chênh +60.000đ (chưa đối chiếu bill #2400004552/#2400004553); 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07→16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06→02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39→23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 ngày 02/12 chưa gửi.",
   "totals": {
     "invoices": 29,
     "items": 88,
     "revenue": 3032250
   },
   "unpaid": {
-    "checked_at": "04:41 ngày 03/12/2026",
+    "checked_at": "04:52 ngày 03/12/2026",
     "unfinished": {
       "count": 0,
       "total": 0,
@@ -73,7 +73,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 04:41 ngày 03/12/2026",
+  "updated_label": "Quét live 04:52 ngày 03/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
