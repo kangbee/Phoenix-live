@@ -41,22 +41,22 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 16:17–16:19 ngày 03/12/2026 (browser-task 63e6cd8c-43c4-5723-9aa7-7f5d2f5bf91e; runtime đo 16:17–16:19; số live đọc 16:17–16:18, đơn chưa thanh toán 16:18–16:19) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 TĂNG so với quét 16:11: 306.000đ/4 HĐ/7 món (Ca 1; thêm HĐ #2400004557 lúc 16:12, 50.000đ, Combo HS, Bàn Chơi - 5, thu ngân nvien mới; HĐ #2400004554 lúc 10:47 144.000đ, #2400004555 lúc 13:00 46.000đ, #2400004556 lúc 13:54 66.000đ; món Giờ Thường x2 142.000đ, Combo HS x2 116.000đ, Bò Húc x1 17.000đ, Boncha Ô Long Đào x1 16.000đ, Latte Mãng Cầu x1 15.000đ; giảm giá 0đ; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp; không có HĐ hủy; Chờ xác nhận 0, Ghi nợ 0; widget MẶT HÀNG THEO DANH MỤC/MẶT HÀNG BÁN CHẠY hiện 'Chưa có doanh thu ngày hôm nay' sai, số món lấy theo Báo cáo mặt hàng) — ĐÃ gọi importsapodata Ca 1 (306.000đ/4 HĐ/7 món); getlive xác nhận 03/12 306.000đ/4/7, Ca 1 306.000đ, Ca 2 0đ. Đơn chưa hoàn tất GIẢM: 2 đơn/52.000đ kênh Tại bàn (lúc 16:11 là 3 đơn/102.000đ — giảm đúng 50.000đ bằng HĐ #2400004557 vừa thanh toán lúc 16:12, không phải đơn biến mất; lần tải đầu hiện 0 sai do widget tải chậm; Mang đi/Giao hàng/Đối tác tích hợp đều 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T16:19:00+07:00, OK, snapshot 2/52.000đ). Tháng 12 6.161.250đ/70 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 306.000đ). Không có cờ mới. CỜ VẪN MỞ: 2 đơn/259.000đ về 0 lúc 01:53 chênh +60.000đ (chưa đối chiếu bill #2400004552/#2400004553); 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07–16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06–02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39–23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi.",
+  "source_note": "Quét live 16:23–16:26 ngày 03/12/2026 (browser-task dbf83148-7258-5ab6-a1c7-ae3341f5d9bd; runtime đo 16:23–16:27; số live đọc 16:23–16:25, đơn chưa thanh toán 16:25–16:26) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét 16:19: 306.000đ/4 HĐ/7 món (Ca 1; HĐ #2400004554 lúc 10:47 144.000đ, #2400004555 lúc 13:00 46.000đ, #2400004556 lúc 13:54 66.000đ, #2400004557 lúc 16:12 50.000đ; món Giờ Thường x2 142.000đ, Combo HS x2 116.000đ, Bò Húc x1 17.000đ, Boncha Ô Long Đào x1 16.000đ, Latte Mãng Cầu x1 15.000đ; giảm giá 0đ; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp; không có HĐ mới nào từ 16:12 đến 16:26; không có HĐ hủy; 4 HĐ lúc 00:08–01:46 ngày 03/12 (743.250đ) thuộc ngày vận hành 02/12 nên không tính vào 03/12; Chờ xác nhận 0, Ghi nợ 0) — KHÔNG gọi importsapodata (số live không đổi); getlive xác nhận 03/12 306.000đ/4/7, Ca 1 306.000đ, Ca 2 0đ. Đơn chưa hoàn tất TĂNG TIỀN: 2 đơn/118.000đ kênh Tại bàn (lúc 16:19 là 2 đơn/52.000đ — cùng 2 đơn nhưng tăng 66.000đ, không có HĐ mới nào từ 16:12 nên có thể là bàn đang chơi gọi thêm món; đọc sau tải lại + cuộn; lần tải đầu hiện 0 sai do widget tải chậm; Mang đi/Giao hàng/Đối tác tích hợp đều 0; Chờ xác nhận 0, Ghi nợ 0 — 2 đơn là đơn đang mở tại bàn, chưa thành hóa đơn) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T16:26:00+07:00, OK, snapshot 2/118.000đ); getunpaidorders xác nhận 2/118.000đ kênh Tại bàn. Tháng 12 6.161.250đ/70 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 306.000đ). LƯU Ý: chưa hoàn tất tăng 66.000đ mà không có HĐ mới — nếu đến chốt ca 2 đơn này không thành HĐ thì hỏi nhân viên. CỜ VẪN MỞ: 2 đơn/259.000đ về 0 lúc 01:53 chênh +60.000đ (chưa đối chiếu bill #2400004552/#2400004553); 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07–16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06–02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39–23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi.\n\nQuét live 16:17–16:19 ngày 03/12/2026 (browser-task 63e6cd8c-43c4-5723-9aa7-7f5d2f5bf91e; runtime đo 16:17–16:19; số live đọc 16:17–16:18, đơn chưa thanh toán 16:18–16:19) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 TĂNG so với quét 16:11: 306.000đ/4 HĐ/7 món (Ca 1; thêm HĐ #2400004557 lúc 16:12, 50.000đ, Combo HS, Bàn Chơi - 5, thu ngân nvien mới; HĐ #2400004554 lúc 10:47 144.000đ, #2400004555 lúc 13:00 46.000đ, #2400004556 lúc 13:54 66.000đ; món Giờ Thường x2 142.000đ, Combo HS x2 116.000đ, Bò Húc x1 17.000đ, Boncha Ô Long Đào x1 16.000đ, Latte Mãng Cầu x1 15.000đ; giảm giá 0đ; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp; không có HĐ hủy; Chờ xác nhận 0, Ghi nợ 0; widget MẶT HÀNG THEO DANH MỤC/MẶT HÀNG BÁN CHẠY hiện 'Chưa có doanh thu ngày hôm nay' sai, số món lấy theo Báo cáo mặt hàng) — ĐÃ gọi importsapodata Ca 1 (306.000đ/4 HĐ/7 món); getlive xác nhận 03/12 306.000đ/4/7, Ca 1 306.000đ, Ca 2 0đ. Đơn chưa hoàn tất GIẢM: 2 đơn/52.000đ kênh Tại bàn (lúc 16:11 là 3 đơn/102.000đ — giảm đúng 50.000đ bằng HĐ #2400004557 vừa thanh toán lúc 16:12, không phải đơn biến mất; lần tải đầu hiện 0 sai do widget tải chậm; Mang đi/Giao hàng/Đối tác tích hợp đều 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T16:19:00+07:00, OK, snapshot 2/52.000đ). Tháng 12 6.161.250đ/70 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 306.000đ). Không có cờ mới. CỜ VẪN MỞ: 2 đơn/259.000đ về 0 lúc 01:53 chênh +60.000đ (chưa đối chiếu bill #2400004552/#2400004553); 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07–16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06–02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39–23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi.",
   "totals": {
     "invoices": 4,
     "items": 7,
     "revenue": 306000
   },
   "unpaid": {
-    "checked_at": "16:19 ngày 03/12/2026",
+    "checked_at": "16:26 ngày 03/12/2026",
     "unfinished": {
       "count": 2,
-      "total": 52000,
+      "total": 118000,
       "channels": [
         {
           "channel": "Tại bàn",
           "count": 2,
-          "total": 52000
+          "total": 118000
         },
         {
           "channel": "Mang đi",
@@ -77,7 +77,7 @@
     },
     "orders": []
   },
-  "updated_label": "16:19 ngày 03/12/2026",
+  "updated_label": "16:26 ngày 03/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
