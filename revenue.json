@@ -37,21 +37,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 09:11–09:13 ngày 03/12/2026 (browser-task 98dcb599-f76a-56d3-a9a0-c231756a1465; runtime đo 09:11–09:13; số live đọc 09:11, đơn chưa thanh toán 09:11–09:13) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét 09:08: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu lúc 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ, E93936 Bàn Chơi - 1, thu ngân Hoàng Hà, tiền mặt, thuộc ngày 02/12 đã chốt; 4 HĐ mang ngày dương lịch 03/12 lúc 00:08–01:46 tổng 743.250đ đều thuộc Ca 2 ngày 02/12 — số 0 ngày 03/12 là số thật, không phải lỗi tải trang) — KHÔNG gọi importsapodata (số live 0, không đổi so với quét 09:08 và baseline getlive 03/12 0đ). Đơn chưa hoàn tất KHÔNG ĐỔI 1 đơn/2.000đ kênh Tại bàn (xuất hiện lúc 08:32, vẫn còn lúc 09:13 — chưa thành HĐ, chưa biến mất; lần tải đầu hiện 0 sai, cuộn trang + tải lại mới hiện số thật; Mang đi/Giao hàng/Đối tác tích hợp đều 0; Chờ xác nhận 0, Ghi nợ 0; tab Chờ xác nhận thoáng hiện 4 dòng lúc 09:12 là dữ liệu chưa kịp áp bộ lọc, tải lại về 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T09:13:00+07:00, OK, unfinished 1/2.000đ); getunpaidorders xác nhận 1/2.000đ, kênh Tại bàn 1/2.000đ. Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12). CỜ VẪN MỞ: 1 đơn chưa hoàn tất 2.000đ xuất hiện lúc 08:32 vẫn còn lúc 09:13 — chưa thành HĐ, chưa biến mất; 2 đơn/259.000đ về 0 lúc 01:53 chênh +60.000đ (chưa đối chiếu bill #2400004552/#2400004553); 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ (21:03→21:06); chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07–16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06–02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39–23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi.",
+ "source_note": "Quét live 09:16–09:17 ngày 03/12/2026 (browser-task 0a1137c7-4fe8-5720-95c4-02241d24302c; runtime đo 09:16–09:17;  số live đọc 09:16, đơn chưa thanh toán 09:16–09:17) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét 09:13: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu lúc 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0; HĐ mới nhất #2400004553 lúc 01:46, 129.000đ, thu ngân Hoàng Hà, Bàn Chơi - 1, thuộc ngày 02/12 đã chốt; 4 HĐ mang ngày dương lịch 03/12 lúc 00:08–01:46 tổng 743.250đ đều thuộc Ca 2 ngày 02/12) — KHÔNG gọi importsapodata (số live 0, không đổi; getlive 03/12 xác nhận 0đ/0/0). Đơn chưa hoàn tất THAY ĐỔI: 1 đơn/2.000đ kênh Tại bàn (xuất hiện lúc 08:32) đã không còn lúc 09:17 — hiện 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-03T09:17:00+07:00, OK, snapshot rỗng). Tháng 12 5.855.250đ/66 HĐ (getmonthsummary, đến hết 02/12). CỜ MỚI: đơn chưa hoàn tất 2.000đ (từ 08:32) biến mất lúc 09:17 mà không thành HĐ — cần nhân viên kiểm tra lúc đối chiếu. CỜ VẪN MỞ: 2 đơn/259.000đ về 0 lúc 01:53 chênh +60.000đ; 3 đơn/193.000đ biến mất 00:30–00:36; chênh 94.500đ; chênh 4.000đ; chênh 46.000đ; 1 đơn/2.000đ biến mất 16:07–16:12; chênh 6.000đ; 2 đơn/165.000đ biến mất 02:06–02:14 ngày 02/12; 3 đơn/10.750đ biến mất 23:39–23:44 ngày 01/12; các cờ ngày 01/12 và 30/11; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi.",
  "totals": {
   "invoices": 0,
   "items": 0,
   "revenue": 0
  },
  "unpaid": {
-  "checked_at": "09:13 ngày 03/12/2026",
+  "checked_at": "09:17 ngày 03/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 2000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -69,11 +69,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 2000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "09:13 ngày 03/12/2026",
+ "updated_label": "09:17 ngày 03/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
