@@ -1,89 +1,89 @@
 {
- "ca1": {
-  "closed": false,
-  "invoices": 1,
-  "items": 4,
-  "revenue": 85250
- },
- "ca2": {
-  "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
- },
- "costs": {},
- "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
- "day": "2026-12-04",
- "day_label": "Thứ sáu, 04/12/2026",
- "drinks": {
-  "qty": 3,
-  "revenue": 47000
- },
- "month": {
-  "daily": [
-   {
-    "date": "01/12",
-    "revenue": 2823000
-   },
-   {
-    "date": "02/12",
-    "revenue": 3032250
-   },
-   {
-    "date": "03/12",
-    "revenue": 2303500
-   },
-   {
-    "date": "04/12",
+  "ca1": {
+    "closed": false,
+    "invoices": 1,
+    "items": 4,
     "revenue": 85250
-   }
-  ],
-  "invoices": 94,
-  "label": "Tháng 12/2026 lũy kế",
-  "note": "Tính đến hết ngày vận hành 04/12/2026",
-  "revenue": 8244000
- },
- "provisional": false,
- "schema": 1,
- "source_note": "Quét live 05:03–05:07 ngày 04/12/2026 (browser-task 1dbaac65-f057-5878-83d6-b7768b0cbd9a; số live đọc 05:03–05:07, xác nhận Tổng quan, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét 04:36–04:38: 2.303.500đ/27 HĐ/58 món (Ca 1 441.000đ/8/13 đã chốt; Ca 2 1.862.500đ/19/45; giảm giá 0đ, toàn bộ tiền mặt; HĐ mới nhất vẫn #2300004580 lúc 01:37, Ca 2 im lặng ~3,5 giờ; Báo cáo mặt hàng 21 dòng/58 món khớp Tổng quan) — KHÔNG gọi lại importsapodata (số live không đổi). Đơn chưa hoàn tất VẪN 0 (0 đơn/0đ, cả 4 kênh 0; Chờ xác nhận 0, Ghi nợ 0; Tổng quan đã tải lại và cuộn trước khi đọc) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T05:07:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ). CỜ CÒN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ 113.000đ (có thể bàn đó gọi thêm rồi thanh toán gộp thành HĐ 189.000đ, chưa xác minh — cần nhân viên kiểm tra); widget Doanh thu nhân viên lệch với cột thu ngân trên hóa đơn — tổng ngày khớp nên tiền không mất, không dùng số theo nhân viên để chốt lương; các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi; nhắc gửi ảnh sổ chốt + bill Ca 1 ngày 03/12.\n\nCHỐT NGÀY 07:13–07:20 ngày 04/12/2026 (browser-task 283d6240-bda0-5d10-b885-b8a3fd8a8108) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét live 05:07: 2.303.500đ/27 HĐ/58 món (Ca 1 đã chốt 441.000đ/8/13, thu ngân nvien mới; Ca 2 1.862.500đ/19/45, thu ngân Hoàng Hà, toàn bộ tiền mặt; HĐ mới nhất #2300004580 lúc 01:37, 189.000đ; dãy Ca 2 #2300004562–#2300004580 liên tục; giảm giá 0đ; Giờ chơi 1.439.500đ/20, Đồ Uống 334.000đ/23, Combo 325.000đ/4, Thuốc Lá 125.000đ/5, Đồ Ăn 31.000đ/3, Khác 49.000đ/3; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; không bán hàng từ 01:37 đến 07:20). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T07:20:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12). CỜ MỚI: lần tải đầu danh sách Hóa đơn lúc ~07:13 hiện Ca 1 là 'Hoàng Hà' và HĐ #2300004567 (21:28, 22.500đ) là 'Chuyển khoản', nhưng tải lại 3 lần + mở chi tiết HĐ đều hiện Ca 1 'nvien mới' và cả 27 HĐ đều 'Tiền mặt' — tổng tiền không đổi, cần kiểm tra nhật ký chỉnh sửa trên Sapo nếu cần làm rõ. CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ 113.000đ (có thể gộp thành HĐ 189.000đ, chưa xác minh — cần nhân viên kiểm tra); các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 07:30–07:41 ngày 04/12/2026 (browser-task 87ad826c-e12f-562d-9ad6-28d97e0ac21b; số live đọc 07:32–07:41, xác nhận Tổng quan, Báo cáo doanh thu, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành MỚI 04/12: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu lúc 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0; HĐ mới nhất #2300004580 lúc 01:37 thuộc ngày 03/12 đã chốt; không có HĐ nào thanh toán sau 07:00 ngày 04/12) — KHÔNG gọi importsapodata (ngày mới 0đ, getlive xác nhận 04/12 0đ). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; cả 4 kênh 0; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T07:41:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ). Lưu ý: lần tải đầu Tổng quan (mặc định ngày 03/12) hiện tổng 0đ nhưng mục Mặt hàng bán chạy vẫn liệt kê món ngày 03/12 — widget chưa tải xong; sau khi chọn 'Hôm nay' (04/12) mọi widget nhất quán 0, không ảnh hưởng kết luận. CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ (có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra); các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 10:00–10:02 ngày 04/12/2026 (browser-task 1faaa14a-532c-5eb2-b670-ef303a8ec039) — phiên Chị Hiền còn hiệu lực, không bị Turnstile chặn; chỉ đọc. Ngày vận hành 04/12 KHÔNG ĐỔI: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = Hóa đơn đều khớp 0; HĐ mới nhất vẫn #2300004580 lúc 01:37 thuộc ngày 03/12) — KHÔNG gọi importsapodata. Đơn chưa hoàn tất ĐỔI 0 → 1 đơn/32.250đ kênh Tại bàn, hiện ỔN ĐỊNH qua 3 lần đọc sau tải lại + cuộn (10:01, 10:01, 10:02; lần tải đầu chưa cuộn vẫn hiện 0 placeholder); Chờ xác nhận 0, Ghi nợ 0 — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:02:00+07:00, OK) và getunpaidorders xác nhận 1/32.250đ. Lưu ý: đơn 32.250đ từng thoáng hiện ở quét 09:23 và 09:41 rồi biến mất ở các quét 09:30–09:57; lần này ổn định 3 lần đọc nên ghi nhận là có đơn, nhưng Sapo không liệt kê từng bàn nên không loại trừ được widget đọc giá trị cached — tiếp tục theo dõi ở các quét sau; chỉ hỏi nhân viên nếu đến lúc chốt ca vẫn không thành hóa đơn cũng không hiện lại. Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12).\n\nQuét live 10:10–10:12 ngày 04/12/2026 (browser-task ce095ad5-5cfb-5f51-af60-38f0f537771e; số live đọc 10:10–10:11, đơn chưa thanh toán 10:11–10:12) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 ĐỔI 0đ/0 HĐ/0 món → 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu): HĐ mới #2400004581 lúc 10:09 (E77693 Bàn Chơi - 11, nvien mới, tiền mặt); Giờ Vip 38.250đ, Bò Húc 17.000đ, Trà Vải Joco 15.000đ, JOCO ĐẬU XANH 15.000đ; giảm giá 0đ; 0 HĐ hủy; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp — ĐÃ gọi importsapodata (Ca 1, shiftId 44) và getlive xác nhận 85.250đ/1/4, Ca 1 + Ca 2 = tổng ngày. Đơn chưa hoàn tất ĐỔI 1 đơn/32.250đ kênh Tại bàn → 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — đơn 32.250đ có thể đã thành HĐ #2400004581 lúc 10:09 (bàn chơi thêm rồi thanh toán gộp 85.250đ); ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:12:00+07:00, OK, snapshot rỗng). Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ + 04/12 85.250đ). CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ (có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra); widget Doanh thu nhân viên lệch phân bổ; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 10:35–10:37 ngày 04/12/2026 (browser-task 1810a997-bbaa-55d5-a811-91e35448ae6d; số live đọc 10:35–10:36, đơn chưa thanh toán 10:36–10:37) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 KHÔNG ĐỔI so với quét 10:30–10:32: 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu; HĐ mới nhất #2400004581 lúc 10:09; giảm giá 0đ; 0 HĐ hủy; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp) — KHÔNG gọi importsapodata (số live không đổi, getlive xác nhận 85.250đ/1/4). Đơn chưa hoàn tất ĐỔI 0 → 1 đơn/2.000đ kênh Tại bàn (đọc sau tải lại + cuộn, xác nhận lại 10:36; Chờ xác nhận 0, Ghi nợ 0 — đơn đang mở chưa thành HĐ nên không có trong danh sách HĐ) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:37:00+07:00, OK) và getunpaidorders xác nhận 1/2.000đ. Lưu ý: đơn 2.000đ mới, khác đơn 32.250đ đã thành HĐ #2400004581 lúc 10:09; Sapo không liệt kê từng bàn nên chỉ theo dõi ở các quét sau. Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12). CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra; widget Doanh thu nhân viên lệch phân bổ; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.",
- "totals": {
-  "invoices": 1,
-  "items": 4,
-  "revenue": 85250
- },
- "unpaid": {
-  "checked_at": "10:37 ngày 04/12/2026",
-  "orders": [],
-  "unfinished": {
-   "channels": [
-    {
-     "channel": "Tại bàn",
-     "count": 1,
-     "total": 2000
+  },
+  "ca2": {
+    "closed": false,
+    "invoices": 0,
+    "items": 0,
+    "revenue": 0
+  },
+  "costs": {},
+  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+  "day": "2026-12-04",
+  "day_label": "Thứ sáu, 04/12/2026",
+  "drinks": {
+    "qty": 3,
+    "revenue": 47000
+  },
+  "month": {
+    "daily": [
+      {
+        "date": "01/12",
+        "revenue": 2823000
+      },
+      {
+        "date": "02/12",
+        "revenue": 3032250
+      },
+      {
+        "date": "03/12",
+        "revenue": 2303500
+      },
+      {
+        "date": "04/12",
+        "revenue": 85250
+      }
+    ],
+    "invoices": 94,
+    "label": "Tháng 12/2026 lũy kế",
+    "note": "Tính đến hết ngày vận hành 04/12/2026",
+    "revenue": 8244000
+  },
+  "provisional": false,
+  "schema": 1,
+  "source_note": "Quét live 05:03–05:07 ngày 04/12/2026 (browser-task 1dbaac65-f057-5878-83d6-b7768b0cbd9a; số live đọc 05:03–05:07, xác nhận Tổng quan, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét 04:36–04:38: 2.303.500đ/27 HĐ/58 món (Ca 1 441.000đ/8/13 đã chốt; Ca 2 1.862.500đ/19/45; giảm giá 0đ, toàn bộ tiền mặt; HĐ mới nhất vẫn #2300004580 lúc 01:37, Ca 2 im lặng ~3,5 giờ; Báo cáo mặt hàng 21 dòng/58 món khớp Tổng quan) — KHÔNG gọi lại importsapodata (số live không đổi). Đơn chưa hoàn tất VẪN 0 (0 đơn/0đ, cả 4 kênh 0; Chờ xác nhận 0, Ghi nợ 0; Tổng quan đã tải lại và cuộn trước khi đọc) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T05:07:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ). CỜ CÒN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ 113.000đ (có thể bàn đó gọi thêm rồi thanh toán gộp thành HĐ 189.000đ, chưa xác minh — cần nhân viên kiểm tra); widget Doanh thu nhân viên lệch với cột thu ngân trên hóa đơn — tổng ngày khớp nên tiền không mất, không dùng số theo nhân viên để chốt lương; các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 chưa gửi; nhắc gửi ảnh sổ chốt + bill Ca 1 ngày 03/12.\n\nCHỐT NGÀY 07:13–07:20 ngày 04/12/2026 (browser-task 283d6240-bda0-5d10-b885-b8a3fd8a8108) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 03/12 KHÔNG ĐỔI so với quét live 05:07: 2.303.500đ/27 HĐ/58 món (Ca 1 đã chốt 441.000đ/8/13, thu ngân nvien mới; Ca 2 1.862.500đ/19/45, thu ngân Hoàng Hà, toàn bộ tiền mặt; HĐ mới nhất #2300004580 lúc 01:37, 189.000đ; dãy Ca 2 #2300004562–#2300004580 liên tục; giảm giá 0đ; Giờ chơi 1.439.500đ/20, Đồ Uống 334.000đ/23, Combo 325.000đ/4, Thuốc Lá 125.000đ/5, Đồ Ăn 31.000đ/3, Khác 49.000đ/3; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau; không bán hàng từ 01:37 đến 07:20). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T07:20:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12). CỜ MỚI: lần tải đầu danh sách Hóa đơn lúc ~07:13 hiện Ca 1 là 'Hoàng Hà' và HĐ #2300004567 (21:28, 22.500đ) là 'Chuyển khoản', nhưng tải lại 3 lần + mở chi tiết HĐ đều hiện Ca 1 'nvien mới' và cả 27 HĐ đều 'Tiền mặt' — tổng tiền không đổi, cần kiểm tra nhật ký chỉnh sửa trên Sapo nếu cần làm rõ. CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ 113.000đ (có thể gộp thành HĐ 189.000đ, chưa xác minh — cần nhân viên kiểm tra); các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 07:30–07:41 ngày 04/12/2026 (browser-task 87ad826c-e12f-562d-9ad6-28d97e0ac21b; số live đọc 07:32–07:41, xác nhận Tổng quan, Báo cáo doanh thu, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành MỚI 04/12: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu lúc 07:00, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều 0; HĐ mới nhất #2300004580 lúc 01:37 thuộc ngày 03/12 đã chốt; không có HĐ nào thanh toán sau 07:00 ngày 04/12) — KHÔNG gọi importsapodata (ngày mới 0đ, getlive xác nhận 04/12 0đ). Đơn chưa hoàn tất 0 đơn/0đ (đọc sau tải lại + cuộn; cả 4 kênh 0; Chờ xác nhận 0, Ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T07:41:00+07:00, OK, snapshot rỗng). Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ). Lưu ý: lần tải đầu Tổng quan (mặc định ngày 03/12) hiện tổng 0đ nhưng mục Mặt hàng bán chạy vẫn liệt kê món ngày 03/12 — widget chưa tải xong; sau khi chọn 'Hôm nay' (04/12) mọi widget nhất quán 0, không ảnh hưởng kết luận. CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ (có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra); các cờ biến mất/chênh ngày 02–03/12 vẫn mở; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 10:00–10:02 ngày 04/12/2026 (browser-task 1faaa14a-532c-5eb2-b670-ef303a8ec039) — phiên Chị Hiền còn hiệu lực, không bị Turnstile chặn; chỉ đọc. Ngày vận hành 04/12 KHÔNG ĐỔI: 0đ/0 HĐ/0 món (Ca 1 mới bắt đầu, chưa phát sinh giao dịch; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = Hóa đơn đều khớp 0; HĐ mới nhất vẫn #2300004580 lúc 01:37 thuộc ngày 03/12) — KHÔNG gọi importsapodata. Đơn chưa hoàn tất ĐỔI 0 → 1 đơn/32.250đ kênh Tại bàn, hiện ỔN ĐỊNH qua 3 lần đọc sau tải lại + cuộn (10:01, 10:01, 10:02; lần tải đầu chưa cuộn vẫn hiện 0 placeholder); Chờ xác nhận 0, Ghi nợ 0 — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:02:00+07:00, OK) và getunpaidorders xác nhận 1/32.250đ. Lưu ý: đơn 32.250đ từng thoáng hiện ở quét 09:23 và 09:41 rồi biến mất ở các quét 09:30–09:57; lần này ổn định 3 lần đọc nên ghi nhận là có đơn, nhưng Sapo không liệt kê từng bàn nên không loại trừ được widget đọc giá trị cached — tiếp tục theo dõi ở các quét sau; chỉ hỏi nhân viên nếu đến lúc chốt ca vẫn không thành hóa đơn cũng không hiện lại. Tháng 12 8.158.750đ/93 HĐ (getmonthsummary, đến hết 03/12).\n\nQuét live 10:10–10:12 ngày 04/12/2026 (browser-task ce095ad5-5cfb-5f51-af60-38f0f537771e; số live đọc 10:10–10:11, đơn chưa thanh toán 10:11–10:12) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 ĐỔI 0đ/0 HĐ/0 món → 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu): HĐ mới #2400004581 lúc 10:09 (E77693 Bàn Chơi - 11, nvien mới, tiền mặt); Giờ Vip 38.250đ, Bò Húc 17.000đ, Trà Vải Joco 15.000đ, JOCO ĐẬU XANH 15.000đ; giảm giá 0đ; 0 HĐ hủy; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp — ĐÃ gọi importsapodata (Ca 1, shiftId 44) và getlive xác nhận 85.250đ/1/4, Ca 1 + Ca 2 = tổng ngày. Đơn chưa hoàn tất ĐỔI 1 đơn/32.250đ kênh Tại bàn → 0 đơn/0đ (đọc sau tải lại + cuộn; Chờ xác nhận 0, Ghi nợ 0) — đơn 32.250đ có thể đã thành HĐ #2400004581 lúc 10:09 (bàn chơi thêm rồi thanh toán gộp 85.250đ); ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:12:00+07:00, OK, snapshot rỗng). Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ + 04/12 85.250đ). CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 không thành HĐ (có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra); widget Doanh thu nhân viên lệch phân bổ; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.\n\nQuét live 10:35–10:37 ngày 04/12/2026 (browser-task 1810a997-bbaa-55d5-a811-91e35448ae6d; số live đọc 10:35–10:36, đơn chưa thanh toán 10:36–10:37) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 KHÔNG ĐỔI so với quét 10:30–10:32: 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu; HĐ mới nhất #2400004581 lúc 10:09; giảm giá 0đ; 0 HĐ hủy; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn đều khớp) — KHÔNG gọi importsapodata (số live không đổi, getlive xác nhận 85.250đ/1/4). Đơn chưa hoàn tất ĐỔI 0 → 1 đơn/2.000đ kênh Tại bàn (đọc sau tải lại + cuộn, xác nhận lại 10:36; Chờ xác nhận 0, Ghi nợ 0 — đơn đang mở chưa thành HĐ nên không có trong danh sách HĐ) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T10:37:00+07:00, OK) và getunpaidorders xác nhận 1/2.000đ. Lưu ý: đơn 2.000đ mới, khác đơn 32.250đ đã thành HĐ #2400004581 lúc 10:09; Sapo không liệt kê từng bàn nên chỉ theo dõi ở các quét sau. Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12). CỜ VẪN MỞ: 1 đơn chưa hoàn tất/113.000đ biến mất 01:28→01:44 có thể gộp vào HĐ #2300004580, chưa xác minh — cần nhân viên kiểm tra; widget Doanh thu nhân viên lệch phân bổ; ảnh sổ chốt Ca 1 + Ca 2 ngày 02/12 và 03/12 chưa gửi.",
+  "totals": {
+    "invoices": 1,
+    "items": 4,
+    "revenue": 85250
+  },
+  "unpaid": {
+    "checked_at": "10:42 ngày 04/12/2026",
+    "unfinished": {
+      "count": 0,
+      "total": 0,
+      "channels": [
+        {
+          "channel": "Tại bàn",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Mang đi",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Giao hàng",
+          "count": 0,
+          "total": 0
+        },
+        {
+          "channel": "Đối tác tích hợp",
+          "count": 0,
+          "total": 0
+        }
+      ]
     },
-    {
-     "channel": "Mang đi",
-     "count": 0,
-     "total": 0
-    },
-    {
-     "channel": "Giao hàng",
-     "count": 0,
-     "total": 0
-    },
-    {
-     "channel": "Đối tác tích hợp",
-     "count": 0,
-     "total": 0
-    }
-   ],
-   "count": 1,
-   "total": 2000
+    "orders": []
+  },
+  "updated_label": "Quét live 10:37 ngày 04/12/2026",
+  "views": {
+    "ca1": [],
+    "ca_ngay": []
   }
- },
- "updated_label": "Quét live 10:37 ngày 04/12/2026",
- "views": {
-  "ca1": [],
-  "ca_ngay": []
- }
 }
