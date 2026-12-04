@@ -45,22 +45,22 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Quét live 11:05–11:07 ngày 04/12/2026 (browser-task 697c3d17-095e-54a9-90c8-00ff9ad8d32e; số live đọc 11:05–11:06, đơn chưa thanh toán 11:06–11:07, xác nhận Tổng quan, Báo cáo doanh thu, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 KHÔNG ĐỔI so với quét 11:00–11:01: 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu; HĐ mới nhất #2400004581 lúc 10:09; giảm giá 0đ; 0 HĐ hủy) — KHÔNG gọi lại importsapodata (số live không đổi). Đơn chưa hoàn tất ĐỔI 1 đơn/42.000đ → 0 đơn/0đ (cả 4 kênh 0; Chờ xác nhận 0, Ghi nợ 0; Tổng quan đã tải lại và cuộn trước khi đọc) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T11:07:00+07:00, OK, snapshot rỗng). Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ + 04/12 85.250đ). CỜ MỚI: 1 đơn/42.000đ biến mất 11:02→11:06 không thành HĐ (đơn 2.000đ lúc 10:51 cũng không thành HĐ) — cần nhân viên kiểm tra.",
+  "source_note": "Quét live 11:10–11:12 ngày 04/12/2026 (browser-task b6589cb4-4e92-5511-9e0b-11d0ee66521a; số live đọc 11:10–11:12, đơn chưa thanh toán 11:11–11:12, xác nhận Tổng quan, Báo cáo doanh thu, Báo cáo mặt hàng và Hóa đơn) — phiên đăng nhập còn hiệu lực (Chị Hiền, Gói Pro), không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 04/12 KHÔNG ĐỔI so với quét 11:05–11:07: 85.250đ/1 HĐ/4 món (Ca 1; Ca 2 chưa bắt đầu; HĐ mới nhất #2400004581 lúc 10:09; giảm giá 0đ; 0 HĐ hủy) — KHÔNG gọi lại importsapodata (số live không đổi). Đơn chưa hoàn tất ĐỔI 0 đơn/0đ → 1 đơn/80.000đ (Tại bàn; Mang đi/Giao hàng/Đối tác 0; Chờ xác nhận 0, Ghi nợ 0; Tổng quan đã tải lại và cuộn trước khi đọc) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-04T11:12:00+07:00, OK). Tháng 12 8.244.000đ/94 HĐ (getmonthsummary, đến hết 04/12: 01/12 2.823.000đ + 02/12 3.032.250đ + 03/12 2.303.500đ + 04/12 85.250đ). CỜ MỚI: đơn 42.000đ biến mất 11:02→11:06 vẫn KHÔNG hiện lại, KHÔNG thành HĐ (số HĐ vẫn 1); đơn 80.000đ hiện tại là đơn khác/mới, xuất hiện sau 11:06 — cần nhân viên kiểm tra.",
   "totals": {
     "invoices": 1,
     "items": 4,
     "revenue": 85250
   },
   "unpaid": {
-    "checked_at": "11:07 ngày 04/12/2026",
+    "checked_at": "11:12 ngày 04/12/2026",
     "unfinished": {
-      "count": 0,
-      "total": 0,
+      "count": 1,
+      "total": 80000,
       "channels": [
         {
           "channel": "Tại bàn",
-          "count": 0,
-          "total": 0
+          "count": 1,
+          "total": 80000
         },
         {
           "channel": "Mang đi",
@@ -81,7 +81,7 @@
     },
     "orders": []
   },
-  "updated_label": "Quét live 11:07 ngày 04/12/2026",
+  "updated_label": "Quét live 11:12 ngày 04/12/2026",
   "views": {
     "ca1": [],
     "ca_ngay": []
