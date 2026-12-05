@@ -52,7 +52,7 @@
   "revenue": 0
  },
  "unpaid": {
-  "checked_at": "08:12 ngày 05/12/2026",
+  "checked_at": "08:20 ngày 05/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -81,7 +81,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 08:12 ngày 05/12/2026",
+ "updated_label": "Quét live 08:20 ngày 05/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
