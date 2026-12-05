@@ -20,10 +20,6 @@
   "revenue": 443000
  },
  "month": {
-  "label": "Tháng 12/2026 lũy kế",
-  "revenue": 12619750,
-  "invoices": 155,
-  "note": "Tính đến hết ngày vận hành 05/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -45,7 +41,11 @@
     "date": "05/12",
     "revenue": 2051000
    }
-  ]
+  ],
+  "invoices": 155,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 05/12/2026",
+  "revenue": 12619750
  },
  "provisional": false,
  "schema": 1,
@@ -56,15 +56,14 @@
   "revenue": 2051000
  },
  "unpaid": {
-  "checked_at": "18:19 ngày 05/12/2026",
+  "checked_at": "18:24 ngày 05/12/2026",
+  "orders": [],
   "unfinished": {
-   "count": 0,
-   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 2,
+     "total": 70000
     },
     {
      "channel": "Mang đi",
@@ -81,11 +80,12 @@
      "count": 0,
      "total": 0
     }
-   ]
-  },
-  "orders": []
+   ],
+   "count": 2,
+   "total": 70000
+  }
  },
- "updated_label": "Quét live 18:19 ngày 05/12/2026",
+ "updated_label": "Quét live 18:24 ngày 05/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": []
