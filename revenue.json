@@ -20,10 +20,6 @@
   "revenue": 208000
  },
  "month": {
-  "label": "Tháng 12/2026 lũy kế",
-  "revenue": 17191500,
-  "invoices": 201,
-  "note": "Tính đến hết ngày vận hành 06/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -49,7 +45,11 @@
     "date": "06/12",
     "revenue": 788000
    }
-  ]
+  ],
+  "invoices": 201,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 06/12/2026",
+  "revenue": 17191500
  },
  "provisional": false,
  "schema": 1,
@@ -60,15 +60,14 @@
   "revenue": 788000
  },
  "unpaid": {
-  "checked_at": "14:04 ngày 06/12/2026",
+  "checked_at": "14:15 ngày 06/12/2026",
+  "orders": [],
   "unfinished": {
-   "count": 10,
-   "total": 425000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 10,
-     "total": 425000
+     "count": 11,
+     "total": 461000
     },
     {
      "channel": "Mang đi",
@@ -85,18 +84,16 @@
      "count": 0,
      "total": 0
     }
-   ]
-  },
-  "orders": []
+   ],
+   "count": 11,
+   "total": 461000
+  }
  },
  "updated_label": "Quét live 14:03 ngày 06/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
-    "name": "Giờ chơi",
-    "qty": 9,
-    "revenue": 464000,
     "items": [
      {
       "name": "Giờ Thường",
@@ -104,12 +101,12 @@
       "revenue": 464000,
       "unit": "lượt"
      }
-    ]
+    ],
+    "name": "Giờ chơi",
+    "qty": 9,
+    "revenue": 464000
    },
    {
-    "name": "Đồ Uống",
-    "qty": 13,
-    "revenue": 208000,
     "items": [
      {
       "name": "Bò Húc",
@@ -165,12 +162,12 @@
       "revenue": 15000,
       "unit": "chai/lon"
      }
-    ]
+    ],
+    "name": "Đồ Uống",
+    "qty": 13,
+    "revenue": 208000
    },
    {
-    "name": "Khác",
-    "qty": 4,
-    "revenue": 116000,
     "items": [
      {
       "name": "Cơ Thuê",
@@ -178,7 +175,10 @@
       "revenue": 116000,
       "unit": "lần"
      }
-    ]
+    ],
+    "name": "Khác",
+    "qty": 4,
+    "revenue": 116000
    }
   ]
  }
