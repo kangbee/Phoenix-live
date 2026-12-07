@@ -57,22 +57,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Ngày vận hành Thứ hai, 07/12/2026 — tổng 1.506.750đ/19 HĐ/45 món. Cập nhật 00:23 ngày 08/12/2026.",
+ "source_note": "Quét live 00:40–00:42 ngày 08/12/2026: ngày 07/12 1.506.750đ/19 HĐ/45 món, không đổi; đơn chưa hoàn tất 0đ — 1 đơn/210.000đ biến mất 00:33–00:40, không thành HĐ mới, cần nhân viên kiểm tra tại quầy.",
  "totals": {
   "invoices": 19,
   "items": 45,
   "revenue": 1506750
  },
  "unpaid": {
-  "checked_at": "00:23 ngày 08/12/2026",
+  "checked_at": "00:42 ngày 08/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 210000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 210000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -93,7 +93,7 @@
   },
   "orders": []
  },
- "updated_label": "00:23 ngày 08/12/2026",
+ "updated_label": "00:42 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
