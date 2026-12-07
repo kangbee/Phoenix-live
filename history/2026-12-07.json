@@ -57,22 +57,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 02:15–02:16 ngày 08/12/2026: ngày 07/12 tăng +133.500đ → 1.735.750đ/22 HĐ/53 món (Ca 1 123.000đ/5/6 đã chốt; Ca 2 1.612.750đ/17/47; HĐ mới +5 món: Giờ Vip +1, Number One +1, Thăng Long +1, Trà Vải Joco +2); chưa hoàn tất 0 đơn/0đ lần thứ 3 liên tiếp (2 đơn/365.750đ biến mất 01:49→01:57 vẫn chưa hiện lại); tháng 12 23.353.750đ/272 HĐ.",
+ "source_note": "Quét live 02:20–02:22 ngày 08/12/2026: ngày 07/12 KHÔNG ĐỔI 1.735.750đ/22 HĐ/53 món (Ca 1 123.000đ/5/6 đã chốt; Ca 2 1.612.750đ/17/47); chưa hoàn tất ĐỔI 0 → 1 đơn/248.000đ Tại bàn (lần đầu khác 0 sau 3 lần đọc 0; Chờ xác nhận 0, Ghi nợ 0); cờ 2 đơn/365.750đ biến mất 01:49→01:57 vẫn mở (tổng đã hoàn tất không tăng, 248.000đ mới chênh 117.750đ); tháng 12 23.353.750đ/272 HĐ.",
  "totals": {
   "invoices": 22,
   "items": 53,
   "revenue": 1735750
  },
  "unpaid": {
-  "checked_at": "02:16 ngày 08/12/2026",
+  "checked_at": "02:22 ngày 08/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 248000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 248000
     },
     {
      "channel": "Mang đi",
@@ -93,7 +93,7 @@
   },
   "orders": []
  },
- "updated_label": "02:16 ngày 08/12/2026",
+ "updated_label": "02:22 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
