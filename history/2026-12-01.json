@@ -33,7 +33,7 @@
   },
   "provisional": false,
   "schema": 1,
-  "source_note": "Chốt ngày 07:11–07:15 ngày 02/12/2026 (browser-task bc242d33-46ae-5e07-a89c-c79328a2d5b1; runtime đo 07:11–07:15) — phiên đăng nhập Chị Hiền còn hiệu lực, không bị Turnstile chặn; chỉ đọc, không tạo/sửa/xóa đơn. Ngày vận hành 01/12 KHÔNG ĐỔI so với quét 06:34: 2.823.000đ/37 HĐ/79 món (Ca 1 1.121.000đ/18/31 đã chốt, Ca 2 1.702.000đ/19/48 đã chốt; HĐ cuối #2400004524 lúc 02:13 189.000đ; không có HĐ mới 06:34–07:00; dãy HĐ liên tục #2400004488–#2400004524; giảm giá 0đ; toàn bộ tiền mặt 2.823.000đ; Tổng quan = Báo cáo doanh thu = Báo cáo mặt hàng = danh sách Hóa đơn khớp nhau) — KHÔNG gọi lại importsapodata (số không đổi, Ca 2 đã nạp đủ qua các quét live); getlive xác nhận ngày 01/12 2.823.000đ/37/79 (Ca 1 + Ca 2 khớp; đầu mục: Giờ chơi 1.492.000đ/25, Combo 634.000đ/10, Đồ Uống 486.000đ/33, Thuốc Lá 130.000đ/6, Khác 73.000đ/4, Đồ Ăn 8.000đ/1). Đơn chưa hoàn tất 0 đơn/0đ lúc 07:15 (đã tải lại trang Tổng quan + cuộn; chờ xác nhận thanh toán 0, ghi nợ 0) — ĐÃ gọi importUnpaidOrders (scannedAt 2026-12-02T07:15:00+07:00, OK, snapshot rỗng). Tháng 12 2.823.000đ/37 HĐ (getmonthsummary, đến hết 01/12).",
+  "source_note": "Ngày vận hành Thứ ba, 01/12/2026 — tổng 2.823.000đ/37 HĐ/79 món. Cập nhật Chốt ngày 07:15 ngày 02/12/2026.",
   "totals": {
     "invoices": 37,
     "items": 79,
