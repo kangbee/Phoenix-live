@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 18,
-  "items": 43,
-  "revenue": 1385000
+  "invoices": 19,
+  "items": 46,
+  "revenue": 1443000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-08",
  "day_label": "Thứ ba, 08/12/2026",
  "drinks": {
-  "qty": 30,
-  "revenue": 455000
+  "qty": 31,
+  "revenue": 465000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 25896750,
-  "invoices": 306,
+  "revenue": 25954750,
+  "invoices": 307,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,20 +55,20 @@
    },
    {
     "date": "08/12",
-    "revenue": 2206000
+    "revenue": 2264000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:43–23:45 ngày 08/12/2026: ngày 2.206.000đ/33 HĐ/68 món, không đổi so với 23:37 (Ca 1 đã chốt 821.000đ; Ca 2 1.385.000đ/18 HĐ/43 món; không có HĐ mới); chưa hoàn tất 0 đơn/0đ, không đổi, đọc 2 lần; chờ xác nhận/ghi nợ 0; tháng 12 25.896.750đ/306 HĐ.",
+ "source_note": "Quét live 23:48–23:50 ngày 08/12/2026: ngày 2.264.000đ/34 HĐ/71 món, tăng 58.000đ/1 HĐ/3 món so với 23:45 (HĐ mới #4794 lúc 23:48); Ca 1 đã chốt 821.000đ; Ca 2 1.443.000đ/19 HĐ/46 món; chưa hoàn tất 0 đơn/0đ; chờ xác nhận/ghi nợ 0; tháng 12 25.954.750đ/307 HĐ.",
  "totals": {
-  "invoices": 33,
-  "items": 68,
-  "revenue": 2206000
+  "invoices": 34,
+  "items": 71,
+  "revenue": 2264000
  },
  "unpaid": {
-  "checked_at": "23:45 ngày 08/12/2026",
+  "checked_at": "23:50 ngày 08/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -97,14 +97,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 23:45 ngày 08/12/2026",
+ "updated_label": "Quét live 23:50 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 25,
-    "revenue": 1257000,
+    "qty": 26,
+    "revenue": 1285000,
     "items": [
      {
       "name": "Giờ Vip",
@@ -114,8 +114,8 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 15,
-      "revenue": 690000,
+      "qty": 16,
+      "revenue": 718000,
       "unit": "lượt"
      }
     ]
@@ -141,8 +141,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 30,
-    "revenue": 455000,
+    "qty": 31,
+    "revenue": 465000,
     "items": [
      {
       "name": "Tiền Hải Ngọt",
@@ -164,8 +164,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 1,
-      "revenue": 10000,
+      "qty": 2,
+      "revenue": 20000,
       "unit": "chai/lon"
      },
      {
@@ -226,13 +226,13 @@
    },
    {
     "name": "Thuốc Lá",
-    "qty": 4,
-    "revenue": 95000,
+    "qty": 5,
+    "revenue": 115000,
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000,
+      "qty": 3,
+      "revenue": 60000,
       "unit": "bao"
      },
      {
