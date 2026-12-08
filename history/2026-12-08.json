@@ -61,14 +61,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:30–16:31 ngày 08/12/2026: ngày vận hành 08/12 KHÔNG ĐỔI 411.750đ/10 HĐ/12 món (Ca 1 411.750đ, Ca 2 0đ, không HĐ mới từ 15:51); chưa hoàn tất 5 đơn/149.250đ (Tại bàn, không đổi so với 16:27); chờ xác nhận/ghi nợ 0; tháng 12 24.102.500đ/283 HĐ.",
+ "source_note": "Quét live 16:40–16:42 ngày 08/12/2026: ngày vận hành 08/12 KHÔNG ĐỔI 411.750đ/10 HĐ/12 món (Ca 1 411.750đ, Ca 2 0đ, không HĐ mới từ 15:51); chưa hoàn tất 5 đơn/149.250đ (Tại bàn, không đổi so với 16:31); chờ xác nhận/ghi nợ 0; tháng 12 24.102.500đ/283 HĐ.",
  "totals": {
   "invoices": 10,
   "items": 12,
   "revenue": 411750
  },
  "unpaid": {
-  "checked_at": "16:31 ngày 08/12/2026",
+  "checked_at": "16:42 ngày 08/12/2026",
   "unfinished": {
    "count": 5,
    "total": 149250,
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:31 ngày 08/12/2026",
+ "updated_label": "Quét live 16:42 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
