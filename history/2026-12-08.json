@@ -61,22 +61,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:56–12:57 ngày 08/12/2026: ngày vận hành 08/12 20.250đ/1 HĐ/1 món (Ca 1: Giờ Vip 20.250đ — HĐ #2400004761 lúc 12:54, Bàn Chơi - 7, nvien mới; Ca 2 chưa bắt đầu); chưa hoàn tất 0 đơn/0đ; cờ mở: đơn 248.000đ biến mất 02:32 ngày 07/12 vẫn không thành HĐ — cần nhân viên xác minh; tháng 12 23.711.000đ/274 HĐ (đến hết 08/12); phiên Sapo còn hiệu lực.",
+ "source_note": "Quét live 13:05–13:06 ngày 08/12/2026: ngày vận hành 08/12 20.250đ/1 HĐ/1 món, không đổi so với 12:57 (Ca 1: Giờ Vip 20.250đ — HĐ #2400004761 lúc 12:54; Ca 2 chưa bắt đầu); chưa hoàn tất MỚI 1 đơn/2.250đ (Tại bàn, xuất hiện 12:57–13:06, chưa thành HĐ); chờ xác nhận/ghi nợ 0 đơn; cờ mở: đơn 248.000đ biến mất 02:32 ngày 07/12 vẫn không thành HĐ — cần nhân viên xác minh; tháng 12 23.711.000đ/274 HĐ (đến hết 08/12); phiên Sapo còn hiệu lực.",
  "totals": {
   "invoices": 1,
   "items": 1,
   "revenue": 20250
  },
  "unpaid": {
-  "checked_at": "12:57 ngày 08/12/2026",
+  "checked_at": "13:06 ngày 08/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 2250,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 2250
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 12:57 ngày 08/12/2026",
+ "updated_label": "Quét live 13:06 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
