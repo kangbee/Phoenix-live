@@ -61,22 +61,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:40–14:43 ngày 08/12/2026: ngày vận hành 08/12 123.750đ/4 HĐ/4 món, tăng 63.000đ so với 14:33 (Giờ Vip ×2 60.750đ, Combo 39 53.000đ, Tiền Hải Ngọt 10.000đ; HĐ mới #2400004763 14:40, #2400004764 14:41); chưa hoàn tất hiện lại 6 đơn/241.000đ rồi về 5 đơn/202.000đ — CỜ MỚI: 1 đơn/39.000đ giảm không khớp HĐ nào; chờ xác nhận/ghi nợ 0 đơn; tháng 12 23.814.500đ/277 HĐ.",
+ "source_note": "Quét live 14:50–14:52 ngày 08/12/2026: ngày vận hành 08/12 123.750đ/4 HĐ/4 món, không đổi so với 14:43 (Giờ Vip ×2 60.750đ, Combo 39 53.000đ, Tiền Hải Ngọt 10.000đ; không có HĐ mới); chưa hoàn tất 5 đơn/202.000đ → 0 đơn/0đ — CỜ MỚI: 202.000đ biến mất không thành HĐ, cần nhân viên xác minh; chờ xác nhận/ghi nợ 0 đơn; tháng 12 23.814.500đ/277 HĐ.",
  "totals": {
   "invoices": 4,
   "items": 4,
   "revenue": 123750
  },
  "unpaid": {
-  "checked_at": "14:43 ngày 08/12/2026",
+  "checked_at": "14:52 ngày 08/12/2026",
   "unfinished": {
-   "count": 5,
-   "total": 202000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 202000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 14:43 ngày 08/12/2026",
+ "updated_label": "Quét live 14:52 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
