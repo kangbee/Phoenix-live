@@ -1,6 +1,98 @@
 {
   "days": [
     {
+      "day": "2026-12-08",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-07",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-06",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-05",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-04",
+      "has_detail": false
+    },
+    {
+      "day": "2026-12-03",
+      "has_detail": false
+    },
+    {
+      "day": "2026-12-02",
+      "has_detail": false
+    },
+    {
+      "day": "2026-12-01",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-30",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-29",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-28",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-27",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-26",
+      "has_detail": false
+    },
+    {
+      "day": "2026-11-25",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-24",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-23",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-22",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-21",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-20",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-19",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-18",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-17",
+      "has_detail": true
+    },
+    {
+      "day": "2026-11-16",
+      "has_detail": true
+    },
+    {
       "day": "2026-11-15",
       "has_detail": true
     },

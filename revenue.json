@@ -1,6 +1,6 @@
 {
  "ca1": {
-  "closed": false,
+  "closed": true,
   "invoices": 15,
   "items": 25,
   "revenue": 821000
@@ -61,22 +61,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:30–18:32 ngày 08/12/2026: ngày vận hành 08/12 KHÔNG ĐỔI 821.000đ/15 HĐ/25 món (Ca 1 821.000đ, Ca 2 0đ, không HĐ mới sau #2400004775 lúc 18:10); chưa hoàn tất vẫn 1 đơn/50.000đ (Tại bàn, kiểm chứng 2 lần 18:31 và 18:32 — bàn vẫn chơi, không thành HĐ); chờ xác nhận/ghi nợ 0; tháng 12 24.511.750đ/288 HĐ.",
+ "source_note": "Chốt Ca 1 19:12–19:16 ngày 08/12/2026: Ca 1 ĐÃ CHỐT 821.000đ/15 HĐ/25 món (không đổi so với quét live 18:32); HĐ #2400004761–#2400004775, HĐ cuối #4775 lúc 18:10; giảm giá 0đ, 0 HĐ hủy; chưa hoàn tất 1 đơn/81.000đ (Tại bàn, kiểm chứng 2 lần — tăng 31.000đ so với 50.000đ lúc 18:32, bàn vẫn chơi gọi thêm); chờ xác nhận/ghi nợ 0; tháng 12 24.511.750đ/288 HĐ.",
  "totals": {
   "invoices": 15,
   "items": 25,
   "revenue": 821000
  },
  "unpaid": {
-  "checked_at": "18:32 ngày 08/12/2026",
+  "checked_at": "19:16 ngày 08/12/2026",
   "unfinished": {
    "count": 1,
-   "total": 50000,
+   "total": 81000,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 1,
-     "total": 50000
+     "total": 81000
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 18:32 ngày 08/12/2026",
+ "updated_label": "Chốt Ca 1 19:16 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
