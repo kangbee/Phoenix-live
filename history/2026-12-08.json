@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 5,
-  "items": 10,
-  "revenue": 313000
+  "invoices": 6,
+  "items": 11,
+  "revenue": 369000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 24824750,
-  "invoices": 293,
+  "revenue": 24880750,
+  "invoices": 294,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,20 +55,20 @@
    },
    {
     "date": "08/12",
-    "revenue": 1134000
+    "revenue": 1190000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:04–21:07 ngày 08/12/2026: ngày 1.134.000đ/20 HĐ/35 món, TĂNG 123.000đ so với 20:58 (2 HĐ mới #2400004779 52.000đ lúc 20:58, #2400004780 71.000đ lúc 21:02, Hoàng Hà); Ca 1 đã chốt 821.000đ; Ca 2 313.000đ/5 HĐ/10 món; chưa hoàn tất 9 đơn/304.000đ (Tại bàn), giảm 1 đơn nhưng tăng 41.750đ; chờ xác nhận/ghi nợ 0; tháng 12 24.824.750đ/293 HĐ.",
+ "source_note": "Quét live 21:12–21:15 ngày 08/12/2026: ngày 1.190.000đ/21 HĐ/36 món, TĂNG 56.000đ so với 21:07 (HĐ mới #2400004781 lúc 21:12, Giờ Thường 56.000đ, Bàn Chơi - 3, Hoàng Hà); Ca 1 đã chốt 821.000đ; Ca 2 369.000đ/6 HĐ/11 món; chưa hoàn tất 9 đơn/304.000đ (Tại bàn) không đổi; chờ xác nhận/ghi nợ 0; tháng 12 24.880.750đ/294 HĐ.",
  "totals": {
-  "invoices": 20,
-  "items": 35,
-  "revenue": 1134000
+  "invoices": 21,
+  "items": 36,
+  "revenue": 1190000
  },
  "unpaid": {
-  "checked_at": "21:07 ngày 08/12/2026",
+  "checked_at": "21:15 ngày 08/12/2026",
   "unfinished": {
    "count": 9,
    "total": 304000,
@@ -97,14 +97,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:07 ngày 08/12/2026",
+ "updated_label": "Quét live 21:15 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 12,
-    "revenue": 538000,
+    "qty": 13,
+    "revenue": 594000,
     "items": [
      {
       "name": "Giờ Vip",
@@ -114,8 +114,8 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 322000,
+      "qty": 8,
+      "revenue": 378000,
       "unit": "lượt"
      }
     ]
