@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 2,
-  "items": 2,
-  "revenue": 60750
+  "invoices": 4,
+  "items": 4,
+  "revenue": 123750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-08",
  "day_label": "Thứ ba, 08/12/2026",
  "drinks": {
-  "qty": 0,
-  "revenue": 0
+  "qty": 1,
+  "revenue": 10000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 23751500,
-  "invoices": 275,
+  "revenue": 23814500,
+  "invoices": 277,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,28 +55,28 @@
    },
    {
     "date": "08/12",
-    "revenue": 60750
+    "revenue": 123750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:20–14:22 ngày 08/12/2026: ngày vận hành 08/12 60.750đ/2 HĐ/2 món, không đổi so với 14:10 (Ca 1 Giờ Vip ×2 60.750đ, HĐ mới nhất #2400004762 lúc 13:27); chưa hoàn tất về 0/0 — CỜ MỚI: 6 đơn/241.000đ biến mất 14:10→14:22, không thành HĐ, không HĐ hủy, cần nhân viên xác minh; chờ xác nhận/ghi nợ 0 đơn; tháng 12 23.751.500đ/275 HĐ.",
+ "source_note": "Quét live 14:40–14:43 ngày 08/12/2026: ngày vận hành 08/12 123.750đ/4 HĐ/4 món, tăng 63.000đ so với 14:33 (Giờ Vip ×2 60.750đ, Combo 39 53.000đ, Tiền Hải Ngọt 10.000đ; HĐ mới #2400004763 14:40, #2400004764 14:41); chưa hoàn tất hiện lại 6 đơn/241.000đ rồi về 5 đơn/202.000đ — CỜ MỚI: 1 đơn/39.000đ giảm không khớp HĐ nào; chờ xác nhận/ghi nợ 0 đơn; tháng 12 23.814.500đ/277 HĐ.",
  "totals": {
-  "invoices": 2,
-  "items": 2,
-  "revenue": 60750
+  "invoices": 4,
+  "items": 4,
+  "revenue": 123750
  },
  "unpaid": {
-  "checked_at": "14:22 ngày 08/12/2026",
+  "checked_at": "14:43 ngày 08/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 5,
+   "total": 202000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 5,
+     "total": 202000
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 14:22 ngày 08/12/2026",
+ "updated_label": "Quét live 14:43 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -111,6 +111,32 @@
       "qty": 2,
       "revenue": 60750,
       "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 53000,
+    "items": [
+     {
+      "name": "Combo 39",
+      "qty": 1,
+      "revenue": 53000,
+      "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Đồ Uống",
+    "qty": 1,
+    "revenue": 10000,
+    "items": [
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "chai/lon"
      }
     ]
    }
