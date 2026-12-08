@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 13,
-  "items": 17,
-  "revenue": 586750
+  "invoices": 14,
+  "items": 19,
+  "revenue": 663000
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 24277500,
-  "invoices": 286,
+  "revenue": 24353750,
+  "invoices": 287,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,28 +55,28 @@
    },
    {
     "date": "08/12",
-    "revenue": 586750
+    "revenue": 663000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:15–17:16 ngày 08/12/2026: ngày vận hành 08/12 KHÔNG ĐỔI 586.750đ/13 HĐ/17 món (Ca 1 586.750đ, Ca 2 0đ, không HĐ mới từ 17:06); chưa hoàn tất 2 đơn/86.000đ (Tại bàn, không đổi); chờ xác nhận/ghi nợ 0; tháng 12 24.277.500đ/286 HĐ.",
+ "source_note": "Quét live 17:30–17:31 ngày 08/12/2026: ngày vận hành 08/12 663.000đ/14 HĐ/19 món (Ca 1 663.000đ, Ca 2 0đ; +76.250đ/1 HĐ/2 món so với 17:08: HĐ #2400004774 76.250đ lúc 17:24); chưa hoàn tất 2 đơn/178.000đ (Tại bàn, vẫn 2 đơn, +92.000đ); chờ xác nhận/ghi nợ 0; tháng 12 24.353.750đ/287 HĐ.",
  "totals": {
-  "invoices": 13,
-  "items": 17,
-  "revenue": 586750
+  "invoices": 14,
+  "items": 19,
+  "revenue": 663000
  },
  "unpaid": {
-  "checked_at": "17:16 ngày 08/12/2026",
+  "checked_at": "17:31 ngày 08/12/2026",
   "unfinished": {
    "count": 2,
-   "total": 86000,
+   "total": 178000,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 2,
-     "total": 86000
+     "total": 178000
     },
     {
      "channel": "Mang đi",
@@ -97,19 +97,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 17:16 ngày 08/12/2026",
+ "updated_label": "Quét live 17:31 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 7,
-    "revenue": 262750,
+    "qty": 8,
+    "revenue": 319000,
     "items": [
      {
       "name": "Giờ Vip",
-      "qty": 3,
-      "revenue": 114750,
+      "qty": 4,
+      "revenue": 171000,
       "unit": "lượt"
      },
      {
@@ -167,6 +167,19 @@
       "qty": 1,
       "revenue": 10000,
       "unit": "chai/lon"
+     }
+    ]
+   },
+   {
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 20000,
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 1,
+      "revenue": 20000,
+      "unit": "bao"
      }
     ]
    }
