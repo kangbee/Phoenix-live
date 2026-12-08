@@ -61,22 +61,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:34–21:35 ngày 08/12/2026: ngày 1.455.000đ/24 HĐ/43 món, TĂNG 128.000đ so với 21:30 (HĐ mới #2400004784 lúc 21:32, Giờ Thường 76.000đ + Saigon Bạc 25.000đ + Bò Húc 17.000đ + Tiền Hải Ngọt 10.000đ, Bàn Chơi - 1, Hoàng Hà); Ca 1 đã chốt 821.000đ; Ca 2 634.000đ/9 HĐ/18 món; chưa hoàn tất 0đ (7 đơn/389.250đ biến mất, chỉ 128.000đ thành HĐ — chênh 261.250đ, cờ đối chiếu); chờ xác nhận/ghi nợ 0; tháng 12 25.145.750đ/297 HĐ.",
+ "source_note": "Quét live 21:39–21:41 ngày 08/12/2026: ngày 1.455.000đ/24 HĐ/43 món, KHÔNG ĐỔI so với 21:35 (không có HĐ mới; Ca 1 đã chốt 821.000đ; Ca 2 634.000đ/9 HĐ/18 món); chưa hoàn tất 6 đơn/271.250đ (Tại bàn) — hiện lại sau số 0 lúc 21:35; cờ 21:30 ĐÃ RÕ: 7 đơn/389.250đ = 1 đơn thành HĐ #4784 (128.000đ) + 6 đơn còn 271.250đ (+10.000đ phát sinh); chờ xác nhận/ghi nợ 0; tháng 12 25.145.750đ/297 HĐ.",
  "totals": {
   "invoices": 24,
   "items": 43,
   "revenue": 1455000
  },
  "unpaid": {
-  "checked_at": "21:35 ngày 08/12/2026",
+  "checked_at": "21:41 ngày 08/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 6,
+   "total": 271250,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 6,
+     "total": 271250
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:35 ngày 08/12/2026",
+ "updated_label": "Quét live 21:41 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
