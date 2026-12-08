@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 13,
-  "items": 26,
-  "revenue": 932750
+  "invoices": 16,
+  "items": 36,
+  "revenue": 1216000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-08",
  "day_label": "Thứ ba, 08/12/2026",
  "drinks": {
-  "qty": 20,
-  "revenue": 296000
+  "qty": 26,
+  "revenue": 394000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 25444500,
-  "invoices": 301,
+  "revenue": 25727750,
+  "invoices": 304,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,28 +55,28 @@
    },
    {
     "date": "08/12",
-    "revenue": 1753750
+    "revenue": 2037000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:50–21:55 ngày 08/12/2026: ngày 1.753.750đ/28 HĐ/51 món, tăng 196.250đ/2 HĐ so với 21:47 (HĐ mới #4787 lúc 21:50, 51.750đ Giờ Vip; #4788 lúc 21:53, 144.500đ Giờ Vip + Bò Húc ×4, đều Hoàng Hà); Ca 1 đã chốt 821.000đ; Ca 2 932.750đ/13 HĐ/26 món; chưa hoàn tất 3 đơn/149.250đ (Tại bàn), giảm từ 4 đơn/267.000đ; chờ xác nhận/ghi nợ 0; tháng 12 25.444.500đ/301 HĐ.",
+ "source_note": "Quét live 22:06–22:08 ngày 08/12/2026: ngày 2.037.000đ/31 HĐ/61 món, tăng 283.250đ/3 HĐ so với 21:55 (HĐ mới #4789 lúc 22:04, 192.500đ Bò Húc ×4 + Giờ Vip; #4790 lúc 22:05, 80.750đ Cơ Thuê + Giờ Vip; #4791 lúc 22:06, 10.000đ Giờ Thường, đều Hoàng Hà); Ca 1 đã chốt 821.000đ; Ca 2 1.216.000đ/16 HĐ/36 món; chưa hoàn tất 1 đơn/2.000đ (Tại bàn), giảm từ 3 đơn/149.250đ; chờ xác nhận/ghi nợ 0; tháng 12 25.727.750đ/304 HĐ.",
  "totals": {
-  "invoices": 28,
-  "items": 51,
-  "revenue": 1753750
+  "invoices": 31,
+  "items": 61,
+  "revenue": 2037000
  },
  "unpaid": {
-  "checked_at": "21:55 ngày 08/12/2026",
+  "checked_at": "22:08 ngày 08/12/2026",
   "unfinished": {
-   "count": 3,
-   "total": 149250,
+   "count": 1,
+   "total": 2000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 149250
+     "count": 1,
+     "total": 2000
     },
     {
      "channel": "Mang đi",
@@ -97,25 +97,25 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:55 ngày 08/12/2026",
+ "updated_label": "Quét live 22:08 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 20,
-    "revenue": 1022750,
+    "qty": 23,
+    "revenue": 1179000,
     "items": [
      {
       "name": "Giờ Vip",
-      "qty": 8,
-      "revenue": 420750,
+      "qty": 10,
+      "revenue": 567000,
       "unit": "lượt"
      },
      {
       "name": "Giờ Thường",
-      "qty": 12,
-      "revenue": 602000,
+      "qty": 13,
+      "revenue": 612000,
       "unit": "lượt"
      }
     ]
@@ -141,8 +141,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 20,
-    "revenue": 296000,
+    "qty": 26,
+    "revenue": 394000,
     "items": [
      {
       "name": "Tiền Hải Ngọt",
@@ -176,8 +176,8 @@
      },
      {
       "name": "O độ",
-      "qty": 1,
-      "revenue": 15000,
+      "qty": 2,
+      "revenue": 30000,
       "unit": "chai/lon"
      },
      {
@@ -188,8 +188,8 @@
      },
      {
       "name": "Sting Đỏ",
-      "qty": 2,
-      "revenue": 30000,
+      "qty": 3,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
@@ -200,8 +200,8 @@
      },
      {
       "name": "Bò Húc",
-      "qty": 6,
-      "revenue": 102000,
+      "qty": 10,
+      "revenue": 170000,
       "unit": "chai/lon"
      }
     ]
@@ -240,14 +240,20 @@
    },
    {
     "name": "Khác",
-    "qty": 1,
-    "revenue": 10000,
+    "qty": 2,
+    "revenue": 39000,
     "items": [
      {
       "name": "Bài",
       "qty": 1,
       "revenue": 10000,
       "unit": "bộ"
+     },
+     {
+      "name": "Cơ Thuê",
+      "qty": 1,
+      "revenue": 29000,
+      "unit": "lần"
      }
     ]
    }
