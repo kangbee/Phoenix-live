@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 12,
-  "items": 14,
-  "revenue": 489750
+  "invoices": 13,
+  "items": 17,
+  "revenue": 586750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-08",
  "day_label": "Thứ ba, 08/12/2026",
  "drinks": {
-  "qty": 3,
-  "revenue": 36000
+  "qty": 5,
+  "revenue": 61000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 24180500,
-  "invoices": 285,
+  "revenue": 24277500,
+  "invoices": 286,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,28 +55,28 @@
    },
    {
     "date": "08/12",
-    "revenue": 489750
+    "revenue": 586750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:50–16:55 ngày 08/12/2026: ngày vận hành 08/12 489.750đ/12 HĐ/14 món (Ca 1 489.750đ, Ca 2 0đ; +78.000đ/2 HĐ so với 16:42: HĐ #2400004771 24.000đ 16:47, #2400004772 54.000đ 16:50); chưa hoàn tất 3 đơn/145.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; tháng 12 24.180.500đ/285 HĐ.",
+ "source_note": "Quét live 17:06–17:08 ngày 08/12/2026: ngày vận hành 08/12 586.750đ/13 HĐ/17 món (Ca 1 586.750đ, Ca 2 0đ; +97.000đ/1 HĐ so với 16:55: HĐ #2400004773 97.000đ 17:06); chưa hoàn tất 2 đơn/86.000đ (Tại bàn, giảm 1 đơn/59.000đ); chờ xác nhận/ghi nợ 0; tháng 12 24.277.500đ/286 HĐ.",
  "totals": {
-  "invoices": 12,
-  "items": 14,
-  "revenue": 489750
+  "invoices": 13,
+  "items": 17,
+  "revenue": 586750
  },
  "unpaid": {
-  "checked_at": "16:55 ngày 08/12/2026",
+  "checked_at": "17:08 ngày 08/12/2026",
   "unfinished": {
-   "count": 3,
-   "total": 145000,
+   "count": 2,
+   "total": 86000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 145000
+     "count": 2,
+     "total": 86000
     },
     {
      "channel": "Mang đi",
@@ -97,14 +97,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:55 ngày 08/12/2026",
+ "updated_label": "Quét live 17:08 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 6,
-    "revenue": 190750,
+    "qty": 7,
+    "revenue": 262750,
     "items": [
      {
       "name": "Giờ Vip",
@@ -114,8 +114,8 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 76000,
+      "qty": 4,
+      "revenue": 148000,
       "unit": "lượt"
      }
     ]
@@ -141,8 +141,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 36000,
+    "qty": 5,
+    "revenue": 61000,
     "items": [
      {
       "name": "Tiền Hải Ngọt",
@@ -154,6 +154,18 @@
       "name": "Latte Socola",
       "qty": 1,
       "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Nho",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 1,
+      "revenue": 10000,
       "unit": "chai/lon"
      }
     ]
