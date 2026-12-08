@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 6,
-  "revenue": 189750
+  "invoices": 6,
+  "items": 8,
+  "revenue": 249750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-08",
  "day_label": "Thứ ba, 08/12/2026",
  "drinks": {
-  "qty": 2,
-  "revenue": 26000
+  "qty": 3,
+  "revenue": 36000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 23880500,
-  "invoices": 278,
+  "revenue": 23940500,
+  "invoices": 279,
   "note": "Tính đến hết ngày vận hành 08/12/2026",
   "daily": [
    {
@@ -55,28 +55,28 @@
    },
    {
     "date": "08/12",
-    "revenue": 189750
+    "revenue": 249750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 15:20–15:22 ngày 08/12/2026: ngày vận hành 08/12 189.750đ/5 HĐ/6 món, không đổi so với 15:10; chưa hoàn tất 4 đơn/210.000đ → 5 đơn/212.000đ — đơn 2.000đ 'biến mất' lúc 15:10 đã hiện lại (đúng mẫu widget nhấp nháy); chờ xác nhận/ghi nợ 0; tháng 12 23.880.500đ/278 HĐ.",
+ "source_note": "Quét live 15:30–15:32 ngày 08/12/2026: ngày vận hành 08/12 249.750đ/6 HĐ/8 món, tăng 60.000đ so với 15:22 (HĐ mới #2400004766 60.000đ lúc 15:30); chưa hoàn tất 5 đơn/212.000đ → 0 đơn/0đ — ~152.000đ biến mất không thành HĐ, CỜ MỚI cần nhân viên xác minh; chờ xác nhận/ghi nợ 0; tháng 12 23.940.500đ/279 HĐ.",
  "totals": {
-  "invoices": 5,
-  "items": 6,
-  "revenue": 189750
+  "invoices": 6,
+  "items": 8,
+  "revenue": 249750
  },
  "unpaid": {
-  "checked_at": "15:22 ngày 08/12/2026",
+  "checked_at": "15:32 ngày 08/12/2026",
   "unfinished": {
-   "count": 5,
-   "total": 212000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 212000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -97,7 +97,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 15:22 ngày 08/12/2026",
+ "updated_label": "Quét live 15:32 ngày 08/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -122,32 +122,38 @@
    },
    {
     "name": "Combo",
-    "qty": 1,
-    "revenue": 53000,
+    "qty": 2,
+    "revenue": 103000,
     "items": [
      {
       "name": "Combo 39",
       "qty": 1,
       "revenue": 53000,
       "unit": "lượt"
+     },
+     {
+      "name": "Combo HS",
+      "qty": 1,
+      "revenue": 50000,
+      "unit": "lượt"
      }
     ]
    },
    {
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 26000,
+    "qty": 3,
+    "revenue": 36000,
     "items": [
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 2,
+      "revenue": 20000,
+      "unit": "chai/lon"
+     },
      {
       "name": "Latte Socola",
       "qty": 1,
       "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000,
       "unit": "chai/lon"
      }
     ]
