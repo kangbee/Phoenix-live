@@ -65,22 +65,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:28–16:30 ngày 09/12/2026: ngày vận hành 09/12 tăng 842.500đ/13 HĐ/19 món lên 858.500đ/14 HĐ/20 món (Ca 1; Ca 2 0); HĐ mới #2400004810 16:25 16.000đ (Boncha Ô Long Đào). Chưa hoàn tất 2 đơn/60.250đ → 0 (tải lại 3 lần đều 0); chờ xác nhận/ghi nợ 0. CỜ MỞ: 2 đơn 60.250đ biến mất không thành HĐ — tổng 5 đơn ~129.000đ mất trong ngày chưa rõ. Tháng 12 26.985.250đ/323 HĐ.",
+ "source_note": "Quét live 16:35–16:38 ngày 09/12/2026: ngày vận hành 09/12 không đổi 858.500đ/14 HĐ/20 món (Ca 1; Ca 2 0), không có HĐ mới sau #2400004810. Chưa hoàn tất 0 → 2 đơn/121.750đ (Tại bàn; tải lại + cuộn, đọc 3 lần ổn định); chờ xác nhận/ghi nợ 0. CỜ MỞ: 5 đơn ~129.000đ mất trong ngày vẫn chưa rõ — 2 đơn 121.750đ hiện tại gần nhưng không bằng, không có HĐ mới giải thích. Tháng 12 26.985.250đ/323 HĐ.",
  "totals": {
   "invoices": 14,
   "items": 20,
   "revenue": 858500
  },
  "unpaid": {
-  "checked_at": "16:30 ngày 09/12/2026",
+  "checked_at": "16:38 ngày 09/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 2,
+   "total": 121750,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 2,
+     "total": 121750
     },
     {
      "channel": "Mang đi",
@@ -101,7 +101,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:30 ngày 09/12/2026",
+ "updated_label": "Quét live 16:38 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
