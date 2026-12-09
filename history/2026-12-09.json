@@ -65,22 +65,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:25–13:27 ngày 09/12/2026: ngày vận hành 09/12 tăng 94.250đ/1 HĐ/4 món lên 338.250đ/4 HĐ/9 món (HĐ mới #2400004800 lúc 13:22, Giờ Vip 47.250đ + đồ uống); CỜ: chưa hoàn tất 6 đơn/297.250đ về 0 không rõ nguyên nhân (chỉ 1 HĐ mới, 0 hủy) — cần đối chiếu POS; chờ xác nhận/ghi nợ 0; tháng 12 26.465.000đ/313 HĐ.",
+ "source_note": "Quét live 13:30–13:32 ngày 09/12/2026: ngày vận hành 09/12 không đổi 338.250đ/4 HĐ/9 món (Ca 1, HĐ #2400004797–#2400004800); chưa hoàn tất về lại 5 đơn/239.000đ (Tại bàn) sau khi quét 13:27 hiện 0 — số 0 là widget tải chưa xong, không mất bàn; chờ xác nhận/ghi nợ 0; tháng 12 26.465.000đ/313 HĐ.",
  "totals": {
   "invoices": 4,
   "items": 9,
   "revenue": 338250
  },
  "unpaid": {
-  "checked_at": "13:27 ngày 09/12/2026",
+  "checked_at": "13:31 ngày 09/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 5,
+   "total": 239000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 5,
+     "total": 239000
     },
     {
      "channel": "Mang đi",
@@ -101,7 +101,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 13:27 ngày 09/12/2026",
+ "updated_label": "Quét live 13:31 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
