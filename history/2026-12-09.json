@@ -65,22 +65,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:40–11:43 ngày 09/12/2026: ngày vận hành 09/12 tăng 41.000đ/1 HĐ/1 món lên 194.000đ/2 HĐ/4 món (+153.000đ, HĐ mới #2400004798 lúc 11:35, 153.000đ, bàn E93086 Bàn Chơi - 5 — đơn chưa hoàn tất 113.000đ có thể đã thành HĐ này); chưa hoàn tất còn 1 đơn/50.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; tháng 12 26.320.750đ/311 HĐ.",
+ "source_note": "Quét live 12:00–12:02 ngày 09/12/2026: ngày vận hành 09/12 không đổi 194.000đ/2 HĐ/4 món (không có HĐ mới sau 11:35); chưa hoàn tất về 0 đơn/0đ (trước đó 1 đơn/50.000đ biến mất không dấu vết — không thành HĐ, không hủy, không vào chờ xác nhận/ghi nợ); chờ xác nhận/ghi nợ 0; tháng 12 26.320.750đ/311 HĐ.",
  "totals": {
   "invoices": 2,
   "items": 4,
   "revenue": 194000
  },
  "unpaid": {
-  "checked_at": "11:43 ngày 09/12/2026",
+  "checked_at": "12:02 ngày 09/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 50000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 50000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -101,7 +101,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 11:43 ngày 09/12/2026",
+ "updated_label": "Quét live 12:02 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
