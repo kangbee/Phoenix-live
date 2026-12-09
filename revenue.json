@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 16,
-  "items": 43,
-  "revenue": 1413250
+  "invoices": 17,
+  "items": 45,
+  "revenue": 1451250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-09",
  "day_label": "Thứ tư, 09/12/2026",
  "drinks": {
-  "qty": 29,
-  "revenue": 406000
+  "qty": 30,
+  "revenue": 416000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 28636500,
-  "invoices": 341,
+  "revenue": 28674500,
+  "invoices": 342,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,28 +59,28 @@
    },
    {
     "date": "09/12",
-    "revenue": 2509750
+    "revenue": 2547750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:34–00:38 ngày 10/12/2026: tổng ngày TĂNG +248.000đ/+2 HĐ/+10 món lên 2.509.750đ/32/69 (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 1.413.250đ/16/43; HĐ mới #2400004827 198.000đ, #2400004828 00:29 50.000đ); chưa hoàn tất 1 đơn/22.000đ (Tại bàn; giảm từ 3 đơn/228.000đ — cờ 5 đơn/237.750đ biến mất 23:43→23:53 vẫn chưa khớp hẳn).",
+ "source_note": "Quét live 00:46–00:50 ngày 10/12/2026: tổng ngày TĂNG +38.000đ/+1 HĐ/+2 món lên 2.547.750đ/33 HĐ/71 món (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 1.451.250đ/17/45; HĐ mới #2400004829 00:43 38.000đ, Bàn Chơi - 1, Hoàng Hà). Chưa hoàn tất 1 đơn/22.000đ → 0 (chờ xác nhận/ghi nợ 0). CỜ MỞ: chênh 42.000đ (00:38) và 5 đơn/237.750đ biến mất 23:43→23:53 vẫn chưa khớp hẳn. Tháng 12 28.674.500đ/342 HĐ.",
  "totals": {
-  "invoices": 32,
-  "items": 69,
-  "revenue": 2509750
+  "invoices": 33,
+  "items": 71,
+  "revenue": 2547750
  },
  "unpaid": {
-  "checked_at": "00:38 ngày 10/12/2026",
+  "checked_at": "00:50 ngày 10/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 22000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 22000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -107,13 +107,13 @@
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 20,
-    "revenue": 1278750,
+    "qty": 21,
+    "revenue": 1306750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 15,
-      "revenue": 948000,
+      "qty": 16,
+      "revenue": 976000,
       "unit": "lượt"
      },
      {
@@ -151,8 +151,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 29,
-    "revenue": 406000,
+    "qty": 30,
+    "revenue": 416000,
     "items": [
      {
       "name": "Bò Húc",
@@ -162,8 +162,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 8,
-      "revenue": 80000,
+      "qty": 9,
+      "revenue": 90000,
       "unit": "chai/lon"
      },
      {
