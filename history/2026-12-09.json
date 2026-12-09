@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 10,
-  "items": 21,
-  "revenue": 851250
+  "invoices": 11,
+  "items": 24,
+  "revenue": 947250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-09",
  "day_label": "Thứ tư, 09/12/2026",
  "drinks": {
-  "qty": 17,
-  "revenue": 266000
+  "qty": 19,
+  "revenue": 296000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 28074500,
-  "invoices": 335,
+  "revenue": 28170500,
+  "invoices": 336,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,28 +59,28 @@
    },
    {
     "date": "09/12",
-    "revenue": 1947750
+    "revenue": 2043750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:29–23:30 ngày 09/12/2026: tổng ngày KHÔNG ĐỔI 1.947.750đ/26 HĐ/47 món (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 851.250đ/10/21, không có HĐ mới sau #2400004822). Chưa hoàn tất ĐỔI 5 đơn/277.750đ → 0 (chờ xác nhận/ghi nợ 0). CỜ MỚI: 5 đơn/277.750đ biến mất 23:21→23:30, không thành HĐ, không hủy — cần đối chiếu quầy/ca trực.",
+ "source_note": "Quét live 23:39–23:43 ngày 09/12/2026: tổng ngày TĂNG +96.000đ/+1 HĐ/+3 món lên 2.043.750đ/27 HĐ/50 món (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 947.250đ/11/24; HĐ mới #2400004823 23:32 96.000đ). Chưa hoàn tất ĐỔI 0 → 5 đơn/237.750đ (Tại bàn; chờ xác nhận/ghi nợ 0). CỜ: 5 đơn này có thể là 5 đơn/277.750đ biến mất lúc 23:30 hiện lại thiếu 40.000đ — cần đối chiếu quầy. Tháng 12 28.170.500đ/336 HĐ.",
  "totals": {
-  "invoices": 26,
-  "items": 47,
-  "revenue": 1947750
+  "invoices": 27,
+  "items": 50,
+  "revenue": 2043750
  },
  "unpaid": {
-  "checked_at": "23:30 ngày 09/12/2026",
+  "checked_at": "23:43 ngày 09/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 5,
+   "total": 237750,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 5,
+     "total": 237750
     },
     {
      "channel": "Mang đi",
@@ -107,13 +107,13 @@
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 14,
-    "revenue": 926750,
+    "qty": 15,
+    "revenue": 992750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 10,
-      "revenue": 650000,
+      "qty": 11,
+      "revenue": 716000,
       "unit": "lượt"
      },
      {
@@ -151,8 +151,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 17,
-    "revenue": 266000,
+    "qty": 19,
+    "revenue": 296000,
     "items": [
      {
       "name": "Bò Húc",
@@ -161,15 +161,21 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Nước Lọc",
+      "name": "Sting Đỏ",
       "qty": 2,
-      "revenue": 20000,
+      "revenue": 30000,
       "unit": "chai/lon"
      },
      {
       "name": "Latte Socola",
       "qty": 2,
       "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000,
       "unit": "chai/lon"
      },
      {
