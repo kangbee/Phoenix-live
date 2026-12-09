@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 1,
-  "items": 1,
-  "revenue": 41000
+  "invoices": 2,
+  "items": 4,
+  "revenue": 194000
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-09",
  "day_label": "Thứ tư, 09/12/2026",
  "drinks": {
-  "qty": 0,
-  "revenue": 0
+  "qty": 2,
+  "revenue": 31000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 26167750,
-  "invoices": 310,
+  "revenue": 26320750,
+  "invoices": 311,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,28 +59,28 @@
    },
    {
     "date": "09/12",
-    "revenue": 41000
+    "revenue": 194000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:20–11:22 ngày 09/12/2026: ngày vận hành 09/12 không đổi 41.000đ/1 HĐ/1 món (Ca 1: HĐ #2400004797 lúc 11:02, Combo 39; Ca 2 chưa tới). Chưa hoàn tất TĂNG 1 đơn/113.000đ → 2 đơn/163.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; cờ '2 đơn biến mất' vẫn mở — đơn 113.000đ còn, thêm đơn 50.000đ; tháng 12 26.167.750đ/310 HĐ.",
+ "source_note": "Quét live 11:40–11:43 ngày 09/12/2026: ngày vận hành 09/12 tăng 41.000đ/1 HĐ/1 món lên 194.000đ/2 HĐ/4 món (+153.000đ, HĐ mới #2400004798 lúc 11:35, 153.000đ, bàn E93086 Bàn Chơi - 5 — đơn chưa hoàn tất 113.000đ có thể đã thành HĐ này); chưa hoàn tất còn 1 đơn/50.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; tháng 12 26.320.750đ/311 HĐ.",
  "totals": {
-  "invoices": 1,
-  "items": 1,
-  "revenue": 41000
+  "invoices": 2,
+  "items": 4,
+  "revenue": 194000
  },
  "unpaid": {
-  "checked_at": "11:22 ngày 09/12/2026",
+  "checked_at": "11:43 ngày 09/12/2026",
   "unfinished": {
-   "count": 2,
-   "total": 163000,
+   "count": 1,
+   "total": 50000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 163000
+     "count": 1,
+     "total": 50000
     },
     {
      "channel": "Mang đi",
@@ -101,10 +101,23 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 11:13 ngày 09/12/2026",
+ "updated_label": "Quét live 11:43 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
+   {
+    "name": "Giờ chơi",
+    "qty": 1,
+    "revenue": 122000,
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 122000,
+      "unit": "lượt"
+     }
+    ]
+   },
    {
     "name": "Combo",
     "qty": 1,
@@ -115,6 +128,25 @@
       "qty": 1,
       "revenue": 41000,
       "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Đồ Uống",
+    "qty": 2,
+    "revenue": 31000,
+    "items": [
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
      }
     ]
    }
