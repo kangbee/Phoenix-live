@@ -1,0 +1,105 @@
+{
+ "ca1": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "ca2": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-09",
+ "day_label": "Thứ tư, 09/12/2026",
+ "drinks": {
+  "qty": 0,
+  "revenue": 0
+ },
+ "month": {
+  "label": "Tháng 12/2026 lũy kế",
+  "revenue": 26126750,
+  "invoices": 309,
+  "note": "Tính đến hết ngày vận hành 08/12/2026",
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   }
+  ]
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Quét live 08:50–08:52 ngày 09/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 09/12 MỚI, CHƯA CÓ DOANH THU 0đ/0 HĐ/0 món (Ca 1 đang chạy, chưa phát sinh; HĐ mới nhất #2400004796 lúc 01:21 thuộc ngày 08/12); chưa hoàn tất 1 đơn/2.000đ (Tại bàn) — ổn định 4 lần đọc, tăng từ 0 lúc 07:15 (lần quét 08:46 ghi 0, đơn 2.000đ thoáng hiện lúc 08:45 rồi biến mất); chờ xác nhận/ghi nợ 0; tháng 12 26.126.750đ/309 HĐ (đến hết 08/12).",
+ "totals": {
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "unpaid": {
+  "checked_at": "08:52 ngày 09/12/2026",
+  "unfinished": {
+   "count": 1,
+   "total": 2000,
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 1,
+     "total": 2000
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ]
+  },
+  "orders": []
+ },
+ "updated_label": "Quét live 08:52 ngày 09/12/2026",
+ "views": {
+  "ca1": [],
+  "ca_ngay": []
+ }
+}

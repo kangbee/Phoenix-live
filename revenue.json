@@ -1,23 +1,23 @@
 {
  "ca1": {
-  "closed": true,
-  "invoices": 15,
-  "items": 25,
-  "revenue": 821000
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
  },
  "ca2": {
-  "closed": true,
-  "invoices": 21,
-  "items": 53,
-  "revenue": 1615000
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
- "day": "2026-12-08",
- "day_label": "Thứ ba, 08/12/2026",
+ "day": "2026-12-09",
+ "day_label": "Thứ tư, 09/12/2026",
  "drinks": {
-  "qty": 35,
-  "revenue": 521000
+  "qty": 0,
+  "revenue": 0
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
@@ -61,22 +61,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "CHỐT NGÀY 07:10–07:17 ngày 09/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày 08/12 KHÔNG ĐỔI so với quét 03:05: 2.436.000đ/36 HĐ/78 món (Ca 1 821.000đ/15/25 đã chốt; Ca 2 1.615.000đ/21/53, Hoàng Hà, HĐ #2400004776–#2400004796, cuối #4796 lúc 01:21). Ca 2 ĐÃ BÀN GIAO 19:27→01:33, chênh 0đ; Ca 1 CHƯA BÀN GIAO (821.000đ). Chưa hoàn tất 0/0đ; chờ xác nhận/ghi nợ 0. Tháng 12 26.126.750đ/309 HĐ.",
+ "source_note": "Quét live 08:50–08:52 ngày 09/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 09/12 MỚI, CHƯA CÓ DOANH THU 0đ/0 HĐ/0 món (Ca 1 đang chạy, chưa phát sinh; HĐ mới nhất #2400004796 lúc 01:21 thuộc ngày 08/12); chưa hoàn tất 1 đơn/2.000đ (Tại bàn) — ổn định 4 lần đọc, tăng từ 0 lúc 07:15 (lần quét 08:46 ghi 0, đơn 2.000đ thoáng hiện lúc 08:45 rồi biến mất); chờ xác nhận/ghi nợ 0; tháng 12 26.126.750đ/309 HĐ (đến hết 08/12).",
  "totals": {
-  "invoices": 36,
-  "items": 78,
-  "revenue": 2436000
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
  },
  "unpaid": {
-  "checked_at": "07:15 ngày 09/12/2026",
+  "checked_at": "08:52 ngày 09/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 2000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 2000
     },
     {
      "channel": "Mang đi",
@@ -97,196 +97,9 @@
   },
   "orders": []
  },
- "updated_label": "Chốt ngày 07:15 ngày 09/12/2026",
+ "updated_label": "Quét live 08:52 ngày 09/12/2026",
  "views": {
   "ca1": [],
-  "ca_ngay": [
-   {
-    "name": "Giờ chơi",
-    "qty": 28,
-    "revenue": 1391000,
-    "items": [
-     {
-      "name": "Giờ Vip",
-      "qty": 10,
-      "revenue": 567000,
-      "unit": "lượt"
-     },
-     {
-      "name": "Giờ Thường",
-      "qty": 18,
-      "revenue": 824000,
-      "unit": "lượt"
-     }
-    ]
-   },
-   {
-    "name": "Combo",
-    "qty": 6,
-    "revenue": 345000,
-    "items": [
-     {
-      "name": "Combo 39",
-      "qty": 1,
-      "revenue": 53000,
-      "unit": "lượt"
-     },
-     {
-      "name": "Combo HS",
-      "qty": 5,
-      "revenue": 292000,
-      "unit": "lượt"
-     }
-    ]
-   },
-   {
-    "name": "Đồ Uống",
-    "qty": 35,
-    "revenue": 521000,
-    "items": [
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 3,
-      "revenue": 30000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Latte Socola",
-      "qty": 4,
-      "revenue": 64000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Warriod Nho",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Nước Lọc",
-      "qty": 3,
-      "revenue": 30000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Trà Boncha Vị Tắc",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "O độ",
-      "qty": 2,
-      "revenue": 30000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "JOCO ĐẬU XANH",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Sting Đỏ",
-      "qty": 3,
-      "revenue": 45000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Boncha Ô Long Đào",
-      "qty": 1,
-      "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Bò Húc",
-      "qty": 10,
-      "revenue": 170000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Warriod Dâu",
-      "qty": 2,
-      "revenue": 30000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Trà Vải Joco",
-      "qty": 3,
-      "revenue": 45000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Nutri Dâu",
-      "qty": 1,
-      "revenue": 16000,
-      "unit": "chai/lon"
-     }
-    ]
-   },
-   {
-    "name": "Thuốc Lá",
-    "qty": 5,
-    "revenue": 115000,
-    "items": [
-     {
-      "name": "Thăng Long",
-      "qty": 3,
-      "revenue": 60000,
-      "unit": "bao"
-     },
-     {
-      "name": "Saigon Bạc",
-      "qty": 1,
-      "revenue": 25000,
-      "unit": "bao"
-     },
-     {
-      "name": "Saigon Dưa Lưới",
-      "qty": 1,
-      "revenue": 30000,
-      "unit": "bao"
-     }
-    ]
-   },
-   {
-    "name": "Đồ Ăn",
-    "qty": 2,
-    "revenue": 25000,
-    "items": [
-     {
-      "name": "VELA ruốc",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "cái"
-     },
-     {
-      "name": "Bimbim Lays",
-      "qty": 1,
-      "revenue": 10000,
-      "unit": "gói"
-     }
-    ]
-   },
-   {
-    "name": "Khác",
-    "qty": 2,
-    "revenue": 39000,
-    "items": [
-     {
-      "name": "Bài",
-      "qty": 1,
-      "revenue": 10000,
-      "unit": "bộ"
-     },
-     {
-      "name": "Cơ Thuê",
-      "qty": 1,
-      "revenue": 29000,
-      "unit": "lần"
-     }
-    ]
-   }
-  ]
+  "ca_ngay": []
  }
 }
