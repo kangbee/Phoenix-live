@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 12,
-  "items": 18,
-  "revenue": 795250
+  "invoices": 13,
+  "items": 19,
+  "revenue": 842500
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 26922000,
-  "invoices": 321,
+  "revenue": 26969250,
+  "invoices": 322,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,20 +59,20 @@
    },
    {
     "date": "09/12",
-    "revenue": 795250
+    "revenue": 842500
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:10–16:13 ngày 09/12/2026: ngày vận hành 09/12 tăng 729.250đ/11 HĐ/17 món lên 795.250đ/12 HĐ/18 món (Ca 1; Ca 2 0); HĐ mới #2400004808 16:07 66.000đ (Combo HS). Chưa hoàn tất 4 đơn/134.750đ → 0 đơn/0đ (chờ xác nhận/ghi nợ 0); chỉ 1 HĐ mới giải thích được 66.000đ, ~68.750đ còn lại chưa rõ — chờ quét sau xác nhận. Tháng 12 26.922.000đ/321 HĐ/764 món.",
+ "source_note": "Quét live 16:18–16:20 ngày 09/12/2026: ngày vận hành 09/12 tăng 795.250đ/12 HĐ/18 món lên 842.500đ/13 HĐ/19 món (Ca 1; Ca 2 0); HĐ mới #2400004809 16:17 47.250đ (Giờ Vip). Chưa hoàn tất vẫn 0 đơn/0đ (chờ xác nhận/ghi nợ 0); 3 đơn ~68.750đ mất từ 16:04 vẫn không hiện lại, không thành HĐ — cờ vẫn mở. Tháng 12 26.969.250đ/322 HĐ/765 món.",
  "totals": {
-  "invoices": 12,
-  "items": 18,
-  "revenue": 795250
+  "invoices": 13,
+  "items": 19,
+  "revenue": 842500
  },
  "unpaid": {
-  "checked_at": "16:12 ngày 09/12/2026",
+  "checked_at": "16:20 ngày 09/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -101,14 +101,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:13 ngày 09/12/2026",
+ "updated_label": "Quét live 16:20 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 169250,
+    "qty": 3,
+    "revenue": 216500,
     "items": [
      {
       "name": "Giờ Thường",
@@ -118,8 +118,8 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 1,
-      "revenue": 47250,
+      "qty": 2,
+      "revenue": 94500,
       "unit": "lượt"
      }
     ]
