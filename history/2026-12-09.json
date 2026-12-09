@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 41000
  },
  "ca2": {
   "closed": false,
@@ -21,9 +21,9 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 26126750,
-  "invoices": 309,
-  "note": "Tính đến hết ngày vận hành 08/12/2026",
+  "revenue": 26167750,
+  "invoices": 310,
+  "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -56,27 +56,31 @@
    {
     "date": "08/12",
     "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 41000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:00–11:03 ngày 09/12/2026: ngày vận hành 09/12 vẫn 0đ/0 HĐ/0 món (Ca 1 đang chạy, chưa phát sinh). Chưa hoàn tất về 0 đơn/0đ (trước đó 2 đơn/114.000đ, tải lại 2 lần vẫn 0; không thành HĐ mới — HĐ mới nhất vẫn #2400004796 lúc 01:21, cờ '2 đơn biến mất' mở lại lần 2, chờ quét sau); chờ xác nhận/ghi nợ 0; tháng 12 26.126.750đ/309 HĐ.",
+ "source_note": "Quét live 11:10–11:13 ngày 09/12/2026: ngày vận hành 09/12 41.000đ/1 HĐ/1 món (Ca 1: HĐ đầu tiên #2400004797 lúc 11:02, Combo 39 41.000đ; trước đó 0đ). Chưa hoàn tất 1 đơn/113.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; cờ '2 đơn biến mất' vẫn mở — 2 đơn/114.000đ lúc 10:42 không thành HĐ, nay còn 1 đơn/113.000đ; tháng 12 26.167.750đ/310 HĐ.",
  "totals": {
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 41000
  },
  "unpaid": {
-  "checked_at": "11:03 ngày 09/12/2026",
+  "checked_at": "11:12 ngày 09/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 113000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 113000
     },
     {
      "channel": "Mang đi",
@@ -97,9 +101,23 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 11:03 ngày 09/12/2026",
+ "updated_label": "Quét live 11:13 ngày 09/12/2026",
  "views": {
   "ca1": [],
-  "ca_ngay": []
+  "ca_ngay": [
+   {
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 41000,
+    "items": [
+     {
+      "name": "Combo 39",
+      "qty": 1,
+      "revenue": 41000,
+      "unit": "lượt"
+     }
+    ]
+   }
+  ]
  }
 }
