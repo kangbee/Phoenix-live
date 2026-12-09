@@ -65,22 +65,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:10–11:13 ngày 09/12/2026: ngày vận hành 09/12 41.000đ/1 HĐ/1 món (Ca 1: HĐ đầu tiên #2400004797 lúc 11:02, Combo 39 41.000đ; trước đó 0đ). Chưa hoàn tất 1 đơn/113.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; cờ '2 đơn biến mất' vẫn mở — 2 đơn/114.000đ lúc 10:42 không thành HĐ, nay còn 1 đơn/113.000đ; tháng 12 26.167.750đ/310 HĐ.",
+ "source_note": "Quét live 11:20–11:22 ngày 09/12/2026: ngày vận hành 09/12 không đổi 41.000đ/1 HĐ/1 món (Ca 1: HĐ #2400004797 lúc 11:02, Combo 39; Ca 2 chưa tới). Chưa hoàn tất TĂNG 1 đơn/113.000đ → 2 đơn/163.000đ (Tại bàn); chờ xác nhận/ghi nợ 0; cờ '2 đơn biến mất' vẫn mở — đơn 113.000đ còn, thêm đơn 50.000đ; tháng 12 26.167.750đ/310 HĐ.",
  "totals": {
   "invoices": 1,
   "items": 1,
   "revenue": 41000
  },
  "unpaid": {
-  "checked_at": "11:12 ngày 09/12/2026",
+  "checked_at": "11:22 ngày 09/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 113000,
+   "count": 2,
+   "total": 163000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 113000
+     "count": 2,
+     "total": 163000
     },
     {
      "channel": "Mang đi",
