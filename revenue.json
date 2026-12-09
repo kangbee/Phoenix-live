@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 13,
-  "items": 19,
-  "revenue": 842500
+  "invoices": 14,
+  "items": 20,
+  "revenue": 858500
  },
  "ca2": {
   "closed": false,
@@ -17,12 +17,12 @@
  "day_label": "Thứ tư, 09/12/2026",
  "drinks": {
   "qty": 6,
-  "revenue": 108000
+  "revenue": 94000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 26969250,
-  "invoices": 322,
+  "revenue": 26985250,
+  "invoices": 323,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,28 +59,28 @@
    },
    {
     "date": "09/12",
-    "revenue": 842500
+    "revenue": 858500
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:24–16:25 ngày 09/12/2026: ngày vận hành 09/12 không đổi 842.500đ/13 HĐ/19 món (Ca 1; Ca 2 0), 0 HĐ mới sau #2400004809. Chưa hoàn tất 0→2 đơn/60.250đ (Tại bàn); chờ xác nhận/ghi nợ 0. 3 đơn ~68.750đ mất từ 16:04 vẫn chưa rõ (2 đơn 60.250đ hiện lại không khớp) — cờ vẫn mở. Tháng 12 26.969.250đ/322 HĐ.",
+ "source_note": "Quét live 16:28–16:30 ngày 09/12/2026: ngày vận hành 09/12 tăng 842.500đ/13 HĐ/19 món lên 858.500đ/14 HĐ/20 món (Ca 1; Ca 2 0); HĐ mới #2400004810 16:25 16.000đ (Boncha Ô Long Đào). Chưa hoàn tất 2 đơn/60.250đ → 0 (tải lại 3 lần đều 0); chờ xác nhận/ghi nợ 0. CỜ MỞ: 2 đơn 60.250đ biến mất không thành HĐ — tổng 5 đơn ~129.000đ mất trong ngày chưa rõ. Tháng 12 26.985.250đ/323 HĐ.",
  "totals": {
-  "invoices": 13,
-  "items": 19,
-  "revenue": 842500
+  "invoices": 14,
+  "items": 20,
+  "revenue": 858500
  },
  "unpaid": {
-  "checked_at": "16:25 ngày 09/12/2026",
+  "checked_at": "16:30 ngày 09/12/2026",
   "unfinished": {
-   "count": 2,
-   "total": 60250,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 60250
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -101,7 +101,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:25 ngày 09/12/2026",
+ "updated_label": "Quét live 16:30 ngày 09/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -146,7 +146,7 @@
    {
     "name": "Đồ Uống",
     "qty": 6,
-    "revenue": 108000,
+    "revenue": 94000,
     "items": [
      {
       "name": "Latte Socola",
@@ -173,10 +173,23 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     }
+    ]
+   },
+   {
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 30000,
+    "items": [
+     {
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000,
-      "unit": "chai/lon"
+      "unit": "bao"
      }
     ]
    }
