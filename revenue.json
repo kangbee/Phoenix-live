@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 7,
-  "items": 15,
-  "revenue": 619250
+  "invoices": 9,
+  "items": 17,
+  "revenue": 727250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 27842500,
-  "invoices": 332,
+  "revenue": 27950500,
+  "invoices": 334,
   "note": "Tính đến hết ngày vận hành 09/12/2026",
   "daily": [
    {
@@ -59,28 +59,28 @@
    },
    {
     "date": "09/12",
-    "revenue": 1715750
+    "revenue": 1823750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:40–22:43 ngày 09/12/2026: tổng ngày KHÔNG ĐỔI 1.715.750đ/23 HĐ/41 món (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 619.250đ/7/15; HĐ mới nhất #2400004819 22:27). Chưa hoàn tất ĐỔI 0 → 5 đơn/170.000đ (Tại bàn; chờ xác nhận/ghi nợ 0). Tháng 12 27.842.500đ/332 HĐ.",
+ "source_note": "Quét live 22:50–22:54 ngày 09/12/2026: tổng ngày TĂNG +108.000đ/+2 HĐ/+2 món lên 1.823.750đ/25 HĐ/43 món (Ca 1 đã chốt 1.096.500đ/16/26; Ca 2 727.250đ/9/17; HĐ mới #2400004820 22:49 34.000đ, #2400004821 22:49 74.000đ). Chưa hoàn tất 5 đơn/170.000đ → 0 (chỉ 2 HĐ mới 108.000đ; 3 đơn ~62.000đ không thành HĐ, không có HĐ hủy — cờ mới, chờ đối chiếu quầy). Tháng 12 27.950.500đ/334 HĐ.",
  "totals": {
-  "invoices": 23,
-  "items": 41,
-  "revenue": 1715750
+  "invoices": 25,
+  "items": 43,
+  "revenue": 1823750
  },
  "unpaid": {
-  "checked_at": "22:43 ngày 09/12/2026",
+  "checked_at": "22:54 ngày 09/12/2026",
   "unfinished": {
-   "count": 5,
-   "total": 170000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 170000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -107,13 +107,13 @@
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 11,
-    "revenue": 752750,
+    "qty": 13,
+    "revenue": 860750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 476000,
+      "qty": 9,
+      "revenue": 584000,
       "unit": "lượt"
      },
      {
@@ -155,33 +155,15 @@
     "revenue": 233000,
     "items": [
      {
+      "name": "Bò Húc",
+      "qty": 7,
+      "revenue": 119000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Latte Socola",
       "qty": 2,
       "revenue": 32000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Latte Caramen",
-      "qty": 1,
-      "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Latte Mãng Cầu",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Trà Boncha Vị Tắc",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Boncha Ô Long Đào",
-      "qty": 1,
-      "revenue": 16000,
       "unit": "chai/lon"
      },
      {
@@ -191,9 +173,27 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Bò Húc",
-      "qty": 7,
-      "revenue": 119000,
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Boncha Vị Tắc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 1,
+      "revenue": 15000,
       "unit": "chai/lon"
      }
     ]
