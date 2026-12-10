@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 38000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 29584750,
-  "invoices": 354,
+  "revenue": 29622750,
+  "invoices": 355,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,28 +63,28 @@
    },
    {
     "date": "10/12",
-    "revenue": 910250
+    "revenue": 948250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:06–20:09 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 KHÔNG ĐỔI: 910.250đ/12 HĐ/22 món (Ca 1 đã chốt 19:15; Ca 2 0đ/0 HĐ tính đến 20:09); chưa hoàn tất GIẢM 8 đơn/168.750đ → 0 đơn/0đ, không thành HĐ — cờ mới cần đối chiếu quầy/Ca 2; chờ xác nhận/ghi nợ 0 đơn",
+ "source_note": "Quét live 20:13–20:18 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 TĂNG +38.000đ/+1 HĐ/+1 món: 948.250đ/13 HĐ/23 món (Ca 1 đã chốt 910.250đ; Ca 2 38.000đ/1 HĐ #2400004842 lúc 20:11, Giờ Thường, Hoàng Hà); chưa hoàn tất 10 đơn/394.500đ (Tại bàn, hiện lại sau số 0 lỗi lúc 20:09) — cờ 8 đơn biến mất ĐÃ ĐÓNG (lỗi widget); chờ xác nhận/ghi nợ 0 đơn. Tháng 12: 29.622.750đ/355 HĐ.",
  "totals": {
-  "invoices": 12,
-  "items": 22,
-  "revenue": 910250
+  "invoices": 13,
+  "items": 23,
+  "revenue": 948250
  },
  "unpaid": {
-  "checked_at": "20:09 ngày 10/12/2026",
+  "checked_at": "20:14 ngày 10/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 10,
+   "total": 394500,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 10,
+     "total": 394500
     },
     {
      "channel": "Mang đi",
@@ -105,19 +105,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 20:09 ngày 10/12/2026",
+ "updated_label": "Quét live 20:18 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 5,
-    "revenue": 462250,
+    "qty": 6,
+    "revenue": 500250,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 172000,
+      "qty": 4,
+      "revenue": 210000,
       "unit": "lượt"
      },
      {
