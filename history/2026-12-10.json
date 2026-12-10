@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 4,
-  "items": 6,
-  "revenue": 218000
+  "invoices": 5,
+  "items": 8,
+  "revenue": 269000
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 2,
-  "revenue": 34000
+  "qty": 3,
+  "revenue": 49000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 28892500,
-  "invoices": 346,
+  "revenue": 28943500,
+  "invoices": 347,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,20 +63,20 @@
    },
    {
     "date": "10/12",
-    "revenue": 218000
+    "revenue": 269000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:51–14:54 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 218.000đ/4 HĐ/6 món (Ca 1; +39.000đ, HĐ mới #2400004833 lúc 14:48, Combo 39). Chưa hoàn tất 0 đơn/0đ. Tháng 12: 28.892.500đ/346 HĐ.",
+ "source_note": "Quét live 15:15–15:18 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 269.000đ/5 HĐ/8 món (Ca 1; +51.000đ, HĐ mới #2400004834 lúc 15:16, Giờ Vip + ICE Trà Đào). Chưa hoàn tất 0 đơn/0đ. Tháng 12: 28.943.500đ/347 HĐ.",
  "totals": {
-  "invoices": 4,
-  "items": 6,
-  "revenue": 218000
+  "invoices": 5,
+  "items": 8,
+  "revenue": 269000
  },
  "unpaid": {
-  "checked_at": "14:54 ngày 10/12/2026",
+  "checked_at": "15:18 ngày 10/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,19 +105,25 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 14:54 ngày 10/12/2026",
+ "updated_label": "Quét live 15:18 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 1,
-    "revenue": 66000,
+    "qty": 2,
+    "revenue": 102000,
     "items": [
      {
       "name": "Giờ Thường",
       "qty": 1,
       "revenue": 66000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 1,
+      "revenue": 36000,
       "unit": "lượt"
      }
     ]
@@ -143,13 +149,19 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 34000,
+    "qty": 3,
+    "revenue": 49000,
     "items": [
      {
       "name": "Bò Húc",
       "qty": 2,
       "revenue": 34000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
       "unit": "chai/lon"
      }
     ]
