@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 9,
-  "items": 17,
-  "revenue": 713250
+  "invoices": 12,
+  "items": 28,
+  "revenue": 1031250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 13,
-  "revenue": 208000
+  "qty": 17,
+  "revenue": 271000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 30298000,
-  "invoices": 363,
+  "revenue": 30616000,
+  "invoices": 366,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,20 +63,20 @@
    },
    {
     "date": "10/12",
-    "revenue": 1623500
+    "revenue": 1941500
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:31–21:35 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 1.623.500đ/21 HĐ/39 món (Ca 1 đã chốt 910.250đ; Ca 2 713.250đ/9 HĐ, +4 HĐ #2400004847–#2400004850 lúc 21:28–21:31); chưa hoàn tất về 0 (21:24 còn 9 đơn/380.500đ; 4 đơn thành HĐ, 5 đơn/119.000đ còn lại không rõ đã hủy hay xử lý khác). Tháng 12: 30.298.000đ/363 HĐ.",
+ "source_note": "Quét live 21:41–21:45 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 1.941.500đ/24 HĐ/50 món (Ca 1 đã chốt 910.250đ; Ca 2 1.031.250đ/12 HĐ, +3 HĐ #2400004851–#2400004853 lúc 21:35–21:42); chưa hoàn tất 0 đơn/0đ. Tháng 12: 30.616.000đ/366 HĐ.",
  "totals": {
-  "revenue": 1623500,
-  "invoices": 21,
-  "items": 39
+  "revenue": 1941500,
+  "invoices": 24,
+  "items": 50
  },
  "unpaid": {
-  "checked_at": "21:35 ngày 10/12/2026",
+  "checked_at": "21:45 ngày 10/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,25 +105,25 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:35 ngày 10/12/2026",
+ "updated_label": "Quét live 21:45 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 13,
-    "revenue": 932500,
+    "qty": 17,
+    "revenue": 1104500,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 8,
-      "revenue": 442000,
+      "qty": 10,
+      "revenue": 578000,
       "unit": "lượt"
      },
      {
       "name": "Giờ Vip",
-      "qty": 5,
-      "revenue": 490500,
+      "qty": 7,
+      "revenue": 526500,
       "unit": "lượt"
      }
     ]
@@ -155,19 +155,19 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 13,
-    "revenue": 208000,
+    "qty": 17,
+    "revenue": 271000,
     "items": [
      {
-      "name": "Bò Húc",
-      "qty": 3,
-      "revenue": 51000,
+      "name": "Number One",
+      "qty": 5,
+      "revenue": 80000,
       "unit": "chai/lon"
      },
      {
-      "name": "Number One",
+      "name": "Bò Húc",
       "qty": 4,
-      "revenue": 64000,
+      "revenue": 68000,
       "unit": "chai/lon"
      },
      {
@@ -177,15 +177,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "ICE Trà Đào",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "Latte Trà Sữa",
       "qty": 1,
       "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
       "unit": "chai/lon"
      },
      {
@@ -196,6 +196,18 @@
      },
      {
       "name": "Trà Boncha Vị Tắc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
@@ -217,26 +229,26 @@
    },
    {
     "name": "Khác",
-    "qty": 2,
-    "revenue": 58000,
+    "qty": 4,
+    "revenue": 116000,
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 2,
-      "revenue": 58000,
+      "qty": 4,
+      "revenue": 116000,
       "unit": "lần"
      }
     ]
    },
    {
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 55000,
+    "qty": 3,
+    "revenue": 80000,
     "items": [
      {
       "name": "Saigon Bạc",
-      "qty": 1,
-      "revenue": 25000,
+      "qty": 2,
+      "revenue": 50000,
       "unit": "bao"
      },
      {
