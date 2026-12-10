@@ -2,7 +2,7 @@
   "days": [
     {
       "day": "2026-12-10",
-      "has_detail": false
+      "has_detail": true
     },
     {
       "day": "2026-12-09",

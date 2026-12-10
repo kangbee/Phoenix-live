@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 17000
  },
  "ca2": {
   "closed": false,
@@ -16,14 +16,14 @@
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 0,
-  "revenue": 0
+  "qty": 1,
+  "revenue": 17000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 28674500,
-  "invoices": 342,
-  "note": "Tính đến hết ngày vận hành 09/12/2026",
+  "revenue": 28691500,
+  "invoices": 343,
+  "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -60,27 +60,31 @@
    {
     "date": "09/12",
     "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 17000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:48–10:53 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 vẫn 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh; chưa hoàn tất 1 đơn tăng 2.000đ → 20.000đ (Tại bàn) trong lúc quét; chờ xác nhận/ghi nợ 0. Widget nhân viên lệch nvien mới 17.000đ (tổng ngày 0đ). Tháng 12 28.674.500đ/342 HĐ (đến 09/12).",
+ "source_note": "Quét live 11:01–11:04 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 phát sinh mới: 17.000đ/1 HĐ/1 món (Bò Húc x1, tiền mặt, HĐ #2400004830 lúc 10:52, thu ngân nvien mới); lần quét trước 0đ. Chưa hoàn tất 1 đơn/20.000đ biến mất (không khớp HĐ 17.000đ — cờ mở); chờ xác nhận/ghi nợ 0. Widget Sapo vẫn báo 'Chưa có doanh thu ngày hôm nay' dù tổng ngày 17.000đ (lỗi hiển thị). Tháng 12 28.691.500đ/343 HĐ (đến 10/12).",
  "totals": {
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 17000
  },
  "unpaid": {
-  "checked_at": "10:53 ngày 10/12/2026",
+  "checked_at": "11:04 ngày 10/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 20000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 20000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -101,9 +105,23 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 10:53 ngày 10/12/2026",
+ "updated_label": "Quét live 11:04 ngày 10/12/2026",
  "views": {
   "ca1": [],
-  "ca_ngay": []
+  "ca_ngay": [
+   {
+    "name": "Đồ Uống",
+    "qty": 1,
+    "revenue": 17000,
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 1,
+      "revenue": 17000,
+      "unit": "chai/lon"
+     }
+    ]
+   }
+  ]
  }
 }
