@@ -1,0 +1,109 @@
+{
+ "ca1": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "ca2": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-10",
+ "day_label": "Thứ năm, 10/12/2026",
+ "drinks": {
+  "qty": 0,
+  "revenue": 0
+ },
+ "month": {
+  "label": "Tháng 12/2026 lũy kế",
+  "revenue": 28674500,
+  "invoices": 342,
+  "note": "Tính đến hết ngày vận hành 09/12/2026",
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   }
+  ]
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Quét live 08:29-08:32 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 mới 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh; chưa hoàn tất 0/0đ; chờ xác nhận/ghi nợ 0. Tháng 12 28.674.500đ/342 HĐ (đến 09/12).",
+ "totals": {
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "unpaid": {
+  "checked_at": "08:32 ngày 10/12/2026",
+  "unfinished": {
+   "count": 0,
+   "total": 0,
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ]
+  },
+  "orders": []
+ },
+ "updated_label": "Quét live 08:32 ngày 10/12/2026",
+ "views": {
+  "ca1": [],
+  "ca_ngay": []
+ }
+}
