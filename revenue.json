@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 12,
-  "items": 28,
-  "revenue": 1031250
+  "invoices": 13,
+  "items": 31,
+  "revenue": 1108000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 17,
-  "revenue": 271000
+  "qty": 19,
+  "revenue": 305000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 30616000,
-  "invoices": 366,
+  "revenue": 30692750,
+  "invoices": 367,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,28 +63,28 @@
    },
    {
     "date": "10/12",
-    "revenue": 1941500
+    "revenue": 2018250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:41–21:45 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 1.941.500đ/24 HĐ/50 món (Ca 1 đã chốt 910.250đ; Ca 2 1.031.250đ/12 HĐ, +3 HĐ #2400004851–#2400004853 lúc 21:35–21:42); chưa hoàn tất 0 đơn/0đ. Tháng 12: 30.616.000đ/366 HĐ.",
+ "source_note": "Quét live 22:10–22:14 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 2.018.250đ/25 HĐ/53 món (Ca 1 đã chốt 910.250đ; Ca 2 1.108.000đ/13 HĐ, +HĐ #2400004854 76.750đ lúc 22:08); chưa hoàn tất 4 đơn/255.250đ. Tháng 12: 30.692.750đ/367 HĐ.",
  "totals": {
-  "revenue": 1941500,
-  "invoices": 24,
-  "items": 50
+  "revenue": 2018250,
+  "invoices": 25,
+  "items": 53
  },
  "unpaid": {
-  "checked_at": "21:45 ngày 10/12/2026",
+  "checked_at": "22:14 ngày 10/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 4,
+   "total": 255250,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 4,
+     "total": 255250
     },
     {
      "channel": "Mang đi",
@@ -105,14 +105,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:45 ngày 10/12/2026",
+ "updated_label": "Quét live 22:14 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 17,
-    "revenue": 1104500,
+    "qty": 18,
+    "revenue": 1147250,
     "items": [
      {
       "name": "Giờ Thường",
@@ -122,8 +122,8 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 7,
-      "revenue": 526500,
+      "qty": 8,
+      "revenue": 569250,
       "unit": "lượt"
      }
     ]
@@ -155,8 +155,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 17,
-    "revenue": 271000,
+    "qty": 19,
+    "revenue": 305000,
     "items": [
      {
       "name": "Number One",
@@ -166,8 +166,8 @@
      },
      {
       "name": "Bò Húc",
-      "qty": 4,
-      "revenue": 68000,
+      "qty": 6,
+      "revenue": 102000,
       "unit": "chai/lon"
      },
      {
