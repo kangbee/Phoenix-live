@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 16,
-  "items": 40,
-  "revenue": 1294000
+  "invoices": 17,
+  "items": 43,
+  "revenue": 1423000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 23,
-  "revenue": 350000
+  "qty": 25,
+  "revenue": 380000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 30878750,
-  "invoices": 370,
+  "revenue": 31007750,
+  "invoices": 371,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,20 +63,20 @@
    },
    {
     "date": "10/12",
-    "revenue": 2204250
+    "revenue": 2333250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:45–23:47 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 2.204.250đ/28 HĐ/62 món (Ca 1 đã chốt 910.250đ; Ca 2 1.294.000đ/16 HĐ, +1 HĐ #2400004857 10.000đ lúc 23:46, Tiền Hải Ngọt); chưa hoàn tất 0 đơn/0đ (kiểm tra 2 lần, tải lại + cuộn) — 4 đơn/325.500đ biến mất từ 23:33 vẫn chưa thành HĐ, theo dõi lúc chốt ngày; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 23:54–23:59 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 2.333.250đ/29 HĐ/65 món (Ca 1 đã chốt 910.250đ; Ca 2 1.423.000đ/17 HĐ, +1 HĐ #2400004858 129.000đ lúc 23:56, Giờ Vip + Trà Boncha Vị Tắc); chưa hoàn tất 0 đơn/0đ (kiểm tra 2 lần, tải lại + cuộn) — 4 đơn/325.500đ biến mất từ 23:33 vẫn chưa thành HĐ, theo dõi lúc chốt ngày; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 28,
-  "items": 62,
-  "revenue": 2204250
+  "invoices": 29,
+  "items": 65,
+  "revenue": 2333250
  },
  "unpaid": {
-  "checked_at": "23:47 ngày 10/12/2026",
+  "checked_at": "23:59 ngày 10/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,14 +105,14 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 23:47 ngày 10/12/2026",
+ "updated_label": "Quét live 23:59 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 19,
-    "revenue": 1189250,
+    "qty": 20,
+    "revenue": 1288250,
     "items": [
      {
       "name": "Giờ Thường",
@@ -122,8 +122,8 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 8,
-      "revenue": 569250,
+      "qty": 9,
+      "revenue": 668250,
       "unit": "lượt"
      }
     ]
@@ -155,8 +155,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 23,
-    "revenue": 350000,
+    "qty": 25,
+    "revenue": 380000,
     "items": [
      {
       "name": "Number One",
@@ -196,8 +196,8 @@
      },
      {
       "name": "Trà Boncha Vị Tắc",
-      "qty": 1,
-      "revenue": 15000,
+      "qty": 3,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
