@@ -1,9 +1,9 @@
 {
  "ca1": {
-  "closed": false,
-  "invoices": 11,
-  "items": 21,
-  "revenue": 871250
+  "closed": true,
+  "invoices": 12,
+  "items": 22,
+  "revenue": 910250
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 29545750,
-  "invoices": 353,
+  "revenue": 29584750,
+  "invoices": 354,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,28 +63,28 @@
    },
    {
     "date": "10/12",
-    "revenue": 871250
+    "revenue": 910250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:35–18:37 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 KHÔNG ĐỔI: 871.250đ/11 HĐ/21 món (Ca 1) so với quét 18:32; chưa hoàn tất 0 đơn (đơn 39.000đ lúc 18:32 đã biến mất, không thành HĐ — đối chiếu bill/POS lúc chốt ca), chờ xác nhận/ghi nợ 0 đơn. Cờ lệch 92.000đ vẫn mở; giờ HĐ #4838 đọc lại 17:55 (khớp quét 18:26). Tháng 12: 29.545.750đ/353 HĐ.",
+ "source_note": "Chốt Ca 1 19:12–19:16 ngày 10/12/2026: Ca 1 910.250đ/12 HĐ/22 món, tăng +39.000đ/+1 HĐ so với quét live 18:37 (HĐ #2400004841 lúc 18:55, Combo 39 39.000đ — đơn 39.000đ 'biến mất' đã rõ); HĐ #2400004830–#2400004841 liên tục; giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 1 đơn/35.000đ (Tại bàn, mới sau 18:37); chờ xác nhận/ghi nợ 0. Bàn giao ca không xem được trên web. Tháng 12 29.584.750đ/354 HĐ.",
  "totals": {
-  "invoices": 11,
-  "items": 21,
-  "revenue": 871250
+  "invoices": 12,
+  "items": 22,
+  "revenue": 910250
  },
  "unpaid": {
-  "checked_at": "18:37 ngày 10/12/2026",
+  "checked_at": "19:15 ngày 10/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 35000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 35000
     },
     {
      "channel": "Mang đi",
@@ -105,7 +105,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 18:37 ngày 10/12/2026",
+ "updated_label": "Chốt Ca 1 19:15 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -130,8 +130,8 @@
    },
    {
     "name": "Combo",
-    "qty": 5,
-    "revenue": 236000,
+    "qty": 6,
+    "revenue": 275000,
     "items": [
      {
       "name": "Combo HS",
@@ -141,8 +141,8 @@
      },
      {
       "name": "Combo 39",
-      "qty": 2,
-      "revenue": 82000,
+      "qty": 3,
+      "revenue": 121000,
       "unit": "lượt"
      }
     ]
