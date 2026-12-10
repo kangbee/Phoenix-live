@@ -69,22 +69,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 15:15–15:18 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 269.000đ/5 HĐ/8 món (Ca 1; +51.000đ, HĐ mới #2400004834 lúc 15:16, Giờ Vip + ICE Trà Đào). Chưa hoàn tất 0 đơn/0đ. Tháng 12: 28.943.500đ/347 HĐ.",
+ "source_note": "Quét live 15:50–15:53 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 không đổi: 269.000đ/5 HĐ/8 món (Ca 1). Chưa hoàn tất 0 → 3 đơn/201.500đ (Tại bàn); chờ xác nhận/ghi nợ 0 đơn. Cờ mở: đơn 33.250đ (13:40) và 4 đơn/255.750đ (14:36–14:39) vẫn chưa thành HĐ. Tháng 12: 28.943.500đ/347 HĐ.",
  "totals": {
   "invoices": 5,
   "items": 8,
   "revenue": 269000
  },
  "unpaid": {
-  "checked_at": "15:18 ngày 10/12/2026",
+  "checked_at": "15:53 ngày 10/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 3,
+   "total": 201500,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 3,
+     "total": 201500
     },
     {
      "channel": "Mang đi",
@@ -105,7 +105,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 15:18 ngày 10/12/2026",
+ "updated_label": "Quét live 15:53 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
