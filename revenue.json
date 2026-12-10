@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 15,
-  "items": 39,
-  "revenue": 1284000
+  "invoices": 16,
+  "items": 40,
+  "revenue": 1294000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 30868750,
-  "invoices": 369,
+  "revenue": 30878750,
+  "invoices": 370,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,20 +63,20 @@
    },
    {
     "date": "10/12",
-    "revenue": 2194250
+    "revenue": 2204250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:36–23:38 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 không đổi: 2.194.250đ/27 HĐ/61 món (Ca 1 đã chốt 910.250đ; Ca 2 1.284.000đ/15 HĐ, không có HĐ mới sau #2400004856 lúc 22:38); chưa hoàn tất về 0 đơn/0đ (lúc 23:33 còn 4 đơn/325.500đ) — doanh thu không tăng nên chưa rõ 4 đơn đã thanh toán hay widget lỗi, theo dõi lần quét sau; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 23:45–23:47 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 2.204.250đ/28 HĐ/62 món (Ca 1 đã chốt 910.250đ; Ca 2 1.294.000đ/16 HĐ, +1 HĐ #2400004857 10.000đ lúc 23:46, Tiền Hải Ngọt); chưa hoàn tất 0 đơn/0đ (kiểm tra 2 lần, tải lại + cuộn) — 4 đơn/325.500đ biến mất từ 23:33 vẫn chưa thành HĐ, theo dõi lúc chốt ngày; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 27,
-  "items": 61,
-  "revenue": 2194250
+  "invoices": 28,
+  "items": 62,
+  "revenue": 2204250
  },
  "unpaid": {
-  "checked_at": "23:38 ngày 10/12/2026",
+  "checked_at": "23:47 ngày 10/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,7 +105,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 23:38 ngày 10/12/2026",
+ "updated_label": "Quét live 23:47 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -254,8 +254,8 @@
    },
    {
     "name": "Thuốc Lá",
-    "qty": 5,
-    "revenue": 140000,
+    "qty": 6,
+    "revenue": 150000,
     "items": [
      {
       "name": "Saigon Bạc",
@@ -267,6 +267,12 @@
       "name": "Saigon Dưa Lưới",
       "qty": 3,
       "revenue": 90000,
+      "unit": "bao"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000,
       "unit": "bao"
      }
     ]
