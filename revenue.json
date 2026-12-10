@@ -69,22 +69,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:26–11:29 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 KHÔNG ĐỔI: 17.000đ/1 HĐ/1 món (Bò Húc x1, HĐ #2400004830 lúc 10:52). Chưa hoàn tất 0 → 1 đơn/20.000đ (Tại bàn): đơn 20.000đ ĐÃ HIỆN LẠI lần 2, chưa thành HĐ — cờ biến mất 11:13→11:20 ĐÃ ĐÓNG (widget lazy-load hiện 0 sai). Chờ xác nhận/ghi nợ 0. Tháng 12 28.691.500đ/343 HĐ (đến 10/12).",
+ "source_note": "Quét live 11:59–12:01 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 KHÔNG ĐỔI: 17.000đ/1 HĐ/1 món (Bò Húc x1, HĐ #2400004830 lúc 10:52). Chưa hoàn tất 1 đơn/20.000đ → 0: đơn 20.000đ BIẾN MẤT lần 3, chưa thành HĐ — cờ mở lại, chờ quét sau xác nhận (có thể widget lazy-load). Chờ xác nhận/ghi nợ 0. Tháng 12 28.691.500đ/343 HĐ (đến 10/12).",
  "totals": {
   "invoices": 1,
   "items": 1,
   "revenue": 17000
  },
  "unpaid": {
-  "checked_at": "11:29 ngày 10/12/2026",
+  "checked_at": "12:01 ngày 10/12/2026",
   "unfinished": {
-   "count": 1,
-   "total": 20000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 20000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -105,7 +105,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 11:29 ngày 10/12/2026",
+ "updated_label": "Quét live 12:01 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
