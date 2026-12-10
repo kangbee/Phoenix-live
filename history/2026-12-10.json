@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 1,
-  "items": 1,
-  "revenue": 17000
+  "invoices": 2,
+  "items": 3,
+  "revenue": 100000
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-10",
  "day_label": "Thứ năm, 10/12/2026",
  "drinks": {
-  "qty": 1,
-  "revenue": 17000
+  "qty": 2,
+  "revenue": 34000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 28691500,
-  "invoices": 343,
+  "revenue": 28774500,
+  "invoices": 344,
   "note": "Tính đến hết ngày vận hành 10/12/2026",
   "daily": [
    {
@@ -63,28 +63,28 @@
    },
    {
     "date": "10/12",
-    "revenue": 17000
+    "revenue": 100000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:59–12:01 ngày 10/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12 KHÔNG ĐỔI: 17.000đ/1 HĐ/1 món (Bò Húc x1, HĐ #2400004830 lúc 10:52). Chưa hoàn tất 1 đơn/20.000đ → 0: đơn 20.000đ BIẾN MẤT lần 3, chưa thành HĐ — cờ mở lại, chờ quét sau xác nhận (có thể widget lazy-load). Chờ xác nhận/ghi nợ 0. Tháng 12 28.691.500đ/343 HĐ (đến 10/12).",
+ "source_note": "Quét live 12:09–12:12 ngày 10/12: ngày 10/12 100.000đ/2 HĐ/3 món (Ca 1; Ca 2 chưa có) — thêm HĐ #2400004831 lúc 12:03 (Bò Húc x1 + Giờ Thường 66.000đ). Chưa hoàn tất 1 đơn/50.000đ (Tại bàn); đơn 20.000đ biến mất lần 3 không hiện lại, chưa thành HĐ. Chờ xác nhận/ghi nợ 0. Tháng 12: 28.774.500đ/344 HĐ.",
  "totals": {
-  "invoices": 1,
-  "items": 1,
-  "revenue": 17000
+  "invoices": 2,
+  "items": 3,
+  "revenue": 100000
  },
  "unpaid": {
-  "checked_at": "12:01 ngày 10/12/2026",
+  "checked_at": "12:12 ngày 10/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 50000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 50000
     },
     {
      "channel": "Mang đi",
@@ -105,19 +105,32 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 12:01 ngày 10/12/2026",
+ "updated_label": "Quét live 12:12 ngày 10/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
-    "name": "Đồ Uống",
+    "name": "Giờ chơi",
     "qty": 1,
-    "revenue": 17000,
+    "revenue": 66000,
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 66000,
+      "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Đồ Uống",
+    "qty": 2,
+    "revenue": 34000,
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 1,
-      "revenue": 17000,
+      "qty": 2,
+      "revenue": 34000,
       "unit": "chai/lon"
      }
     ]
