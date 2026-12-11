@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 2,
+  "items": 5,
+  "revenue": 108750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-11",
  "day_label": "Thứ sáu, 11/12/2026",
  "drinks": {
-  "qty": 6,
-  "revenue": 84000
+  "qty": 10,
+  "revenue": 150000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 32881000,
-  "invoices": 399,
+  "revenue": 32989750,
+  "invoices": 401,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,28 +67,28 @@
    },
    {
     "date": "11/12",
-    "revenue": 1240000
+    "revenue": 1348750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Chốt Ca 1 19:12–19:15 ngày 11/12/2026: Ca 1 1.240.000đ/23 HĐ/34 món, tăng +34.000đ/+2 HĐ so với quét live 18:33 (HĐ #2400004885 18:33 32.000đ, #2400004886 18:57 2.000đ); HĐ #2400004864–#2400004886 liên tục; giảm giá 0đ, 0 hủy, toàn bộ tiền mặt, thu ngân nvien mới. Chưa hoàn tất 0 đơn/0đ (xác nhận 2 lần tải+cuộn); chờ xác nhận/ghi nợ 0. Tháng 12 32.881.000đ/399 HĐ.",
+ "source_note": "Quét live 19:20–19:23 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 1.348.750đ/25 HĐ/39 món (Ca 1 chốt 1.240.000đ/23/34; Ca 2 108.750đ/2/5, HĐ cuối #2400004888 lúc 19:13, Hoàng Hà). Chưa hoàn tất 1 đơn/2.000đ tại bàn lúc 19:23; chờ xác nhận/ghi nợ 0. Tháng 12 32.989.750đ/401 HĐ.",
  "totals": {
-  "invoices": 23,
-  "items": 34,
-  "revenue": 1240000
+  "invoices": 25,
+  "items": 39,
+  "revenue": 1348750
  },
  "unpaid": {
-  "checked_at": "19:15 ngày 11/12/2026",
+  "checked_at": "19:23 ngày 11/12/2026",
   "unfinished": {
-   "count": 0,
-   "total": 0,
+   "count": 1,
+   "total": 2000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 0,
-     "total": 0
+     "count": 1,
+     "total": 2000
     },
     {
      "channel": "Mang đi",
@@ -109,19 +109,25 @@
   },
   "orders": []
  },
- "updated_label": "Chốt Ca 1 19:15 ngày 11/12/2026",
+ "updated_label": "Quét live 19:23 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 9,
-    "revenue": 410000,
+    "qty": 10,
+    "revenue": 452750,
     "items": [
      {
       "name": "Giờ Thường",
       "qty": 9,
       "revenue": 410000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 1,
+      "revenue": 42750,
       "unit": "lượt"
      }
     ]
@@ -153,13 +159,31 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 6,
-    "revenue": 84000,
+    "qty": 10,
+    "revenue": 150000,
     "items": [
      {
       "name": "Bò Húc",
       "qty": 2,
       "revenue": 34000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 1,
+      "revenue": 16000,
       "unit": "chai/lon"
      },
      {
@@ -175,9 +199,9 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Nước Lọc",
+      "name": "Warriod Nho",
       "qty": 1,
-      "revenue": 10000,
+      "revenue": 15000,
       "unit": "chai/lon"
      },
      {
@@ -219,15 +243,15 @@
       "unit": "cái"
      },
      {
-      "name": "VELA SANWICH",
-      "qty": 1,
-      "revenue": 8000,
-      "unit": "cái"
-     },
-     {
       "name": "Bimbim Lays",
       "qty": 1,
       "revenue": 10000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA SANWICH",
+      "qty": 1,
+      "revenue": 8000,
       "unit": "cái"
      }
     ]
