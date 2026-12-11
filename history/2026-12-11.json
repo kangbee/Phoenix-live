@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 1,
-  "items": 2,
-  "revenue": 84000
+  "invoices": 2,
+  "items": 5,
+  "revenue": 168000
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-11",
  "day_label": "Thứ sáu, 11/12/2026",
  "drinks": {
-  "qty": 0,
-  "revenue": 0
+  "qty": 2,
+  "revenue": 30000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 31725000,
-  "invoices": 377,
+  "revenue": 31809000,
+  "invoices": 378,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,20 +67,20 @@
    },
    {
     "date": "11/12",
-    "revenue": 84000
+    "revenue": 168000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:07–12:11 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 không đổi so với quét 12:03: 84.000đ/1 HĐ/2 món (Ca 1; HĐ #2400004864 lúc 10:51). Đơn chưa hoàn tất 0/0đ (dashboard + chờ xác nhận/ghi nợ 0). Tháng 12 31.725.000đ/377 HĐ (đến 11/12).",
+ "source_note": "Quét live 12:16–12:19 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 tăng so với quét 12:11: 168.000đ/2 HĐ/5 món (Ca 1; HĐ mới #2400004865 lúc 12:11, 84.000đ). Đơn chưa hoàn tất 0/0đ (dashboard + chờ xác nhận/ghi nợ 0). Tháng 12 31.809.000đ/378 HĐ (đến 11/12).",
  "totals": {
-  "invoices": 1,
-  "items": 2,
-  "revenue": 84000
+  "invoices": 2,
+  "items": 5,
+  "revenue": 168000
  },
  "unpaid": {
-  "checked_at": "12:11 ngày 11/12/2026",
+  "checked_at": "12:19 ngày 11/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -109,20 +109,39 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 12:11 ngày 11/12/2026",
+ "updated_label": "Quét live 12:19 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 1,
-    "revenue": 54000,
+    "qty": 2,
+    "revenue": 108000,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 54000,
+      "qty": 2,
+      "revenue": 108000,
       "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Đồ Uống",
+    "qty": 2,
+    "revenue": 30000,
+    "items": [
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Đỏ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
      }
     ]
    },
