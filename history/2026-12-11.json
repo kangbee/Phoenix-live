@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 2,
+  "revenue": 84000
  },
  "ca2": {
   "closed": false,
@@ -21,9 +21,9 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 31641000,
-  "invoices": 376,
-  "note": "Tính đến hết ngày vận hành 10/12/2026",
+  "revenue": 31725000,
+  "invoices": 377,
+  "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -64,19 +64,23 @@
    {
     "date": "10/12",
     "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 84000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:48–10:50 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 vẫn 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh (không đổi so với quét 10:44); chưa hoàn tất 0/0đ; chờ xác nhận/ghi nợ 0. Tháng 12 31.641.000đ/376 HĐ (đến 10/12).",
+ "source_note": "Quét live 10:54–10:56 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: Ca 1 lần đầu phát sinh 84.000đ/1 HĐ/2 món (HĐ #2400004864 lúc 10:51, Giờ Thường 54.000đ + Saigon Dưa Lưới 30.000đ), thay đổi so với quét 10:50 (0đ); chưa hoàn tất 0/0đ; chờ xác nhận/ghi nợ 0. Tháng 12 31.725.000đ/377 HĐ (đến 11/12).",
  "totals": {
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 2,
+  "revenue": 84000
  },
  "unpaid": {
-  "checked_at": "10:50 ngày 11/12/2026",
+  "checked_at": "10:55 ngày 11/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,9 +109,36 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 10:50 ngày 11/12/2026",
+ "updated_label": "Quét live 10:55 ngày 11/12/2026",
  "views": {
   "ca1": [],
-  "ca_ngay": []
+  "ca_ngay": [
+   {
+    "name": "Giờ chơi",
+    "qty": 1,
+    "revenue": 54000,
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 54000,
+      "unit": "lượt"
+     }
+    ]
+   },
+   {
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 30000,
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     }
+    ]
+   }
+  ]
  }
 }
