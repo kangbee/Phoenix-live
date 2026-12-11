@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 2,
-  "items": 5,
-  "revenue": 168000
+  "invoices": 3,
+  "items": 6,
+  "revenue": 176000
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 31809000,
-  "invoices": 378,
+  "revenue": 31817000,
+  "invoices": 379,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,28 +67,28 @@
    },
    {
     "date": "11/12",
-    "revenue": 168000
+    "revenue": 176000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:35–13:37 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 không đổi: 168.000đ/2 HĐ/5 món (Ca 1; không có HĐ mới sau #2400004865 lúc 12:11). Đơn chưa hoàn tất tăng 0/0đ → 4 đơn/238.000đ (toàn bộ Tại bàn) — 3 đơn biến mất lúc 13:19 đã hiện lại, thêm 1 đơn; chưa thành HĐ. Tháng 12 31.809.000đ/378 HĐ (đến 11/12).",
+ "source_note": "Quét live 13:48–13:50 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 tăng 8.000đ: 176.000đ/3 HĐ/6 món (Ca 1; HĐ mới #2400004866 lúc 13:46, VELA SANWICH 8.000đ). Đơn chưa hoàn tất 4 đơn/238.000đ → 0/0đ — biến mất, không thành HĐ mới; chờ xác nhận/ghi nợ 0. Tháng 12 31.817.000đ/379 HĐ (đến 11/12).",
  "totals": {
-  "invoices": 2,
-  "items": 5,
-  "revenue": 168000
+  "invoices": 3,
+  "items": 6,
+  "revenue": 176000
  },
  "unpaid": {
-  "checked_at": "13:37 ngày 11/12/2026",
+  "checked_at": "13:50 ngày 11/12/2026",
   "unfinished": {
-   "count": 4,
-   "total": 238000,
+   "count": 0,
+   "total": 0,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 238000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -109,7 +109,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 13:37 ngày 11/12/2026",
+ "updated_label": "Quét live 13:50 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -155,6 +155,19 @@
       "qty": 1,
       "revenue": 30000,
       "unit": "bao"
+     }
+    ]
+   },
+   {
+    "name": "Đồ Ăn",
+    "qty": 1,
+    "revenue": 8000,
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 1,
+      "revenue": 8000,
+      "unit": "cái"
      }
     ]
    }
