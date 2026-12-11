@@ -73,7 +73,7 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:25–16:27 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 616.000đ/14 HĐ/18 món (Ca 1; +110.000đ so với 16:20, 3 HĐ mới #2400004875–#4877, Combo HS x5, thêm Bimbim Lays). Widget chưa hoàn tất vẫn hiện 0 sai lần 5 liên tiếp (dashboard tải lỗi) nên giữ số 16:01: 6 đơn/272.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 32.257.000đ/390 HĐ.",
+ "source_note": "Quét live 16:30–16:31 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 616.000đ/14 HĐ/18 món (Ca 1; không đổi so với 16:25, HĐ cuối #2400004877 lúc 16:25). Widget chưa hoàn tất vẫn hiện 0 sai lần 6 liên tiếp (dashboard tải lỗi) nên giữ số 16:01: 6 đơn/272.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 32.257.000đ/390 HĐ.",
  "totals": {
   "invoices": 14,
   "items": 18,
@@ -109,7 +109,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 16:25 ngày 11/12/2026",
+ "updated_label": "Quét live 16:30 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
