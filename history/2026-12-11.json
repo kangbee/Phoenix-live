@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 8,
-  "revenue": 269000
+  "invoices": 6,
+  "items": 9,
+  "revenue": 307000
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 31910000,
-  "invoices": 381,
+  "revenue": 31948000,
+  "invoices": 382,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,20 +67,20 @@
    },
    {
     "date": "11/12",
-    "revenue": 269000
+    "revenue": 307000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:04–14:05 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 tăng 50.000đ: 269.000đ/5 HĐ/8 món (Ca 1; HĐ mới #2400004868 lúc 14:04, Combo HS 50.000đ). Đơn chưa hoàn tất 0/0đ (4 đơn/238.000đ lúc 13:37 vẫn không hiện lại); chờ xác nhận/ghi nợ 0. Tháng 12 31.910.000đ/381 HĐ (đến 11/12).",
+ "source_note": "Quét live 14:55–14:57 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12 tăng 38.000đ: 307.000đ/6 HĐ/9 món (Ca 1; HĐ mới #2400004869 lúc 14:55, Giờ Thường 38.000đ). Đơn chưa hoàn tất 0/0đ (4 đơn/238.000đ lúc 13:37 vẫn không hiện lại); chờ xác nhận/ghi nợ 0. Tháng 12 31.948.000đ/382 HĐ (đến 11/12).",
  "totals": {
-  "invoices": 5,
-  "items": 8,
-  "revenue": 269000
+  "invoices": 6,
+  "items": 9,
+  "revenue": 307000
  },
  "unpaid": {
-  "checked_at": "14:05 ngày 11/12/2026",
+  "checked_at": "14:57 ngày 11/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -109,19 +109,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 14:05 ngày 11/12/2026",
+ "updated_label": "Quét live 14:57 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 108000,
+    "qty": 3,
+    "revenue": 146000,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 2,
-      "revenue": 108000,
+      "qty": 3,
+      "revenue": 146000,
       "unit": "lượt"
      }
     ]
