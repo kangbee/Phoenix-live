@@ -6,7 +6,7 @@
   "revenue": 910250
  },
  "ca2": {
-  "closed": false,
+  "closed": true,
   "invoices": 22,
   "items": 65,
   "revenue": 2056250
@@ -69,14 +69,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:15–01:22 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 10/12: 2.966.500đ/34 HĐ/87 món, +341.250đ/+2 HĐ/+10 món so với 01:05 (2 HĐ mới #2400004862 lúc 01:07, 325.250đ + #2400004863 lúc 01:08, 16.000đ; Ca 1 đã chốt 910.250đ; Ca 2 2.056.250đ/22 HĐ); chưa hoàn tất 0 đơn/0đ (đơn 264.500đ lúc 00:57 vẫn chưa xuất hiện lại). Tháng 12: 31.641.000đ/376 HĐ.",
+ "source_note": "CHỐT NGÀY 07:11–07:17 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày 10/12 KHÔNG ĐỔI so với quét 01:22: 2.966.500đ/34 HĐ/87 món (Ca 1 910.250đ/12/22 đã chốt; Ca 2 2.056.250đ/22/65, Hoàng Hà + NV mới, HĐ #2400004842–#2400004863, cuối #4863 lúc 01:08). Chưa hoàn tất 0/0đ; chờ xác nhận/ghi nợ 0; giảm giá 0đ; 0 hủy; toàn bộ tiền mặt. Bàn giao ca CHƯA XÁC MINH ĐƯỢC (menu Sapo biến mất, /admin/working-sessions + /pos 404). Tháng 12 31.641.000đ/376 HĐ.",
  "totals": {
   "invoices": 34,
   "items": 87,
   "revenue": 2966500
  },
  "unpaid": {
-  "checked_at": "01:22 ngày 11/12/2026",
+  "checked_at": "07:17 ngày 11/12/2026",
   "unfinished": {
    "count": 0,
    "total": 0,
@@ -105,7 +105,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 01:22 ngày 11/12/2026",
+ "updated_label": "Chốt ngày 07:15 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
