@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 14,
-  "items": 33,
-  "revenue": 1021500
+  "invoices": 16,
+  "items": 35,
+  "revenue": 1055500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 33902500,
-  "invoices": 413,
+  "revenue": 33936500,
+  "invoices": 415,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,28 +67,28 @@
    },
    {
     "date": "11/12",
-    "revenue": 2261500
+    "revenue": 2295500
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:50–21:52 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 2.261.500đ/37 HĐ/67 món (Ca 1 chốt 1.240.000đ/23/34; Ca 2 1.021.500đ/14/33, HĐ cuối #2400004900 lúc 21:50, Hoàng Hà) — tăng +112.000đ/+1 HĐ/+2 món so với 21:47. Chưa hoàn tất 3 đơn/6.000đ tại bàn lúc 21:52; chờ xác nhận/ghi nợ 0. Tháng 12 33.902.500đ/413 HĐ.",
+ "source_note": "Quét live 21:55–21:58 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 2.295.500đ/39 HĐ/69 món (Ca 1 chốt 1.240.000đ/23/34; Ca 2 1.055.500đ/16/35, HĐ cuối #2400004902 lúc 21:57, Hoàng Hà) — tăng +34.000đ/+2 HĐ/+2 món so với 21:52. Chưa hoàn tất 2 đơn/4.000đ tại bàn lúc 21:58; chờ xác nhận/ghi nợ 0. Tháng 12 33.936.500đ/415 HĐ.",
  "totals": {
-  "invoices": 37,
-  "items": 67,
-  "revenue": 2261500
+  "invoices": 39,
+  "items": 69,
+  "revenue": 2295500
  },
  "unpaid": {
-  "checked_at": "21:52 ngày 11/12/2026",
+  "checked_at": "21:58 ngày 11/12/2026",
   "unfinished": {
-   "count": 3,
-   "total": 6000,
+   "count": 2,
+   "total": 4000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 6000
+     "count": 2,
+     "total": 4000
     },
     {
      "channel": "Mang đi",
@@ -109,19 +109,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 21:52 ngày 11/12/2026",
+ "updated_label": "Quét live 21:58 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 21,
-    "revenue": 1039500,
+    "qty": 22,
+    "revenue": 1053500,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 18,
-      "revenue": 864000,
+      "qty": 19,
+      "revenue": 878000,
       "unit": "lượt"
      },
      {
@@ -226,8 +226,8 @@
    },
    {
     "name": "Thuốc Lá",
-    "qty": 8,
-    "revenue": 200000,
+    "qty": 9,
+    "revenue": 220000,
     "items": [
      {
       "name": "Saigon Dưa Lưới",
@@ -237,8 +237,8 @@
      },
      {
       "name": "Thăng Long",
-      "qty": 3,
-      "revenue": 60000,
+      "qty": 4,
+      "revenue": 80000,
       "unit": "bao"
      },
      {
