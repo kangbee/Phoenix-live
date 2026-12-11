@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 17,
-  "items": 23,
-  "revenue": 875000
+  "invoices": 18,
+  "items": 25,
+  "revenue": 891000
  },
  "ca2": {
   "closed": false,
@@ -21,8 +21,8 @@
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 32516000,
-  "invoices": 393,
+  "revenue": 32532000,
+  "invoices": 394,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,20 +67,20 @@
    },
    {
     "date": "11/12",
-    "revenue": 875000
+    "revenue": 891000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:16–17:18 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 875.000đ/17 HĐ/23 món (Ca 1; không đổi so với 17:15, HĐ cuối #2400004880 lúc 17:06). Chưa hoàn tất 3 đơn/283.000đ tại bàn lúc 17:18 (đọc 2 lần ổn định); chờ xác nhận/ghi nợ 0. Tháng 12 32.516.000đ/393 HĐ.",
+ "source_note": "Quét live 17:20–17:22 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 891.000đ/18 HĐ/25 món (Ca 1; +16.000đ/+1 HĐ/+2 món so với 17:18, HĐ mới #2400004881 lúc 17:21). Chưa hoàn tất 3 đơn/283.000đ tại bàn lúc 17:22 (đọc 2 lần ổn định); chờ xác nhận/ghi nợ 0. Tháng 12 32.532.000đ/394 HĐ.",
  "totals": {
-  "invoices": 17,
-  "items": 23,
-  "revenue": 875000
+  "invoices": 18,
+  "items": 25,
+  "revenue": 891000
  },
  "unpaid": {
-  "checked_at": "17:18 ngày 11/12/2026",
+  "checked_at": "17:22 ngày 11/12/2026",
   "unfinished": {
    "count": 3,
    "total": 283000,
@@ -109,7 +109,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 17:15 ngày 11/12/2026",
+ "updated_label": "Quét live 17:20 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -203,9 +203,15 @@
    },
    {
     "name": "Đồ Ăn",
-    "qty": 2,
-    "revenue": 18000,
+    "qty": 4,
+    "revenue": 34000,
     "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     },
      {
       "name": "VELA SANWICH",
       "qty": 1,
