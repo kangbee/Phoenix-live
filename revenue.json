@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 24,
-  "items": 44,
-  "revenue": 1262750
+  "invoices": 26,
+  "items": 46,
+  "revenue": 1285750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-11",
  "day_label": "Thứ sáu, 11/12/2026",
  "drinks": {
-  "qty": 23,
-  "revenue": 342000
+  "qty": 24,
+  "revenue": 357000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 34143750,
-  "invoices": 423,
+  "revenue": 34166750,
+  "invoices": 425,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,28 +67,28 @@
    },
    {
     "date": "11/12",
-    "revenue": 2502750
+    "revenue": 2525750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:25–23:27 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 2.502.750đ/47 HĐ/78 món, tăng +20.250đ/+1 HĐ/+1 món so với 23:21 (Ca 1 chốt 1.240.000đ/23/34; Ca 2 1.262.750đ/24/44, HĐ cuối #2400004910 lúc 23:26). Chưa hoàn tất 5 đơn/179.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 34.143.750đ/423 HĐ.",
+ "source_note": "Quét live 23:30–23:33 ngày 11/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 2.525.750đ/49 HĐ/80 món, tăng +23.000đ/+2 HĐ/+2 món so với 23:27 (Ca 1 chốt 1.240.000đ/23/34; Ca 2 1.285.750đ/26/46, HĐ cuối #2400004912 lúc 23:32). Chưa hoàn tất 5 đơn/223.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 34.166.750đ/425 HĐ.",
  "totals": {
-  "invoices": 47,
-  "items": 78,
-  "revenue": 2502750
+  "invoices": 49,
+  "items": 80,
+  "revenue": 2525750
  },
  "unpaid": {
-  "checked_at": "23:27 ngày 11/12/2026",
+  "checked_at": "23:33 ngày 11/12/2026",
   "unfinished": {
    "count": 5,
-   "total": 179000,
+   "total": 223000,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 179000
+     "total": 223000
     },
     {
      "channel": "Mang đi",
@@ -109,7 +109,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 23:27 ngày 11/12/2026",
+ "updated_label": "Quét live 23:33 ngày 11/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -159,8 +159,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 23,
-    "revenue": 342000,
+    "qty": 24,
+    "revenue": 357000,
     "items": [
      {
       "name": "Number One",
@@ -221,6 +221,12 @@
       "qty": 1,
       "revenue": 10000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Boncha Vị Tắc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
      }
     ]
    },
@@ -251,13 +257,13 @@
    },
    {
     "name": "Đồ Ăn",
-    "qty": 4,
-    "revenue": 34000,
+    "qty": 5,
+    "revenue": 42000,
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 2,
-      "revenue": 16000,
+      "qty": 3,
+      "revenue": 24000,
       "unit": "cái"
      },
      {
