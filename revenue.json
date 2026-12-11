@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 35,
-  "items": 81,
-  "revenue": 2172000
+  "invoices": 36,
+  "items": 82,
+  "revenue": 2188000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-11",
  "day_label": "Thứ sáu, 11/12/2026",
  "drinks": {
-  "qty": 41,
-  "revenue": 562000
+  "qty": 42,
+  "revenue": 578000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 35053000,
-  "invoices": 434,
+  "revenue": 35069000,
+  "invoices": 435,
   "note": "Tính đến hết ngày vận hành 11/12/2026",
   "daily": [
    {
@@ -67,20 +67,20 @@
    },
    {
     "date": "11/12",
-    "revenue": 3412000
+    "revenue": 3428000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 02:37–02:40 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 3.412.000đ/58 HĐ/115 món, không đổi so với 02:33, không HĐ mới sau #2400004921 (02:29, 242.000đ); Ca 1 chốt 1.240.000đ/23/34; Ca 2 2.172.000đ/35/81. Chưa hoàn tất 1 đơn/146.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.053.000đ/434 HĐ.",
+ "source_note": "Quét live 02:43–02:47 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 11/12: 3.428.000đ/59 HĐ/116 món, tăng +16.000đ/+1 HĐ/+1 món so với 02:40 (HĐ mới #2400004922 lúc 02:41, 16.000đ, Latte Socola); Ca 1 chốt 1.240.000đ/23/34; Ca 2 2.188.000đ/36/82. Chưa hoàn tất 1 đơn/146.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.069.000đ/435 HĐ.",
  "totals": {
-  "invoices": 58,
-  "items": 115,
-  "revenue": 3412000
+  "invoices": 59,
+  "items": 116,
+  "revenue": 3428000
  },
  "unpaid": {
-  "checked_at": "02:40 ngày 12/12/2026",
+  "checked_at": "02:47 ngày 12/12/2026",
   "unfinished": {
    "count": 1,
    "total": 146000,
@@ -109,7 +109,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 02:40 ngày 12/12/2026",
+ "updated_label": "Quét live 02:47 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -167,8 +167,8 @@
      },
      {
       "name": "Latte Socola",
-      "qty": 3,
-      "revenue": 48000,
+      "qty": 4,
+      "revenue": 64000,
       "unit": "chai/lon"
      },
      {
@@ -233,8 +233,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 41,
-    "revenue": 562000
+    "qty": 42,
+    "revenue": 578000
    },
    {
     "items": [
