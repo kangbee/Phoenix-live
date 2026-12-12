@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 10,
-  "items": 24,
-  "revenue": 602000
+  "invoices": 12,
+  "items": 30,
+  "revenue": 836000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 39,
-  "revenue": 556000
+  "qty": 41,
+  "revenue": 581000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 39213250,
-  "invoices": 485,
+  "revenue": 39447250,
+  "invoices": 487,
   "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
@@ -71,28 +71,26 @@
    },
    {
     "date": "12/12",
-    "revenue": 3946250
+    "revenue": 4180250
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:47 ngày 12/12/2026 (đọc 21:45–21:47, chỉ đọc). Ngày vận hành 12/12: 3.946.250đ/49 HĐ/117 món, tăng +138.000đ/+2 HĐ/+4 món so với 21:43 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 602.000đ/10 HĐ/24 món, HĐ cuối #2400004972 21:43 15.000đ, Hoàng Hà, đơn E94365); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 11 đơn/576.500đ tại bàn (giảm 121.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 39.213.250đ/485 HĐ (đến 12/12).",
+ "source_note": "Quét live 21:52 ngày 12/12/2026 (đọc 21:50–21:52, chỉ đọc). Ngày vận hành 12/12: 4.180.250đ/51 HĐ/123 món, tăng +234.000đ/+2 HĐ/+6 món so với 21:47 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 836.000đ/12 HĐ/30 món, HĐ cuối #2400004974 21:49 66.000đ, Hoàng Hà, đơn E85935, Bàn Chơi - 3); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 11 đơn/495.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 39.447.250đ/487 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 49,
-  "items": 117,
-  "revenue": 3946250
+  "invoices": 51,
+  "items": 123,
+  "revenue": 4180250
  },
  "unpaid": {
-  "checked_at": "21:47 ngày 12/12/2026",
+  "checked_at": "21:52 ngày 12/12/2026",
   "unfinished": {
-   "count": 11,
-   "total": 576500,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 576500
+     "total": 495000
     },
     {
      "channel": "Mang đi",
@@ -109,11 +107,13 @@
      "count": 0,
      "total": 0
     }
-   ]
+   ],
+   "count": 11,
+   "total": 495000
   },
   "orders": []
  },
- "updated_label": "Quét live 21:47 ngày 12/12/2026",
+ "updated_label": "Quét live 21:52 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -121,8 +121,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 28,
-      "revenue": 1824000,
+      "qty": 30,
+      "revenue": 1978000,
       "unit": "lượt"
      },
      {
@@ -133,8 +133,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 45,
-    "revenue": 2852250
+    "qty": 47,
+    "revenue": 3006250
    },
    {
     "items": [
@@ -181,9 +181,21 @@
       "unit": "chai/lon"
      },
      {
+      "name": "ICE Trà Đào",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Sting Đỏ",
       "qty": 2,
       "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 2,
+      "revenue": 20000,
       "unit": "chai/lon"
      },
      {
@@ -199,13 +211,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "ICE Trà Đào",
+      "name": "JOCO ĐẬU XANH",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
      },
      {
-      "name": "JOCO ĐẬU XANH",
+      "name": "Latte Mãng Cầu",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
@@ -227,23 +239,11 @@
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
-     },
-     {
-      "name": "Latte Mãng Cầu",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000,
-      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 39,
-    "revenue": 556000
+    "qty": 41,
+    "revenue": 581000
    },
    {
     "items": [
@@ -255,14 +255,20 @@
      },
      {
       "name": "Saigon Dưa Lưới",
+      "qty": 2,
+      "revenue": 60000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
       "qty": 1,
-      "revenue": 30000,
+      "revenue": 25000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 6,
-    "revenue": 130000
+    "qty": 8,
+    "revenue": 185000
    },
    {
     "items": [
