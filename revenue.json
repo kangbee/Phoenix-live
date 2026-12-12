@@ -77,22 +77,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:45 ngày 12/12/2026 (đọc 23:45–23:47, chỉ đọc). Ngày vận hành 12/12: 5.524.500đ/62 HĐ/161 món, tăng +108.000đ/+1 HĐ/+2 món so với 23:40 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 2.180.250đ/23 HĐ/68 món, HĐ mới #2400004985 23:43 108.000đ, Hoàng Hà, Bàn Chơi-2); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 6 đơn/172.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 40.791.500đ/498 HĐ (đến 12/12).",
+ "source_note": "Quét live 23:50 ngày 12/12/2026 (đọc 23:50–23:51, chỉ đọc). Ngày vận hành 12/12: 5.524.500đ/62 HĐ/161 món, không đổi so với 23:45, không có HĐ mới sau #2400004985 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 2.180.250đ/23 HĐ/68 món); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 6 đơn/243.750đ tại bàn (tăng +71.500đ tiền giờ đang chạy); chờ xác nhận/ghi nợ 0. Tháng 12 40.791.500đ/498 HĐ (đến 12/12).",
  "totals": {
   "invoices": 62,
   "items": 161,
   "revenue": 5524500
  },
  "unpaid": {
-  "checked_at": "23:47 ngày 12/12/2026",
+  "checked_at": "23:51 ngày 12/12/2026",
   "unfinished": {
    "count": 6,
-   "total": 172250,
+   "total": 243750,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 6,
-     "total": 172250
+     "total": 243750
     },
     {
      "channel": "Mang đi",
@@ -113,7 +113,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 23:45 ngày 12/12/2026",
+ "updated_label": "Quét live 23:50 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
