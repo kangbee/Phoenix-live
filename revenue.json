@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 14,
-  "revenue": 414750
+  "invoices": 6,
+  "items": 18,
+  "revenue": 536750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 6,
-  "revenue": 94000
+  "qty": 8,
+  "revenue": 128000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 35681750,
-  "invoices": 441,
+  "revenue": 35803750,
+  "invoices": 442,
   "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
@@ -71,28 +71,28 @@
    },
    {
     "date": "12/12",
-    "revenue": 414750
+    "revenue": 536750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:51 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 414.750đ/5 HĐ/14 món Ca 1, không đổi so với 10:46 (HĐ mới nhất #2400004928 lúc 10:45); chưa hoàn tất 5 đơn/140.250đ tại bàn, tăng 1 đơn/+2.250đ so với 10:46; chờ xác nhận/ghi nợ 0. Tháng 12 35.681.750đ/441 HĐ (đến 12/12).",
+ "source_note": "Quét live 10:55 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 536.750đ/6 HĐ/18 món Ca 1, tăng 122.000đ/+1 HĐ/+4 món so với 10:51 (HĐ mới #2400004929 Bàn Chơi-4 10:53 122.000đ Giờ Thường+Bò Húc 2+Thăng Long; nvien mới, tiền mặt); chưa hoàn tất 5 đơn/42.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.803.750đ/442 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 5,
-  "items": 14,
-  "revenue": 414750
+  "invoices": 6,
+  "items": 18,
+  "revenue": 536750
  },
  "unpaid": {
-  "checked_at": "10:51 ngày 12/12/2026",
+  "checked_at": "10:55 ngày 12/12/2026",
   "unfinished": {
    "count": 5,
-   "total": 140250,
+   "total": 42250,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 140250
+     "total": 42250
     },
     {
      "channel": "Mang đi",
@@ -113,19 +113,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 10:51 ngày 12/12/2026",
+ "updated_label": "Quét live 10:55 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 4,
-    "revenue": 222750,
+    "qty": 5,
+    "revenue": 290750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 162000,
+      "qty": 4,
+      "revenue": 230000,
       "unit": "lượt"
      },
      {
@@ -138,13 +138,19 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 6,
-    "revenue": 94000,
+    "qty": 8,
+    "revenue": 128000,
     "items": [
      {
       "name": "Latte Socola",
       "qty": 3,
       "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Bò Húc",
+      "qty": 2,
+      "revenue": 34000,
       "unit": "chai/lon"
      },
      {
@@ -169,13 +175,13 @@
    },
    {
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 40000,
+    "qty": 3,
+    "revenue": 60000,
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000,
+      "qty": 3,
+      "revenue": 60000,
       "unit": "bao"
      }
     ]
