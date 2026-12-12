@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 18,
-  "items": 48,
-  "revenue": 1582750
+  "invoices": 19,
+  "items": 55,
+  "revenue": 1739750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 52,
-  "revenue": 750000
+  "qty": 55,
+  "revenue": 798000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 40194000,
-  "invoices": 493,
+  "revenue": 40351000,
+  "invoices": 494,
   "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
@@ -71,28 +71,28 @@
    },
    {
     "date": "12/12",
-    "revenue": 4927000
+    "revenue": 5084000
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:41 ngày 12/12/2026 (đọc 22:40–22:41, chỉ đọc). Ngày vận hành 12/12: 4.927.000đ/57 HĐ/141 món, không đổi so với 22:38 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 1.582.750đ/18 HĐ/48 món, HĐ cuối #2400004980 22:28 201.500đ, Hoàng Hà, Bàn Chơi - 9); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 8 đơn/405.500đ tại bàn (+21.000đ so với 22:38); chờ xác nhận/ghi nợ 0. Tháng 12 40.194.000đ/493 HĐ (đến 12/12).",
+ "source_note": "Quét live 22:47 ngày 12/12/2026 (đọc 22:45–22:47, chỉ đọc). Ngày vận hành 12/12: 5.084.000đ/58 HĐ/148 món, tăng +157.000đ/+1 HĐ/+7 món so với 22:41 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 1.739.750đ/19 HĐ/55 món, HĐ cuối #2400004981 22:45 157.000đ, Hoàng Hà, Bàn Chơi - 5); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 8 đơn/303.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 40.351.000đ/494 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 57,
-  "items": 141,
-  "revenue": 4927000
+  "invoices": 58,
+  "items": 148,
+  "revenue": 5084000
  },
  "unpaid": {
-  "checked_at": "22:41 ngày 12/12/2026",
+  "checked_at": "22:47 ngày 12/12/2026",
   "unfinished": {
    "count": 8,
-   "total": 405500,
+   "total": 303500,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 8,
-     "total": 405500
+     "total": 303500
     },
     {
      "channel": "Mang đi",
@@ -113,7 +113,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 22:41 ngày 12/12/2026",
+ "updated_label": "Quét live 22:47 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -121,8 +121,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 34,
-      "revenue": 2344000,
+      "qty": 35,
+      "revenue": 2408000,
       "unit": "lượt"
      },
      {
@@ -133,11 +133,17 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 53,
-    "revenue": 3559000
+    "qty": 54,
+    "revenue": 3623000
    },
    {
     "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 6,
+      "revenue": 102000,
+      "unit": "chai/lon"
+     },
      {
       "name": "Nước Lọc",
       "qty": 10,
@@ -151,13 +157,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Bò Húc",
+      "name": "Latte Caramen",
       "qty": 5,
-      "revenue": 85000,
+      "revenue": 80000,
       "unit": "chai/lon"
      },
      {
-      "name": "Latte Caramen",
+      "name": "Number One",
       "qty": 5,
       "revenue": 80000,
       "unit": "chai/lon"
@@ -166,12 +172,6 @@
       "name": "O độ",
       "qty": 5,
       "revenue": 75000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Number One",
-      "qty": 4,
-      "revenue": 64000,
       "unit": "chai/lon"
      },
      {
@@ -239,11 +239,17 @@
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Nho",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 52,
-    "revenue": 750000
+    "qty": 55,
+    "revenue": 798000
    },
    {
     "items": [
@@ -274,8 +280,8 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 9,
-      "revenue": 72000,
+      "qty": 11,
+      "revenue": 88000,
       "unit": "cái"
      },
      {
@@ -304,15 +310,15 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 16,
-    "revenue": 151000
+    "qty": 18,
+    "revenue": 167000
    },
    {
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 8,
-      "revenue": 232000,
+      "qty": 9,
+      "revenue": 261000,
       "unit": "lượt"
      },
      {
@@ -329,8 +335,8 @@
      }
     ],
     "name": "Khác",
-    "qty": 11,
-    "revenue": 257000
+    "qty": 12,
+    "revenue": 286000
    }
   ]
  }
