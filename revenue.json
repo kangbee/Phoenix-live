@@ -77,14 +77,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:11 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 266.750đ/3 HĐ/8 món Ca 1, tăng 186.000đ/2 HĐ/6 món so với 10:05 (HĐ #2400004925 Bàn Chơi - 1 lúc 10:05 170.000đ; #2400004926 lúc 10:09 16.000đ Latte Socola; nvien mới, tiền mặt); chưa hoàn tất 4 đơn/212.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.533.750đ/439 HĐ (đến 12/12).",
+ "source_note": "Quét live 10:16 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 266.750đ/3 HĐ/8 món Ca 1, không đổi so với 10:11 (HĐ mới nhất #2400004926 lúc 10:09, 16.000đ Latte Socola; nvien mới, tiền mặt); chưa hoàn tất 4 đơn/212.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.533.750đ/439 HĐ (đến 12/12).",
  "totals": {
   "invoices": 3,
   "items": 8,
   "revenue": 266750
  },
  "unpaid": {
-  "checked_at": "10:11 ngày 12/12/2026",
+  "checked_at": "10:16 ngày 12/12/2026",
   "unfinished": {
    "count": 4,
    "total": 212000,
@@ -113,7 +113,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 10:11 ngày 12/12/2026",
+ "updated_label": "Quét live 10:16 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
