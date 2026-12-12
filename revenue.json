@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 3,
-  "items": 8,
-  "revenue": 266750
+  "invoices": 4,
+  "items": 13,
+  "revenue": 388750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 3,
-  "revenue": 46000
+  "qty": 6,
+  "revenue": 94000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 35533750,
-  "invoices": 439,
+  "revenue": 35655750,
+  "invoices": 440,
   "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
@@ -71,28 +71,28 @@
    },
    {
     "date": "12/12",
-    "revenue": 266750
+    "revenue": 388750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:16 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 266.750đ/3 HĐ/8 món Ca 1, không đổi so với 10:11 (HĐ mới nhất #2400004926 lúc 10:09, 16.000đ Latte Socola; nvien mới, tiền mặt); chưa hoàn tất 4 đơn/212.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.533.750đ/439 HĐ (đến 12/12).",
+ "source_note": "Quét live 10:20 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 388.750đ/4 HĐ/13 món Ca 1, tăng 122.000đ/1 HĐ/5 món so với 10:16 (HĐ mới #2400004927 Bàn Chơi - 5 lúc 10:20 122.000đ; nvien mới, tiền mặt); chưa hoàn tất 3 đơn/134.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 35.655.750đ/440 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 3,
-  "items": 8,
-  "revenue": 266750
+  "invoices": 4,
+  "items": 13,
+  "revenue": 388750
  },
  "unpaid": {
-  "checked_at": "10:16 ngày 12/12/2026",
+  "checked_at": "10:21 ngày 12/12/2026",
   "unfinished": {
-   "count": 4,
-   "total": 212000,
+   "count": 3,
+   "total": 134000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 212000
+     "count": 3,
+     "total": 134000
     },
     {
      "channel": "Mang đi",
@@ -113,19 +113,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 10:16 ngày 12/12/2026",
+ "updated_label": "Quét live 10:20 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 142750,
+    "qty": 3,
+    "revenue": 196750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 82000,
+      "qty": 2,
+      "revenue": 136000,
       "unit": "lượt"
      },
      {
@@ -138,11 +138,17 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 46000,
+    "qty": 6,
+    "revenue": 94000,
     "items": [
      {
       "name": "Latte Socola",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
       "qty": 1,
       "revenue": 16000,
       "unit": "chai/lon"
@@ -163,13 +169,13 @@
    },
    {
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 20000,
+    "qty": 2,
+    "revenue": 40000,
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 1,
-      "revenue": 20000,
+      "qty": 2,
+      "revenue": 40000,
       "unit": "bao"
      }
     ]
