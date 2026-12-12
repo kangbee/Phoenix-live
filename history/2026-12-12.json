@@ -7,23 +7,19 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 31,
-  "items": 91,
-  "revenue": 3002000
+  "invoices": 32,
+  "items": 94,
+  "revenue": 3193000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 69,
-  "revenue": 967000
+  "qty": 71,
+  "revenue": 992000
  },
  "month": {
-  "label": "Tháng 12/2026 lũy kế",
-  "revenue": 41613250,
-  "invoices": 506,
-  "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -71,28 +67,31 @@
    },
    {
     "date": "12/12",
-    "revenue": 6346250
+    "revenue": 6537250
    }
-  ]
+  ],
+  "invoices": 507,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 12/12/2026",
+  "revenue": 41804250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 02:34 ngày 13/12/2026 (đọc 02:36–02:38, chỉ đọc). Ngày vận hành 12/12: 6.346.250đ/70 HĐ/184 món, không đổi so với 02:24, HĐ cuối #2400004993 lúc 01:47 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 3.002.000đ/31 HĐ/91 món); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 3 đơn/241.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 41.613.250đ/506 HĐ (đến 12/12).",
+ "source_note": "Quét live 02:39 ngày 13/12/2026 (đọc 02:41–02:44, chỉ đọc). Ngày vận hành 12/12: 6.537.250đ/71 HĐ/187 món, tăng +191.000đ/+1 HĐ/+3 món so với 02:34, HĐ mới #2400004994 lúc 02:38 (191.000đ, Bàn Chơi-6, Hoàng Hà); Ca 1 chốt 3.344.250đ/39/93, Ca 2 3.193.000đ/32 HĐ/94 món; giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 2 đơn/148.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 41.804.250đ/507 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 70,
-  "items": 184,
-  "revenue": 6346250
+  "invoices": 71,
+  "items": 187,
+  "revenue": 6537250
  },
  "unpaid": {
-  "checked_at": "02:38 ngày 13/12/2026",
+  "checked_at": "02:43 ngày 13/12/2026",
+  "orders": [],
   "unfinished": {
-   "count": 3,
-   "total": 241000,
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 241000
+     "count": 2,
+     "total": 148000
     },
     {
      "channel": "Mang đi",
@@ -109,11 +108,12 @@
      "count": 0,
      "total": 0
     }
-   ]
-  },
-  "orders": []
+   ],
+   "count": 2,
+   "total": 148000
+  }
  },
- "updated_label": "Quét live 02:34 ngày 13/12/2026",
+ "updated_label": "Quét live 02:39 ngày 13/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -121,8 +121,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 43,
-      "revenue": 2984000,
+      "qty": 44,
+      "revenue": 3150000,
       "unit": "lượt"
      },
      {
@@ -133,15 +133,15 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 66,
-    "revenue": 4480250
+    "qty": 67,
+    "revenue": 4646250
    },
    {
     "items": [
      {
       "name": "Nước Lọc",
-      "qty": 17,
-      "revenue": 170000,
+      "qty": 18,
+      "revenue": 180000,
       "unit": "chai/lon"
      },
      {
@@ -157,6 +157,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "O độ",
+      "qty": 6,
+      "revenue": 90000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Latte Caramen",
       "qty": 5,
       "revenue": 80000,
@@ -166,12 +172,6 @@
       "name": "Number One",
       "qty": 5,
       "revenue": 80000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "O độ",
-      "qty": 5,
-      "revenue": 75000,
       "unit": "chai/lon"
      },
      {
@@ -205,13 +205,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Sting Vàng",
+      "name": "Sting Đỏ",
       "qty": 2,
       "revenue": 30000,
       "unit": "chai/lon"
      },
      {
-      "name": "Sting Đỏ",
+      "name": "Sting Vàng",
       "qty": 2,
       "revenue": 30000,
       "unit": "chai/lon"
@@ -254,8 +254,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 69,
-    "revenue": 967000
+    "qty": 71,
+    "revenue": 992000
    },
    {
     "items": [
