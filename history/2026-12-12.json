@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 14,
-  "items": 35,
-  "revenue": 1127750
+  "invoices": 15,
+  "items": 37,
+  "revenue": 1150750
  },
  "ca2": {
   "closed": false,
@@ -16,13 +16,13 @@
  "day": "2026-12-12",
  "day_label": "Thứ bảy, 12/12/2026",
  "drinks": {
-  "qty": 15,
-  "revenue": 220000
+  "qty": 16,
+  "revenue": 235000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 36394750,
-  "invoices": 450,
+  "revenue": 36417750,
+  "invoices": 451,
   "note": "Tính đến hết ngày vận hành 12/12/2026",
   "daily": [
    {
@@ -71,28 +71,28 @@
    },
    {
     "date": "12/12",
-    "revenue": 1127750
+    "revenue": 1150750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:25 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 1.127.750đ/14 HĐ/35 món Ca 1, không đổi so với 13:20 (HĐ cuối #2400004937 13:13 Bàn 5 96.000đ; giảm giá 0đ, 0 hủy, nv mới, tiền mặt); chưa hoàn tất 9 đơn/183.750đ tại bàn (tăng 2 đơn/40.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 36.394.750đ/450 HĐ (đến 12/12).",
+ "source_note": "Quét live 13:30 ngày 12/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 12/12: 1.150.750đ/15 HĐ/37 món Ca 1, tăng 23.000đ/+1 HĐ/+2 món so với 13:25 (HĐ mới #2400004938 13:26 Bàn Chơi-6 23.000đ; giảm giá 0đ, 0 hủy, nvien mới, tiền mặt); chưa hoàn tất 9 đơn/168.750đ tại bàn (giảm 15.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 36.417.750đ/451 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 14,
-  "items": 35,
-  "revenue": 1127750
+  "invoices": 15,
+  "items": 37,
+  "revenue": 1150750
  },
  "unpaid": {
-  "checked_at": "13:25 ngày 12/12/2026",
+  "checked_at": "13:30 ngày 12/12/2026",
   "unfinished": {
    "count": 9,
-   "total": 183750,
+   "total": 168750,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 9,
-     "total": 183750
+     "total": 168750
     },
     {
      "channel": "Mang đi",
@@ -113,19 +113,19 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 13:25 ngày 12/12/2026",
+ "updated_label": "Quét live 13:30 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
    {
     "name": "Giờ chơi",
-    "qty": 13,
-    "revenue": 766750,
+    "qty": 14,
+    "revenue": 774750,
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 10,
-      "revenue": 634000,
+      "qty": 11,
+      "revenue": 642000,
       "unit": "lượt"
      },
      {
@@ -138,8 +138,8 @@
    },
    {
     "name": "Đồ Uống",
-    "qty": 15,
-    "revenue": 220000,
+    "qty": 16,
+    "revenue": 235000,
     "items": [
      {
       "name": "Latte Socola",
@@ -185,6 +185,12 @@
      },
      {
       "name": "JOCO ĐẬU XANH",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Đào",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
