@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 6,
-  "items": 18,
-  "revenue": 374000
+  "invoices": 7,
+  "items": 19,
+  "revenue": 414500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -67,31 +67,31 @@
    },
    {
     "date": "12/12",
-    "revenue": 3718250
+    "revenue": 3758750
    }
   ],
-  "invoices": 481,
+  "invoices": 482,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 12/12/2026",
-  "revenue": 38985250
+  "revenue": 39025750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:13 ngày 12/12/2026 (đọc 21:12–21:13, chỉ đọc). Ngày vận hành 12/12: 3.718.250đ/45 HĐ/111 món, tăng +111.000đ/+1 HĐ/+4 món so với 21:10 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 374.000đ/6 HĐ/18 món, HĐ cuối #2400004968 21:10 111.000đ, Hoàng Hà, Bàn Chơi - 5); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 11 đơn/365.500đ tại bàn (−85.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 38.985.250đ/481 HĐ (đến 12/12).",
+ "source_note": "Quét live 21:19 ngày 12/12/2026 (đọc 21:17–21:19, chỉ đọc). Ngày vận hành 12/12: 3.758.750đ/46 HĐ/112 món, tăng +40.500đ/+1 HĐ/+1 món so với 21:13 (Ca 1 chốt 3.344.250đ/39/93; Ca 2 414.500đ/7 HĐ/19 món, HĐ cuối #2400004969 21:14 40.500đ, Hoàng Hà, Bàn Chơi -7); giảm giá 0đ, 0 hủy, tiền mặt. Chưa hoàn tất 11 đơn/457.500đ tại bàn (+92.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 39.025.750đ/482 HĐ (đến 12/12).",
  "totals": {
-  "invoices": 45,
-  "items": 111,
-  "revenue": 3718250
+  "invoices": 46,
+  "items": 112,
+  "revenue": 3758750
  },
  "unpaid": {
-  "checked_at": "21:13 ngày 12/12/2026",
+  "checked_at": "21:19 ngày 12/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 365500
+     "total": 457500
     },
     {
      "channel": "Mang đi",
@@ -110,10 +110,10 @@
     }
    ],
    "count": 11,
-   "total": 365500
+   "total": 457500
   }
  },
- "updated_label": "Quét live 21:13 ngày 12/12/2026",
+ "updated_label": "Quét live 21:19 ngày 12/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -127,14 +127,14 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 15,
-      "revenue": 938250,
+      "qty": 16,
+      "revenue": 978750,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 41,
-    "revenue": 2654250
+    "qty": 42,
+    "revenue": 2694750
    },
    {
     "items": [
