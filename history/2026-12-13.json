@@ -7,22 +7,22 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 1,
-  "items": 5,
-  "revenue": 105750
+  "invoices": 2,
+  "items": 6,
+  "revenue": 121750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-13",
  "day_label": "Chủ nhật, 13/12/2026",
  "drinks": {
-  "qty": 46,
-  "revenue": 684000
+  "qty": 47,
+  "revenue": 700000
  },
  "month": {
   "label": "Tháng 12/2026 lũy kế",
-  "revenue": 45950000,
-  "invoices": 541,
+  "revenue": 45966000,
+  "invoices": 542,
   "note": "Tính đến hết ngày vận hành 13/12/2026",
   "daily": [
    {
@@ -75,20 +75,20 @@
    },
    {
     "date": "13/12",
-    "revenue": 3901750
+    "revenue": 3917750
    }
   ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:01–20:03 ngày 13/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 13/12: 3.901.750đ/32 HĐ/115 món, không đổi so với 19:57 (Ca 1 chốt 3.796.000đ/31/110; Ca 2 105.750đ/1 HĐ/5 món, HĐ #2400005028 lúc 19:36, Hoàng Hà, tiền mặt, dãy liên tục, đến 20:03 chưa có HĐ mới); giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 5 đơn/193.000đ tại bàn (tải lại + cuộn widget 20:02, xác nhận 20:03, không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 45.950.000đ/541 HĐ.",
+ "source_note": "Quét live 20:05–20:08 ngày 13/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 13/12: 3.917.750đ/33 HĐ/116 món, tăng 16.000đ/1 HĐ/1 món so với 20:03 do HĐ #2400005029 lúc 20:05 (Latte Caramen, Hoàng Hà, tiền mặt, dãy liên tục); Ca 1 chốt 3.796.000đ/31/110, Ca 2 121.750đ/2/6; giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 5 đơn/193.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 45.966.000đ/542 HĐ.",
  "totals": {
-  "invoices": 32,
-  "items": 115,
-  "revenue": 3901750
+  "invoices": 33,
+  "items": 116,
+  "revenue": 3917750
  },
  "unpaid": {
-  "checked_at": "20:03 ngày 13/12/2026",
+  "checked_at": "20:08 ngày 13/12/2026",
   "unfinished": {
    "count": 5,
    "total": 193000,
@@ -117,7 +117,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 20:03 ngày 13/12/2026",
+ "updated_label": "Quét live 20:08 ngày 13/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
@@ -209,6 +209,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000,
@@ -222,8 +228,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 46,
-    "revenue": 684000
+    "qty": 47,
+    "revenue": 700000
    },
    {
     "items": [
