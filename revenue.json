@@ -81,14 +81,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:05–20:08 ngày 13/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 13/12: 3.917.750đ/33 HĐ/116 món, tăng 16.000đ/1 HĐ/1 món so với 20:03 do HĐ #2400005029 lúc 20:05 (Latte Caramen, Hoàng Hà, tiền mặt, dãy liên tục); Ca 1 chốt 3.796.000đ/31/110, Ca 2 121.750đ/2/6; giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 5 đơn/193.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 45.966.000đ/542 HĐ.",
+ "source_note": "Quét live 20:11–20:12 ngày 13/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 13/12: 3.917.750đ/33 HĐ/116 món, không đổi so với 20:08, không có HĐ mới sau #2400005029 lúc 20:05 (16.000đ, Hoàng Hà, tiền mặt, dãy #2400004997–#2400005029 liên tục); Ca 1 chốt 3.796.000đ/31/110, Ca 2 121.750đ/2/6; giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 5 đơn/193.000đ tại bàn (tải lại + cuộn widget), không đổi; chờ xác nhận/ghi nợ 0. Tháng 12 45.966.000đ/542 HĐ.",
  "totals": {
   "invoices": 33,
   "items": 116,
   "revenue": 3917750
  },
  "unpaid": {
-  "checked_at": "20:08 ngày 13/12/2026",
+  "checked_at": "20:12 ngày 13/12/2026",
   "unfinished": {
    "count": 5,
    "total": 193000,
@@ -117,7 +117,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 20:08 ngày 13/12/2026",
+ "updated_label": "Quét live 20:12 ngày 13/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
