@@ -81,22 +81,22 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:39–01:43 ngày 14/12/2026 (chỉ đọc). Ngày vận hành 13/12: 5.479.000đ/44 HĐ/157 món, không đổi so với 01:37, không có HĐ mới sau #2400005040 (00:07, 293.000đ, Bàn Chơi-2, Hoàng Hà, tiền mặt; dãy #2400004997–#2400005040 liên tục); Ca 1 chốt 3.796.000đ/31/110, Ca 2 1.683.000đ/13/47; giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 1 đơn tại bàn 70.000đ (widget 01:42, tải lại + cuộn, tăng 8.000đ so với 62.000đ lúc 01:37); chờ xác nhận/ghi nợ 0. Tháng 12 47.527.250đ/553 HĐ.",
+ "source_note": "Quét live 01:46–01:48 ngày 14/12/2026 (chỉ đọc). Ngày vận hành 13/12: 5.479.000đ/44 HĐ/157 món, không đổi so với 01:43, không có HĐ mới sau #2400005040 (00:07, 293.000đ, Bàn Chơi-2, Hoàng Hà, tiền mặt; dãy #2400004997–#2400005040 liên tục); Ca 1 chốt 3.796.000đ/31/110, Ca 2 1.683.000đ/13/47; giảm giá 0đ, 0 hủy/hoàn, toàn bộ tiền mặt; chưa hoàn tất 1 đơn tại bàn 76.000đ (widget 01:46/01:48, tải lại + cuộn, +6.000đ so với 70.000đ lúc 01:43); chờ xác nhận/ghi nợ 0. Tháng 12 47.527.250đ/553 HĐ.",
  "totals": {
   "invoices": 44,
   "items": 157,
   "revenue": 5479000
  },
  "unpaid": {
-  "checked_at": "01:42 ngày 14/12/2026",
+  "checked_at": "01:48 ngày 14/12/2026",
   "unfinished": {
    "count": 1,
-   "total": 70000,
+   "total": 76000,
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 1,
-     "total": 70000
+     "total": 76000
     },
     {
      "channel": "Mang đi",
@@ -117,7 +117,7 @@
   },
   "orders": []
  },
- "updated_label": "Quét live 01:43 ngày 14/12/2026",
+ "updated_label": "Quét live 01:48 ngày 14/12/2026",
  "views": {
   "ca1": [],
   "ca_ngay": [
