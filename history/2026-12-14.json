@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 15,
-  "items": 30,
-  "revenue": 1065000
+  "invoices": 16,
+  "items": 33,
+  "revenue": 1223000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-14",
  "day_label": "Thứ hai, 14/12/2026",
  "drinks": {
-  "qty": 24,
-  "revenue": 369000
+  "qty": 26,
+  "revenue": 399000
  },
  "month": {
   "daily": [
@@ -75,31 +75,31 @@
    },
    {
     "date": "14/12",
-    "revenue": 1870250
+    "revenue": 2028250
    }
   ],
-  "invoices": 579,
+  "invoices": 580,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 14/12/2026",
-  "revenue": 49487500
+  "revenue": 49645500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:19–01:23 ngày 15/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 14/12: 1.870.250đ/25 HĐ/56 món, không đổi so với 01:16 (Ca 1 đã chốt 805.250đ/10/26; Ca 2 1.065.000đ/15/30, HĐ cuối 2400005066 lúc 00:48, 26.000đ, Hoàng Hà); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/174.000đ tại bàn (tải lại + cuộn widget, đọc 2 lần như nhau); chờ xác nhận/ghi nợ 0. Tháng 12 49.487.500đ/579 HĐ (đến 14/12).",
+ "source_note": "Quét live 01:25–01:29 ngày 15/12/2026 (phiên Sapo còn; chỉ đọc). Ngày vận hành 14/12: 2.028.250đ/26 HĐ/59 món, tăng 158.000đ/1 HĐ/3 món so với 01:23 (Ca 1 đã chốt 805.250đ/10/26; Ca 2 1.223.000đ/16/33, HĐ mới 2400005067 lúc 01:24, 158.000đ, Hoàng Hà, tiền mặt); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 1 đơn/76.000đ tại bàn (tải lại + cuộn widget, đọc 2 lần), giảm 98.000đ dù HĐ mới 158.000đ — cờ đối chiếu bill/POS; chờ xác nhận/ghi nợ 0. Tháng 12 49.645.500đ/580 HĐ (đến 14/12).",
  "totals": {
-  "invoices": 25,
-  "items": 56,
-  "revenue": 1870250
+  "invoices": 26,
+  "items": 59,
+  "revenue": 2028250
  },
  "unpaid": {
-  "checked_at": "01:23 ngày 15/12/2026",
+  "checked_at": "01:29 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 174000
+     "count": 1,
+     "total": 76000
     },
     {
      "channel": "Mang đi",
@@ -117,11 +117,11 @@
      "total": 0
     }
    ],
-   "count": 2,
-   "total": 174000
+   "count": 1,
+   "total": 76000
   }
  },
- "updated_label": "Quét live 01:23 ngày 15/12/2026",
+ "updated_label": "Quét live 01:29 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -250,8 +250,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 13,
-      "revenue": 648000,
+      "qty": 14,
+      "revenue": 776000,
       "unit": "lượt"
      },
      {
@@ -262,8 +262,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 18,
-    "revenue": 974250
+    "qty": 19,
+    "revenue": 1102250
    },
    {
     "items": [
@@ -293,13 +293,19 @@
       "unit": "chai/lon"
      },
      {
+      "name": "O độ",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Number One",
       "qty": 2,
       "revenue": 32000,
       "unit": "chai/lon"
      },
      {
-      "name": "O độ",
+      "name": "ICE Trà Đào",
       "qty": 2,
       "revenue": 30000,
       "unit": "chai/lon"
@@ -329,12 +335,6 @@
       "unit": "chai/lon"
      },
      {
-      "name": "ICE Trà Đào",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "JOCO ĐẬU XANH",
       "qty": 1,
       "revenue": 15000,
@@ -360,8 +360,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 24,
-    "revenue": 369000
+    "qty": 26,
+    "revenue": 399000
    },
    {
     "items": [
