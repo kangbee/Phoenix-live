@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 13,
-  "items": 28,
-  "revenue": 1023000
+  "invoices": 14,
+  "items": 29,
+  "revenue": 1039000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-14",
  "day_label": "Thứ hai, 14/12/2026",
  "drinks": {
-  "qty": 23,
-  "revenue": 353000
+  "qty": 24,
+  "revenue": 369000
  },
  "month": {
   "daily": [
@@ -75,31 +75,31 @@
    },
    {
     "date": "14/12",
-    "revenue": 1828250
+    "revenue": 1844250
    }
   ],
-  "invoices": 577,
+  "invoices": 578,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 14/12/2026",
-  "revenue": 49445500
+  "revenue": 49461500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:10–00:11 ngày 15/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 14/12: 1.828.250đ/23 HĐ/54 món, không đổi so với 00:06 (Ca 1 đã chốt 805.250đ/10/26; Ca 2 1.023.000đ/13/28, HĐ cuối 2400005064 lúc 23:55); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 1 đơn/98.000đ tại bàn (tải lại + cuộn widget), không đổi; chờ xác nhận/ghi nợ 0. Tháng 12 49.445.500đ/577 HĐ (đến 14/12).",
+ "source_note": "Quét live 00:15–00:17 ngày 15/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 14/12: 1.844.250đ/24 HĐ/55 món, tăng 16.000đ/1 HĐ so với 00:11 (Ca 1 đã chốt 805.250đ/10/26; Ca 2 1.039.000đ/14/29, HĐ mới 2400005065 lúc 00:13, 16.000đ, 1 Nutri Dâu, Hoàng Hà); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/100.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 49.461.500đ/578 HĐ (đến 14/12).",
  "totals": {
-  "invoices": 23,
-  "items": 54,
-  "revenue": 1828250
+  "invoices": 24,
+  "items": 55,
+  "revenue": 1844250
  },
  "unpaid": {
-  "checked_at": "00:11 ngày 15/12/2026",
+  "checked_at": "00:17 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 98000
+     "count": 2,
+     "total": 100000
     },
     {
      "channel": "Mang đi",
@@ -117,11 +117,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 98000
+   "count": 2,
+   "total": 100000
   }
  },
- "updated_label": "Quét live 00:11 ngày 15/12/2026",
+ "updated_label": "Quét live 00:17 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -323,6 +323,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000,
@@ -354,8 +360,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 23,
-    "revenue": 353000
+    "qty": 24,
+    "revenue": 369000
    },
    {
     "items": [
