@@ -1,8 +1,20 @@
 {
   "days": [
     {
-      "day": "2026-12-12",
+      "day": "2026-12-15",
       "has_detail": false
+    },
+    {
+      "day": "2026-12-14",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-13",
+      "has_detail": true
+    },
+    {
+      "day": "2026-12-12",
+      "has_detail": true
     },
     {
       "day": "2026-12-11",
