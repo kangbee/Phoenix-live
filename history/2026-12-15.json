@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 3,
-  "items": 10,
-  "revenue": 283250
+  "invoices": 4,
+  "items": 11,
+  "revenue": 322250
  },
  "ca2": {
   "closed": false,
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 283250
+    "revenue": 322250
    }
   ],
-  "invoices": 586,
+  "invoices": 587,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50110750
+  "revenue": 50149750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:44–14:48 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 283.250đ/3 HĐ/10 món Ca 1, không đổi so với 14:39; HĐ mới nhất vẫn #2400005073 lúc 11:34; giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 5 đơn/285.000đ Tại bàn lúc 14:48 (không đổi, tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 50.110.750đ/586 HĐ (đến 15/12).",
+ "source_note": "Quét live 14:49–14:53 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 322.250đ/4 HĐ/11 món Ca 1, tăng 39.000đ/1 HĐ/1 món so với 14:48 (HĐ mới #2400005074 lúc 14:50, Combo39, Bàn Chơi-4); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 4 đơn/246.000đ Tại bàn lúc 14:53 (giảm 1 đơn/39.000đ khớp HĐ mới, tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 50.149.750đ/587 HĐ (đến 15/12).",
  "totals": {
-  "invoices": 3,
-  "items": 10,
-  "revenue": 283250
+  "invoices": 4,
+  "items": 11,
+  "revenue": 322250
  },
  "unpaid": {
-  "checked_at": "14:48 ngày 15/12/2026",
+  "checked_at": "14:53 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 285000
+     "count": 4,
+     "total": 246000
     },
     {
      "channel": "Mang đi",
@@ -121,11 +121,11 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 285000
+   "count": 4,
+   "total": 246000
   }
  },
- "updated_label": "Quét live 14:44 ngày 15/12/2026",
+ "updated_label": "Quét live 14:49 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -146,6 +146,19 @@
     "name": "Giờ chơi",
     "qty": 3,
     "revenue": 150250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo39",
+      "qty": 1,
+      "revenue": 39000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 39000
    },
    {
     "items": [
@@ -230,6 +243,19 @@
     "name": "Giờ chơi",
     "qty": 3,
     "revenue": 150250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo39",
+      "qty": 1,
+      "revenue": 39000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 39000
    },
    {
     "items": [
