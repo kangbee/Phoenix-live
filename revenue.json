@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 10,
-  "items": 17,
-  "revenue": 554000
+  "invoices": 12,
+  "items": 20,
+  "revenue": 783000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-15",
  "day_label": "Thứ ba, 15/12/2026",
  "drinks": {
-  "qty": 4,
-  "revenue": 64000
+  "qty": 5,
+  "revenue": 81000
  },
  "month": {
   "daily": [
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 554000
+    "revenue": 783000
    }
   ],
-  "invoices": 593,
+  "invoices": 595,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50381500
+  "revenue": 50610500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:55–16:57 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 554.000đ/10 HĐ/17 món Ca 1, không đổi so với 16:50 (cuối #2400005080 lúc 16:39); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 3 đơn/185.000đ Tại bàn lúc 16:57 (tải lại + cuộn widget), không đổi; chờ xác nhận/ghi nợ 0. Tháng 12 50.381.500đ/593 HĐ (đến 15/12).",
+ "source_note": "Quét live 17:00–17:03 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 783.000đ/12 HĐ/20 món Ca 1, tăng 229.000đ/2 HĐ/3 món so với 16:57 (cuối #2400005082 lúc 17:01); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 1 đơn/50.000đ Tại bàn lúc 17:03 (tải lại + cuộn widget), giảm 2 đơn/135.000đ; chờ xác nhận/ghi nợ 0. Tháng 12 50.610.500đ/595 HĐ (đến 15/12).",
  "totals": {
-  "invoices": 10,
-  "items": 17,
-  "revenue": 554000
+  "invoices": 12,
+  "items": 20,
+  "revenue": 783000
  },
  "unpaid": {
-  "checked_at": "16:57 ngày 15/12/2026",
+  "checked_at": "17:03 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 185000
+     "count": 1,
+     "total": 50000
     },
     {
      "channel": "Mang đi",
@@ -121,11 +121,11 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 185000
+   "count": 1,
+   "total": 50000
   }
  },
- "updated_label": "Quét live 16:57 ngày 15/12/2026",
+ "updated_label": "Quét live 17:03 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -150,6 +150,12 @@
    {
     "items": [
      {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 173000,
+      "unit": "lượt"
+     },
+     {
       "name": "Combo HS",
       "qty": 3,
       "revenue": 164000,
@@ -157,21 +163,21 @@
      },
      {
       "name": "Combo39",
-      "qty": 1,
-      "revenue": 39000,
+      "qty": 2,
+      "revenue": 78000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 4,
-    "revenue": 203000
+    "qty": 6,
+    "revenue": 415000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 1,
-      "revenue": 17000,
+      "qty": 2,
+      "revenue": 34000,
       "unit": "chai/lon"
      },
      {
@@ -194,8 +200,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 4,
-    "revenue": 64000
+    "qty": 5,
+    "revenue": 81000
    },
    {
     "items": [
@@ -266,6 +272,12 @@
    {
     "items": [
      {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 173000,
+      "unit": "lượt"
+     },
+     {
       "name": "Combo HS",
       "qty": 3,
       "revenue": 164000,
@@ -273,21 +285,21 @@
      },
      {
       "name": "Combo39",
-      "qty": 1,
-      "revenue": 39000,
+      "qty": 2,
+      "revenue": 78000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 4,
-    "revenue": 203000
+    "qty": 6,
+    "revenue": 415000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 1,
-      "revenue": 17000,
+      "qty": 2,
+      "revenue": 34000,
       "unit": "chai/lon"
      },
      {
@@ -310,8 +322,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 4,
-    "revenue": 64000
+    "qty": 5,
+    "revenue": 81000
    },
    {
     "items": [
