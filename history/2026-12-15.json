@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 8,
-  "items": 15,
-  "revenue": 538000
+  "invoices": 10,
+  "items": 17,
+  "revenue": 554000
  },
  "ca2": {
   "closed": false,
@@ -79,24 +79,24 @@
    },
    {
     "date": "15/12",
-    "revenue": 538000
+    "revenue": 554000
    }
   ],
-  "invoices": 591,
+  "invoices": 593,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50365500
+  "revenue": 50381500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:33–16:34 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 538.000đ/8 HĐ/15 món Ca 1, không đổi so với 16:27 (HĐ cuối #2400005078 lúc 16:22); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/135.000đ Tại bàn lúc 16:34 (tải lại + cuộn widget, xác nhận 2 lần); chờ xác nhận/ghi nợ 0. Tháng 12 50.365.500đ/591 HĐ (đến 15/12).",
+ "source_note": "Quét live 16:36–16:40 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 554.000đ/10 HĐ/17 món Ca 1, tăng 16.000đ/2 HĐ/2 món so với 16:33 (#2400005079 16:37 + #2400005080 16:39, VELA SANWICH +2); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/135.000đ Tại bàn lúc 16:40 (tải lại + cuộn widget, xác nhận 3 lần); chờ xác nhận/ghi nợ 0. Tháng 12 50.381.500đ/593 HĐ (đến 15/12).",
  "totals": {
-  "invoices": 8,
-  "items": 15,
-  "revenue": 538000
+  "invoices": 10,
+  "items": 17,
+  "revenue": 554000
  },
  "unpaid": {
-  "checked_at": "16:34 ngày 15/12/2026",
+  "checked_at": "16:40 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -125,7 +125,7 @@
    "total": 135000
   }
  },
- "updated_label": "Quét live 16:33 ngày 15/12/2026",
+ "updated_label": "Quét live 16:36 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -209,6 +209,19 @@
     "name": "Thuốc Lá",
     "qty": 1,
     "revenue": 30000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 2,
+    "revenue": 16000
    },
    {
     "items": [
@@ -312,6 +325,19 @@
     "name": "Thuốc Lá",
     "qty": 1,
     "revenue": 30000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 2,
+    "revenue": 16000
    },
    {
     "items": [
