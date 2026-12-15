@@ -1,9 +1,9 @@
 {
  "ca1": {
-  "closed": false,
-  "invoices": 12,
-  "items": 20,
-  "revenue": 783000
+  "closed": true,
+  "invoices": 13,
+  "items": 21,
+  "revenue": 833000
  },
  "ca2": {
   "closed": false,
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 783000
+    "revenue": 833000
    }
   ],
-  "invoices": 595,
+  "invoices": 596,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50610500
+  "revenue": 50660500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:30–18:33 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 783.000đ/12 HĐ/20 món Ca 1, không đổi so với 18:28 (cuối #2400005082 lúc 17:01, 39.000đ, Bàn Chơi-5); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/77.250đ Tại bàn lúc 18:32 (tải lại + cuộn widget), tăng 1 đơn/27.250đ so với 18:28; chờ xác nhận/ghi nợ 0. Tháng 12 50.610.500đ/595 HĐ (đến 15/12).",
+ "source_note": "Chốt Ca 1 19:12–19:16 ngày 15/12/2026: Ca 1 833.000đ/13 HĐ/21 món (HĐ 2400005071–2400005083 liên tục, cuối 18:35); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt, thu ngân nvien mới. Chưa hoàn tất 2 đơn/158.250đ tại bàn lúc chốt, chuyển Ca 2; chờ xác nhận/ghi nợ 0. Tháng 12 50.660.500đ/596 HĐ.",
  "totals": {
-  "invoices": 12,
-  "items": 20,
-  "revenue": 783000
+  "invoices": 13,
+  "items": 21,
+  "revenue": 833000
  },
  "unpaid": {
-  "checked_at": "18:32 ngày 15/12/2026",
+  "checked_at": "19:15 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 2,
-     "total": 77250
+     "total": 158250
     },
     {
      "channel": "Mang đi",
@@ -122,10 +122,10 @@
     }
    ],
    "count": 2,
-   "total": 77250
+   "total": 158250
   }
  },
- "updated_label": "Quét live 18:32 ngày 15/12/2026",
+ "updated_label": "Chốt Ca 1 19:15 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -157,8 +157,8 @@
      },
      {
       "name": "Combo HS",
-      "qty": 3,
-      "revenue": 164000,
+      "qty": 4,
+      "revenue": 214000,
       "unit": "lượt"
      },
      {
@@ -169,8 +169,8 @@
      }
     ],
     "name": "Combo",
-    "qty": 6,
-    "revenue": 415000
+    "qty": 7,
+    "revenue": 465000
    },
    {
     "items": [
@@ -279,8 +279,8 @@
      },
      {
       "name": "Combo HS",
-      "qty": 3,
-      "revenue": 164000,
+      "qty": 4,
+      "revenue": 214000,
       "unit": "lượt"
      },
      {
@@ -291,8 +291,8 @@
      }
     ],
     "name": "Combo",
-    "qty": 6,
-    "revenue": 415000
+    "qty": 7,
+    "revenue": 465000
    },
    {
     "items": [
