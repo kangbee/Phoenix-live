@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 11,
-  "items": 33,
-  "revenue": 954000
+  "invoices": 12,
+  "items": 34,
+  "revenue": 969000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-15",
  "day_label": "Thứ ba, 15/12/2026",
  "drinks": {
-  "qty": 22,
-  "revenue": 347000
+  "qty": 23,
+  "revenue": 362000
  },
  "month": {
   "daily": [
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 1787000
+    "revenue": 1802000
    }
   ],
-  "invoices": 607,
+  "invoices": 608,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 51614500
+  "revenue": 51629500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:35–22:40 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 1.787.000đ/24 HĐ/54 món, tăng 156.000đ/1 HĐ/5 món so với 22:34 (Ca 1 đã chốt 833.000đ/13/21; Ca 2 954.000đ/11/33, HĐ mới 2400005094 lúc 22:37, 156.000đ, Bàn Chơi - 2); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/148.000đ tại bàn lúc 22:39 (tải lại + cuộn widget), giảm từ 3 đơn/280.000đ; chờ xác nhận/ghi nợ 0. Tháng 12 51.614.500đ/607 HĐ.",
+ "source_note": "Quét live 22:42–22:47 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 1.802.000đ/25 HĐ/55 món, tăng 15.000đ/1 HĐ/1 món so với 22:40 (Ca 1 đã chốt 833.000đ/13/21; Ca 2 969.000đ/12/34, HĐ mới 2400005095 lúc 22:41, 15.000đ, Warriod Nho); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 2 đơn/192.000đ tại bàn lúc 22:46 (tải lại + cuộn widget), tăng từ 148.000đ; chờ xác nhận/ghi nợ 0. Tháng 12 51.629.500đ/608 HĐ.",
  "totals": {
-  "invoices": 24,
-  "items": 54,
-  "revenue": 1787000
+  "invoices": 25,
+  "items": 55,
+  "revenue": 1802000
  },
  "unpaid": {
-  "checked_at": "22:39 ngày 15/12/2026",
+  "checked_at": "22:46 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 2,
-     "total": 148000
+     "total": 192000
     },
     {
      "channel": "Mang đi",
@@ -122,10 +122,10 @@
     }
    ],
    "count": 2,
-   "total": 148000
+   "total": 192000
   }
  },
- "updated_label": "Quét live 22:40 ngày 15/12/2026",
+ "updated_label": "Quét live 22:47 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -333,6 +333,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Warriod Nho",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Latte Caramen",
       "qty": 1,
       "revenue": 16000,
@@ -351,12 +357,6 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Warriod Nho",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "Nước Lọc",
       "qty": 1,
       "revenue": 10000,
@@ -364,8 +364,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 22,
-    "revenue": 347000
+    "qty": 23,
+    "revenue": 362000
    },
    {
     "items": [
