@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 2,
+  "revenue": 63250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 833000
+    "revenue": 896250
    }
   ],
-  "invoices": 596,
+  "invoices": 597,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50660500
+  "revenue": 50723750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Chốt Ca 1 19:12–19:16 ngày 15/12/2026: Ca 1 833.000đ/13 HĐ/21 món (HĐ 2400005071–2400005083 liên tục, cuối 18:35); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt, thu ngân nvien mới. Chưa hoàn tất 2 đơn/158.250đ tại bàn lúc chốt, chuyển Ca 2; chờ xác nhận/ghi nợ 0. Tháng 12 50.660.500đ/596 HĐ.",
+ "source_note": "Quét live 19:20–19:24 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 896.250đ/14 HĐ/23 món, tăng 63.250đ/1 HĐ/2 món so với chốt Ca 1 (Ca 1 đã chốt 833.000đ/13/21; Ca 2 63.250đ/1/2, HĐ 2400005084 lúc 19:16 Bàn Chơi-11, Hoàng Hà, tiền mặt); giảm giá 0đ, 0 hủy. Chưa hoàn tất 2 đơn/133.000đ tại bàn lúc 19:24 (tải lại + cuộn widget; lúc chốt Ca 1 là 2/158.250đ); chờ xác nhận/ghi nợ 0. Tháng 12 50.723.750đ/597 HĐ.",
  "totals": {
-  "invoices": 13,
-  "items": 21,
-  "revenue": 833000
+  "invoices": 14,
+  "items": 23,
+  "revenue": 896250
  },
  "unpaid": {
-  "checked_at": "19:15 ngày 15/12/2026",
+  "checked_at": "19:24 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 2,
-     "total": 158250
+     "total": 133000
     },
     {
      "channel": "Mang đi",
@@ -122,10 +122,10 @@
     }
    ],
    "count": 2,
-   "total": 158250
+   "total": 133000
   }
  },
- "updated_label": "Chốt Ca 1 19:15 ngày 15/12/2026",
+ "updated_label": "Quét live 19:24 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -254,8 +254,8 @@
     "items": [
      {
       "name": "Giờ Vip",
-      "qty": 2,
-      "revenue": 144000,
+      "qty": 3,
+      "revenue": 182250,
       "unit": "lượt"
      },
      {
@@ -266,21 +266,21 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 4,
-    "revenue": 202000
+    "qty": 5,
+    "revenue": 240250
    },
    {
     "items": [
      {
-      "name": "Combo 79",
-      "qty": 1,
-      "revenue": 173000,
-      "unit": "lượt"
-     },
-     {
       "name": "Combo HS",
       "qty": 4,
       "revenue": 214000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 173000,
       "unit": "lượt"
      },
      {
@@ -332,11 +332,17 @@
       "qty": 1,
       "revenue": 30000,
       "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 30000
+    "qty": 2,
+    "revenue": 55000
    },
    {
     "items": [
