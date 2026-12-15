@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 6,
-  "items": 15,
-  "revenue": 428000
+  "invoices": 7,
+  "items": 16,
+  "revenue": 444000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-15",
  "day_label": "Thứ ba, 15/12/2026",
  "drinks": {
-  "qty": 13,
-  "revenue": 213000
+  "qty": 14,
+  "revenue": 229000
  },
  "month": {
   "daily": [
@@ -79,24 +79,24 @@
    },
    {
     "date": "15/12",
-    "revenue": 1261000
+    "revenue": 1277000
    }
   ],
-  "invoices": 602,
+  "invoices": 603,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 51088500
+  "revenue": 51104500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:09–21:12 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 1.261.000đ/19 HĐ/36 món, tăng 194.750đ/2 HĐ/7 món so với 21:04 (Ca 1 đã chốt 833.000đ/13/21; Ca 2 428.000đ/6/15, 2 HĐ mới #5088 21:04 84.000đ + #5089 21:09 110.750đ); giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 5 đơn/282.000đ tại bàn lúc 21:11 (tải lại + cuộn widget), giảm 142.250đ; chờ xác nhận/ghi nợ 0. Tháng 12 51.088.500đ/602 HĐ.",
+ "source_note": "Quét live 21:19–21:25 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 1.277.000đ/20 HĐ/37 món, tăng 16.000đ/1 HĐ/1 món so với 21:12 (Ca 1 đã chốt 833.000đ/13/21; Ca 2 444.000đ/7/16, HĐ mới #5090 21:12 16.000đ Boncha Ô Long Đào); giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 5 đơn/282.000đ tại bàn lúc 21:25 (tải lại + cuộn widget), không đổi; chờ xác nhận/ghi nợ 0. Tháng 12 51.104.500đ/603 HĐ.",
  "totals": {
-  "invoices": 19,
-  "items": 36,
-  "revenue": 1261000
+  "invoices": 20,
+  "items": 37,
+  "revenue": 1277000
  },
  "unpaid": {
-  "checked_at": "21:11 ngày 15/12/2026",
+  "checked_at": "21:25 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -125,7 +125,7 @@
    "total": 282000
   }
  },
- "updated_label": "Quét live 21:12 ngày 15/12/2026",
+ "updated_label": "Quét live 21:25 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -337,11 +337,17 @@
       "qty": 1,
       "revenue": 16000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 13,
-    "revenue": 213000
+    "qty": 14,
+    "revenue": 229000
    },
    {
     "items": [
