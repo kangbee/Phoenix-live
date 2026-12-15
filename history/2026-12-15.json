@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 2,
-  "items": 9,
-  "revenue": 263250
+  "invoices": 3,
+  "items": 10,
+  "revenue": 283250
  },
  "ca2": {
   "closed": false,
@@ -79,31 +79,31 @@
    },
    {
     "date": "15/12",
-    "revenue": 263250
+    "revenue": 283250
    }
   ],
-  "invoices": 585,
+  "invoices": 586,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 15/12/2026",
-  "revenue": 50090750
+  "revenue": 50110750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:25–11:29 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 263.250đ/2 HĐ/9 món Ca 1, tăng 210.250đ so với 11:22; HĐ mới #2400005072 lúc 11:25 Bàn Chơi - 7, 210.250đ, nvien mới, tiền mặt; giảm giá 0đ, 0 hủy. Chưa hoàn tất 1 đơn/2.000đ Tại bàn lúc 11:27 (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 50.090.750đ/585 HĐ (đến 15/12).",
+ "source_note": "Quét live 11:32–11:37 ngày 15/12/2026 (chỉ đọc). Ngày vận hành 15/12: 283.250đ/3 HĐ/10 món Ca 1, tăng 20.000đ so với 11:29; HĐ mới #2400005073 lúc 11:34, Giờ Thường 20.000đ, tiền mặt; giảm giá 0đ, 0 hủy. Chưa hoàn tất 0 đơn/0đ lúc 11:37 (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 50.110.750đ/586 HĐ (đến 15/12).",
  "totals": {
-  "invoices": 2,
-  "items": 9,
-  "revenue": 263250
+  "invoices": 3,
+  "items": 10,
+  "revenue": 283250
  },
  "unpaid": {
-  "checked_at": "11:27 ngày 15/12/2026",
+  "checked_at": "11:37 ngày 15/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 2000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -121,11 +121,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 2000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 11:29 ngày 15/12/2026",
+ "updated_label": "Quét live 11:37 ngày 15/12/2026",
  "views": {
   "ca1": [
    {
@@ -138,14 +138,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 38000,
+      "qty": 2,
+      "revenue": 58000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 130250
+    "qty": 3,
+    "revenue": 150250
    },
    {
     "items": [
@@ -222,14 +222,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 38000,
+      "qty": 2,
+      "revenue": 58000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 130250
+    "qty": 3,
+    "revenue": 150250
    },
    {
     "items": [
