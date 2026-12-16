@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 7,
-  "items": 18,
-  "revenue": 556750
+  "invoices": 8,
+  "items": 19,
+  "revenue": 595750
  },
  "ca2": {
   "closed": false,
@@ -83,31 +83,31 @@
    },
    {
     "date": "16/12",
-    "revenue": 556750
+    "revenue": 595750
    }
   ],
-  "invoices": 620,
+  "invoices": 621,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 16/12/2026",
-  "revenue": 52803500
+  "revenue": 52842500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:07–16:08 ngày 16/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 16/12: 556.750đ/7 HĐ/18 món, Ca 1 556.750đ/7 HĐ, không đổi so với 16:05 (HĐ cuối 2400005107 lúc 15:28); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 4 đơn/314.750đ tại bàn, không đổi so với 16:05 (tải lại + cuộn widget, đọc 2 lần ổn định); chờ xác nhận/ghi nợ 0. Tháng 12 52.803.500đ/620 HĐ đến 16/12.",
+ "source_note": "Quét live 16:10–16:13 ngày 16/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 16/12: 595.750đ/8 HĐ/19 món, Ca 1 595.750đ/8 HĐ, tăng 39.000đ/+1 HĐ/+1 món so với 16:08 (HĐ cuối 2400005108 lúc 16:10, Combo 39); giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 3 đơn/275.750đ tại bàn, giảm 1 đơn/39.000đ (tải lại + cuộn widget, đọc 2 lần ổn định); chờ xác nhận/ghi nợ 0. Tháng 12 52.842.500đ/621 HĐ đến 16/12.",
  "totals": {
-  "invoices": 7,
-  "items": 18,
-  "revenue": 556750
+  "invoices": 8,
+  "items": 19,
+  "revenue": 595750
  },
  "unpaid": {
-  "checked_at": "16:08 ngày 16/12/2026",
+  "checked_at": "16:13 ngày 16/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 314750
+     "count": 3,
+     "total": 275750
     },
     {
      "channel": "Mang đi",
@@ -125,11 +125,11 @@
      "total": 0
     }
    ],
-   "count": 4,
-   "total": 314750
+   "count": 3,
+   "total": 275750
   }
  },
- "updated_label": "Quét live 16:08 ngày 16/12/2026",
+ "updated_label": "Quét live 16:13 ngày 16/12/2026",
  "views": {
   "ca1": [
    {
@@ -200,6 +200,19 @@
     "name": "Thuốc Lá",
     "qty": 2,
     "revenue": 40000
+   },
+   {
+    "items": [
+     {
+      "name": "Combo 39",
+      "qty": 1,
+      "revenue": 39000,
+      "unit": "combo"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 39000
    },
    {
     "items": [
@@ -303,6 +316,19 @@
     "name": "Thuốc Lá",
     "qty": 2,
     "revenue": 40000
+   },
+   {
+    "items": [
+     {
+      "name": "Combo 39",
+      "qty": 1,
+      "revenue": 39000,
+      "unit": "combo"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 39000
    },
    {
     "items": [
