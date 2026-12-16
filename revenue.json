@@ -93,21 +93,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 19:27–19:29 ngày 16/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 16/12: 1.450.000đ/16 HĐ/43 món (Ca 1 đã chốt 1.450.000đ/16/43, Ca 2 0đ/0 HĐ), không đổi so với quét 19:24 và chốt Ca 1 19:15; giảm giá 0đ, 0 hủy. Chưa hoàn tất 1 đơn/79.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 19:33–19:37 ngày 16/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 16/12: 1.450.000đ/16 HĐ/43 món (Ca 1 đã chốt 1.450.000đ/16/43, Ca 2 0đ/0 HĐ), không đổi so với quét 19:29; giảm giá 0đ, 0 hủy, toàn bộ tiền mặt. Chưa hoàn tất 4 đơn/85.000đ tại bàn (tăng từ 1 đơn/79.000đ lúc 19:29; tải lại + cuộn widget, kiểm tra lại 19:37); chờ xác nhận/ghi nợ 0.",
  "totals": {
   "invoices": 16,
   "items": 43,
   "revenue": 1450000
  },
  "unpaid": {
-  "checked_at": "19:29 ngày 16/12/2026",
+  "checked_at": "19:37 ngày 16/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 79000
+     "count": 4,
+     "total": 85000
     },
     {
      "channel": "Mang đi",
@@ -125,11 +125,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 79000
+   "count": 4,
+   "total": 85000
   }
  },
- "updated_label": "Quét live 19:29 ngày 16/12/2026",
+ "updated_label": "Quét live 19:37 ngày 16/12/2026",
  "views": {
   "ca1": [
    {
