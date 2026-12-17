@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 16,
-  "items": 60,
-  "revenue": 1790750
+  "invoices": 17,
+  "items": 62,
+  "revenue": 1846750
  },
  "ca2": {
   "closed": false,
@@ -87,31 +87,31 @@
    },
    {
     "date": "17/12",
-    "revenue": 1790750
+    "revenue": 1846750
    }
   ],
-  "invoices": 667,
+  "invoices": 668,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 17/12/2026",
-  "revenue": 57543000
+  "revenue": 57599000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:48–17:51 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 1.790.750đ/16 HĐ/60 món, toàn Ca 1, KHÔNG ĐỔI so với 17:46 (HĐ cuối vẫn #5154 lúc 17:27, 68.000đ); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 3 đơn/80.250đ tại bàn (tải lại + cuộn widget, không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 57.543.000đ/667 HĐ đến 17/12.",
+ "source_note": "Quét live 17:54–17:57 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 1.846.750đ/17 HĐ/62 món, toàn Ca 1, tăng 56.000đ so với 17:51 (HĐ mới #5155 lúc 17:55, 56.000đ, Bàn Chơi - 5); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 3 đơn/54.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 57.599.000đ/668 HĐ đến 17/12.",
  "totals": {
-  "invoices": 16,
-  "items": 60,
-  "revenue": 1790750
+  "invoices": 17,
+  "items": 62,
+  "revenue": 1846750
  },
  "unpaid": {
-  "checked_at": "17:51 ngày 17/12/2026",
+  "checked_at": "17:57 ngày 17/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 3,
-     "total": 80250
+     "total": 54250
     },
     {
      "channel": "Mang đi",
@@ -130,18 +130,18 @@
     }
    ],
    "count": 3,
-   "total": 80250
+   "total": 54250
   }
  },
- "updated_label": "Quét live 17:51 ngày 17/12/2026",
+ "updated_label": "Quét live 17:57 ngày 17/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 520000,
+      "qty": 8,
+      "revenue": 556000,
       "unit": "lượt"
      },
      {
@@ -152,8 +152,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 10,
-    "revenue": 841750
+    "qty": 11,
+    "revenue": 877750
    },
    {
     "items": [
@@ -263,14 +263,14 @@
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000,
+      "qty": 3,
+      "revenue": 60000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 40000
+    "qty": 3,
+    "revenue": 60000
    },
    {
     "items": [
@@ -322,8 +322,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 520000,
+      "qty": 8,
+      "revenue": 556000,
       "unit": "lượt"
      },
      {
@@ -334,8 +334,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 10,
-    "revenue": 841750
+    "qty": 11,
+    "revenue": 877750
    },
    {
     "items": [
@@ -445,14 +445,14 @@
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000,
+      "qty": 3,
+      "revenue": 60000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 40000
+    "qty": 3,
+    "revenue": 60000
    },
    {
     "items": [
