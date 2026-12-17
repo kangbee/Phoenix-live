@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 1,
-  "items": 1,
-  "revenue": 58500
+  "invoices": 2,
+  "items": 6,
+  "revenue": 229500
  },
  "ca2": {
   "closed": false,
@@ -87,31 +87,31 @@
    },
    {
     "date": "17/12",
-    "revenue": 58500
+    "revenue": 229500
    }
   ],
-  "invoices": 652,
+  "invoices": 653,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 17/12/2026",
-  "revenue": 55810750
+  "revenue": 55981750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:10–11:11 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 58.500đ/1 HĐ/1 món, toàn Ca 1 (HĐ cuối #5139 lúc 10:48, Giờ Vip, nviên mới, tiền mặt); giảm giá 0đ, 0 hủy, không đổi so với 11:06. Chưa hoàn tất 1 đơn/157.000đ tại bàn (tải lại + cuộn widget, không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 55.810.750đ/652 HĐ đến 17/12.",
+ "source_note": "Quét live 11:15–11:20 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 229.500đ/2 HĐ/6 món, toàn Ca 1 (HĐ mới #5140 lúc 11:17, 171.000đ, Bàn Chơi-1, nviên mới, tiền mặt); giảm giá 0đ, 0 hủy. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget 2 lần; bàn 157.000đ lúc 11:11 đã thành HĐ #5140 171.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 55.981.750đ/653 HĐ đến 17/12.",
  "totals": {
-  "invoices": 1,
-  "items": 1,
-  "revenue": 58500
+  "invoices": 2,
+  "items": 6,
+  "revenue": 229500
  },
  "unpaid": {
-  "checked_at": "11:11 ngày 17/12/2026",
+  "checked_at": "11:20 ngày 17/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 157000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -129,11 +129,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 157000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 11:11 ngày 17/12/2026",
+ "updated_label": "Quét live 11:20 ngày 17/12/2026",
  "views": {
   "ca1": [
    {
@@ -143,11 +143,49 @@
       "qty": 1,
       "revenue": 58500,
       "unit": "lượt"
+     },
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 2000,
+      "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
+    "qty": 2,
+    "revenue": 60500
+   },
+   {
+    "items": [
+     {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 101000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
     "qty": 1,
-    "revenue": 58500
+    "revenue": 101000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 2,
+      "revenue": 58000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "bộ"
+     }
+    ],
+    "name": "Khác",
+    "qty": 3,
+    "revenue": 68000
    }
   ],
   "ca_ngay": [
@@ -158,11 +196,49 @@
       "qty": 1,
       "revenue": 58500,
       "unit": "lượt"
+     },
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 2000,
+      "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
+    "qty": 2,
+    "revenue": 60500
+   },
+   {
+    "items": [
+     {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 101000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
     "qty": 1,
-    "revenue": 58500
+    "revenue": 101000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 2,
+      "revenue": 58000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "bộ"
+     }
+    ],
+    "name": "Khác",
+    "qty": 3,
+    "revenue": 68000
    }
   ]
  }
