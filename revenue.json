@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 8,
-  "items": 26,
-  "revenue": 843000
+  "invoices": 10,
+  "items": 32,
+  "revenue": 959000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-17",
  "day_label": "Thứ năm, 17/12/2026",
  "drinks": {
-  "qty": 14,
-  "revenue": 218000
+  "qty": 16,
+  "revenue": 248000
  },
  "month": {
   "daily": [
@@ -87,31 +87,31 @@
    },
    {
     "date": "17/12",
-    "revenue": 843000
+    "revenue": 959000
    }
   ],
-  "invoices": 659,
+  "invoices": 661,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 17/12/2026",
-  "revenue": 56595250
+  "revenue": 56711250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 15:55–15:59 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 843.000đ/8 HĐ/26 món, toàn Ca 1, không đổi so với 15:50 (HĐ cuối #5146 15:08, Bàn 10); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 5 đơn/678.000đ tại bàn (tải lại + cuộn widget, đọc 2 lần 15:58/15:59 khớp; tăng 121.750đ so với 15:50, cùng 5 đơn); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 56.595.250đ/659 HĐ đến 17/12.",
+ "source_note": "Quét live 16:03–16:09 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 959.000đ/10 HĐ/32 món, toàn Ca 1, tăng 116.000đ/2 HĐ/6 món so với 15:59 (HĐ mới #5147 16:05 101.000đ Bàn 4, #5148 16:06 15.000đ); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 4 đơn/589.000đ tại bàn (tải lại + cuộn widget, 16:04 còn 5/678.000đ); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 56.711.250đ/661 HĐ đến 17/12.",
  "totals": {
-  "invoices": 8,
-  "items": 26,
-  "revenue": 843000
+  "invoices": 10,
+  "items": 32,
+  "revenue": 959000
  },
  "unpaid": {
-  "checked_at": "15:59 ngày 17/12/2026",
+  "checked_at": "16:09 ngày 17/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 678000
+     "count": 4,
+     "total": 589000
     },
     {
      "channel": "Mang đi",
@@ -129,11 +129,11 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 678000
+   "count": 4,
+   "total": 589000
   }
  },
- "updated_label": "Quét live 15:59 ngày 17/12/2026",
+ "updated_label": "Quét live 16:09 ngày 17/12/2026",
  "views": {
   "ca1": [
    {
@@ -165,14 +165,14 @@
      },
      {
       "name": "Combo HS",
-      "qty": 1,
-      "revenue": 50000,
+      "qty": 2,
+      "revenue": 100000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 2,
-    "revenue": 151000
+    "qty": 3,
+    "revenue": 201000
    },
    {
     "items": [
@@ -207,6 +207,18 @@
       "unit": "chai/lon"
      },
      {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Nho",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Warriod Dâu",
       "qty": 1,
       "revenue": 15000,
@@ -220,8 +232,34 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 14,
-    "revenue": 218000
+    "qty": 16,
+    "revenue": 248000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 1,
+      "revenue": 20000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 20000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 2,
+    "revenue": 16000
    },
    {
     "items": [
@@ -273,14 +311,14 @@
      },
      {
       "name": "Combo HS",
-      "qty": 1,
-      "revenue": 50000,
+      "qty": 2,
+      "revenue": 100000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 2,
-    "revenue": 151000
+    "qty": 3,
+    "revenue": 201000
    },
    {
     "items": [
@@ -315,6 +353,18 @@
       "unit": "chai/lon"
      },
      {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Nho",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Warriod Dâu",
       "qty": 1,
       "revenue": 15000,
@@ -328,8 +378,34 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 14,
-    "revenue": 218000
+    "qty": 16,
+    "revenue": 248000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 1,
+      "revenue": 20000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 20000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 2,
+    "revenue": 16000
    },
    {
     "items": [
