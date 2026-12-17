@@ -97,21 +97,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:31–14:37 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 414.500đ/6 HĐ/13 món, toàn Ca 1, tăng 15.000đ/1 HĐ/1 món so với 14:24 (HĐ mới #5144 14:31, Warriod Dâu); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 6 đơn/704.250đ tại bàn (tăng 26.000đ; tải lại + cuộn widget, đọc 2 lần khớp); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 56.166.750đ/657 HĐ đến 17/12.",
+ "source_note": "Quét live 14:41–14:46 ngày 17/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 17/12: 414.500đ/6 HĐ/13 món, toàn Ca 1, không đổi so với 14:31 (HĐ cuối vẫn #5144 lúc 14:31); giảm giá 0đ, 0 hủy, toàn tiền mặt. Chưa hoàn tất 6 đơn/724.250đ tại bàn (tăng 20.000đ; tải lại + cuộn widget, đọc 14:43 và 14:46 khớp); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 56.166.750đ/657 HĐ đến 17/12.",
  "totals": {
   "invoices": 6,
   "items": 13,
   "revenue": 414500
  },
  "unpaid": {
-  "checked_at": "14:37 ngày 17/12/2026",
+  "checked_at": "14:46 ngày 17/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 6,
-     "total": 704250
+     "total": 724250
     },
     {
      "channel": "Mang đi",
@@ -130,10 +130,10 @@
     }
    ],
    "count": 6,
-   "total": 704250
+   "total": 724250
   }
  },
- "updated_label": "Quét live 14:31 ngày 17/12/2026",
+ "updated_label": "Quét live 14:41 ngày 17/12/2026",
  "views": {
   "ca1": [
    {
