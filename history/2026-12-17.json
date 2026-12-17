@@ -97,7 +97,7 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:00–01:03 ngày 18/12/2026 (chỉ đọc). Ngày vận hành 17/12: 3.503.750đ/33 HĐ/108 món, không đổi so với 00:59, HĐ mới nhất #5171 lúc 00:22; Ca 1 đã chốt 1.965.750đ/20/66, Ca 2 1.538.000đ/13/42; giảm giá 0đ, 0 hủy, toàn tiền mặt; chờ xác nhận/ghi nợ 0. Phiên Sapo hết hạn ~01:04, SSO bị Cloudflare Turnstile chặn — cần đăng nhập lại; widget chưa hoàn tất chưa xác nhận lần 2 (lần đầu 0, số xác nhận gần nhất 00:59). Tháng 12: 59.256.000đ/684 HĐ đến 17/12.",
+ "source_note": "Quét live 01:10–01:12 ngày 18/12/2026: KHÔNG đọc được Sapo — phiên hết hạn, SSO accounts.sapo.vn bị Cloudflare Turnstile chặn (\"Xác minh bạn là con người\"), cần đăng nhập lại. Số giữ nguyên lần đọc cuối 01:03: ngày vận hành 17/12 3.503.750đ/33 HĐ/108 món (Ca 1 đã chốt 1.965.750đ/20/66, Ca 2 1.538.000đ/13/42, HĐ mới nhất #5171 lúc 00:22); chưa hoàn tất/chờ xác nhận/ghi nợ xác nhận 0 lúc 00:59. Tháng 12: 59.256.000đ/684 HĐ đến 17/12.",
  "totals": {
   "invoices": 33,
   "items": 108,
@@ -133,7 +133,7 @@
    "total": 0
   }
  },
- "updated_label": "Quét live 01:03 ngày 18/12/2026 (phiên hết hạn 01:04)",
+ "updated_label": "Quét live 01:12 ngày 18/12/2026 (phiên Sapo hết hạn, cần đăng nhập lại)",
  "views": {
   "ca1": [
    {
