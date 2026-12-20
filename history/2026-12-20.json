@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 19,
-  "items": 30,
-  "revenue": 887750
+  "invoices": 21,
+  "items": 36,
+  "revenue": 1118750
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 10,
-  "revenue": 159000
+  "qty": 13,
+  "revenue": 207000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 887750
+    "revenue": 1118750
    }
   ],
-  "invoices": 812,
+  "invoices": 814,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 71300000
+  "revenue": 71531000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:59–15:04 ngày 20/12/2026: Ca 1 887.750đ/19 HĐ/30 món (không đổi so với 14:56); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 11 đơn/1.024.750đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 71.300.000đ/812 HĐ.",
+ "source_note": "Quét live 15:08–15:09 ngày 20/12/2026: Ca 1 1.118.750đ/21 HĐ/36 món (tăng 231.000đ/+2 HĐ/+6 món so với 15:04); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 9 đơn/988.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 71.531.000đ/814 HĐ.",
  "totals": {
-  "invoices": 19,
-  "items": 30,
-  "revenue": 887750
+  "invoices": 21,
+  "items": 36,
+  "revenue": 1118750
  },
  "unpaid": {
-  "checked_at": "15:04 ngày 20/12/2026",
+  "checked_at": "15:09 ngày 20/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 11,
-     "total": 1024750
+     "count": 9,
+     "total": 988000
     },
     {
      "channel": "Mang đi",
@@ -141,34 +141,40 @@
      "total": 0
     }
    ],
-   "count": 11,
-   "total": 1024750
+   "count": 9,
+   "total": 988000
   }
  },
- "updated_label": "Quét live 15:04 ngày 20/12/2026",
+ "updated_label": "Quét live 15:09 ngày 20/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 11,
-      "revenue": 398000,
+      "qty": 12,
+      "revenue": 498000,
       "unit": "lượt"
      },
      {
       "name": "Giờ Vip",
-      "qty": 5,
-      "revenue": 222750,
+      "qty": 6,
+      "revenue": 285750,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 16,
-    "revenue": 620750
+    "qty": 18,
+    "revenue": 783750
    },
    {
     "items": [
+     {
+      "name": "Number One",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
      {
       "name": "Bò Húc",
       "qty": 3,
@@ -194,12 +200,6 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Number One",
-      "qty": 1,
-      "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "O độ",
       "qty": 1,
       "revenue": 15000,
@@ -207,27 +207,27 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 10,
-    "revenue": 159000
+    "qty": 13,
+    "revenue": 207000
    },
    {
     "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 2,
+      "revenue": 40000,
+      "unit": "bao"
+     },
      {
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000,
       "unit": "bao"
-     },
-     {
-      "name": "Thăng Long",
-      "qty": 1,
-      "revenue": 20000,
-      "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 50000
+    "qty": 3,
+    "revenue": 70000
    },
    {
     "items": [
@@ -248,23 +248,29 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 11,
-      "revenue": 398000,
+      "qty": 12,
+      "revenue": 498000,
       "unit": "lượt"
      },
      {
       "name": "Giờ Vip",
-      "qty": 5,
-      "revenue": 222750,
+      "qty": 6,
+      "revenue": 285750,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 16,
-    "revenue": 620750
+    "qty": 18,
+    "revenue": 783750
    },
    {
     "items": [
+     {
+      "name": "Number One",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
      {
       "name": "Bò Húc",
       "qty": 3,
@@ -290,12 +296,6 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Number One",
-      "qty": 1,
-      "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "O độ",
       "qty": 1,
       "revenue": 15000,
@@ -303,27 +303,27 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 10,
-    "revenue": 159000
+    "qty": 13,
+    "revenue": 207000
    },
    {
     "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 2,
+      "revenue": 40000,
+      "unit": "bao"
+     },
      {
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000,
       "unit": "bao"
-     },
-     {
-      "name": "Thăng Long",
-      "qty": 1,
-      "revenue": 20000,
-      "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 2,
-    "revenue": 50000
+    "qty": 3,
+    "revenue": 70000
    },
    {
     "items": [
