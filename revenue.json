@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 28,
-  "items": 65,
-  "revenue": 2180500
+  "invoices": 29,
+  "items": 69,
+  "revenue": 2260500
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 29,
-  "revenue": 459000
+  "qty": 30,
+  "revenue": 475000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 2180500
+    "revenue": 2260500
    }
   ],
-  "invoices": 821,
+  "invoices": 822,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 72592750
+  "revenue": 72672750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:30–16:33 ngày 20/12/2026: Ca 1 2.180.500đ/28 HĐ/65 món (không đổi so với 16:28); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 9 đơn/652.750đ tại bàn (không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 72.592.750đ/821 HĐ.",
+ "source_note": "Quét live 16:35–16:36 ngày 20/12/2026: Ca 1 2.260.500đ/29 HĐ/69 món (+80.000đ/+1 HĐ/+4 món so với 16:33); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 8 đơn/606.750đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 72.672.750đ/822 HĐ.",
  "totals": {
-  "invoices": 28,
-  "items": 65,
-  "revenue": 2180500
+  "invoices": 29,
+  "items": 69,
+  "revenue": 2260500
  },
  "unpaid": {
-  "checked_at": "16:33 ngày 20/12/2026",
+  "checked_at": "16:36 ngày 20/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 9,
-     "total": 652750
+     "count": 8,
+     "total": 606750
     },
     {
      "channel": "Mang đi",
@@ -141,11 +141,11 @@
      "total": 0
     }
    ],
-   "count": 9,
-   "total": 652750
+   "count": 8,
+   "total": 606750
   }
  },
- "updated_label": "Quét live 16:33 ngày 20/12/2026",
+ "updated_label": "Quét live 16:36 ngày 20/12/2026",
  "views": {
   "ca1": [
    {
@@ -158,14 +158,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 16,
-      "revenue": 708000,
+      "qty": 17,
+      "revenue": 742000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 25,
-    "revenue": 1477500
+    "qty": 26,
+    "revenue": 1511500
    },
    {
     "items": [
@@ -207,8 +207,8 @@
      },
      {
       "name": "Latte Socola",
-      "qty": 1,
-      "revenue": 16000,
+      "qty": 2,
+      "revenue": 32000,
       "unit": "chai/lon"
      },
      {
@@ -231,8 +231,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 29,
-    "revenue": 459000
+    "qty": 30,
+    "revenue": 475000
    },
    {
     "items": [
@@ -256,6 +256,12 @@
    {
     "items": [
      {
+      "name": "VELA to",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "cái"
+     },
+     {
       "name": "Bimbim Oishi",
       "qty": 1,
       "revenue": 8000,
@@ -263,8 +269,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 1,
-    "revenue": 8000
+    "qty": 3,
+    "revenue": 38000
    },
    {
     "items": [
@@ -297,14 +303,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 16,
-      "revenue": 708000,
+      "qty": 17,
+      "revenue": 742000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 25,
-    "revenue": 1477500
+    "qty": 26,
+    "revenue": 1511500
    },
    {
     "items": [
@@ -346,8 +352,8 @@
      },
      {
       "name": "Latte Socola",
-      "qty": 1,
-      "revenue": 16000,
+      "qty": 2,
+      "revenue": 32000,
       "unit": "chai/lon"
      },
      {
@@ -370,8 +376,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 29,
-    "revenue": 459000
+    "qty": 30,
+    "revenue": 475000
    },
    {
     "items": [
@@ -395,6 +401,12 @@
    {
     "items": [
      {
+      "name": "VELA to",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "cái"
+     },
+     {
       "name": "Bimbim Oishi",
       "qty": 1,
       "revenue": 8000,
@@ -402,8 +414,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 1,
-    "revenue": 8000
+    "qty": 3,
+    "revenue": 38000
    },
    {
     "items": [
