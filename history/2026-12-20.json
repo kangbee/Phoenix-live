@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 19,
-  "items": 76,
-  "revenue": 2735000
+  "invoices": 20,
+  "items": 79,
+  "revenue": 2759000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -99,24 +99,24 @@
    },
    {
     "date": "20/12",
-    "revenue": 5935250
+    "revenue": 5959250
    }
   ],
-  "invoices": 852,
+  "invoices": 853,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 76347500
+  "revenue": 76371500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 03:16 ngày 21/12/2026 (đọc số 03:14–03:16 ngày 21/12): ngày vận hành 20/12 5.935.250đ/59 HĐ/171 món (không đổi so với quét 03:10); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 2.735.000đ/19 HĐ/76 món; giảm giá 0đ; chưa hoàn tất 1 đơn/299.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 76.347.500đ/852 HĐ.",
+ "source_note": "Quét live 03:21 ngày 21/12/2026 (đọc số 03:19–03:21 ngày 21/12): ngày vận hành 20/12 5.959.250đ/60 HĐ/174 món (+24.000đ/+1 HĐ/+3 món Bimbim Oishi so với quét 03:16); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 2.759.000đ/20 HĐ/79 món; giảm giá 0đ; chưa hoàn tất 1 đơn/299.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 76.371.500đ/853 HĐ.",
  "totals": {
-  "invoices": 59,
-  "items": 171,
-  "revenue": 5935250
+  "invoices": 60,
+  "items": 174,
+  "revenue": 5959250
  },
  "unpaid": {
-  "checked_at": "03:16 ngày 21/12/2026",
+  "checked_at": "03:21 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -145,7 +145,7 @@
    "total": 299500
   }
  },
- "updated_label": "Quét live 03:16 ngày 21/12/2026",
+ "updated_label": "Quét live 03:21 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
@@ -432,8 +432,8 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 9,
-      "revenue": 72000,
+      "qty": 12,
+      "revenue": 96000,
       "unit": "gói"
      },
      {
@@ -456,8 +456,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 14,
-    "revenue": 121000
+    "qty": 17,
+    "revenue": 145000
    },
    {
     "items": [
@@ -625,8 +625,8 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 10,
-      "revenue": 80000,
+      "qty": 13,
+      "revenue": 104000,
       "unit": "gói"
      },
      {
@@ -655,8 +655,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 18,
-    "revenue": 174000
+    "qty": 21,
+    "revenue": 198000
    },
    {
     "items": [
