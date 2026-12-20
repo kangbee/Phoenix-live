@@ -1,0 +1,684 @@
+{
+ "ca1": {
+  "closed": true,
+  "invoices": 29,
+  "items": 81,
+  "revenue": 2814750
+ },
+ "ca2": {
+  "closed": true,
+  "invoices": 22,
+  "items": 72,
+  "revenue": 2715250
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-19",
+ "day_label": "Thứ bảy, 19/12/2026",
+ "drinks": {
+  "qty": 66,
+  "revenue": 1056000
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   }
+  ],
+  "invoices": 793,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 19/12/2026",
+  "revenue": 70412250
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Chốt bù ngày 19/12/2026 (đọc lại Sapo 12:20–12:28 ngày 20/12 sau khi khôi phục phiên): 5.530.000đ/51 HĐ/153 món (Ca 1 2.814.750đ/29/81, HĐ #5230–#5258; Ca 2 2.715.250đ/22/72, HĐ #5259–#5280, cuối 02:59 ngày 20/12); giảm giá 0đ, 0 hủy, toàn tiền mặt. Tháng 12 70.412.250đ/793 HĐ.",
+ "totals": {
+  "invoices": 51,
+  "items": 153,
+  "revenue": 5530000
+ },
+ "unpaid": {
+  "checked_at": "chốt bù 20/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 0,
+   "total": 0
+  }
+ },
+ "updated_label": "Chốt bù ngày 19/12/2026 (đọc lại 20/12/2026)",
+ "views": {
+  "ca1": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 17,
+      "revenue": 1235000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 9,
+      "revenue": 666750,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 26,
+    "revenue": 1901750
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 10,
+      "revenue": 170000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 5,
+      "revenue": 80000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Joco",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "JOCO ĐẬU XANH",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Yuzu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Boncha Vị Tắc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 33,
+    "revenue": 527000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 3,
+      "revenue": 60000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 5,
+    "revenue": 115000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 4,
+      "revenue": 32000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Oishi",
+      "qty": 3,
+      "revenue": 24000,
+      "unit": "gói"
+     },
+     {
+      "name": "VELA ruốc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA to",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 12,
+    "revenue": 126000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 5,
+      "revenue": 145000,
+      "unit": "lần"
+     }
+    ],
+    "name": "Khác",
+    "qty": 5,
+    "revenue": 145000
+   }
+  ],
+  "ca2": [
+   {
+    "items": [
+     {
+      "name": "Giờ Vip",
+      "qty": 7,
+      "revenue": 980250,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Thường",
+      "qty": 10,
+      "revenue": 749000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 17,
+    "revenue": 1729250
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 11,
+      "revenue": 187000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 5,
+      "revenue": 80000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Joco",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Boncha Vị Tắc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "JOCO ĐẬU XANH",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 33,
+    "revenue": 529000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 4,
+      "revenue": 120000,
+      "unit": "bao"
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 5,
+      "revenue": 100000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 2,
+      "revenue": 50000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 11,
+    "revenue": 270000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "gói"
+     },
+     {
+      "name": "VELA to",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 3,
+    "revenue": 31000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 4,
+      "revenue": 116000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bài",
+      "qty": 4,
+      "revenue": 40000,
+      "unit": "bộ"
+     }
+    ],
+    "name": "Khác",
+    "qty": 8,
+    "revenue": 156000
+   }
+  ],
+  "ca_ngay": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 27,
+      "revenue": 1984000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 16,
+      "revenue": 1647000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 43,
+    "revenue": 3631000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 21,
+      "revenue": 357000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 10,
+      "revenue": 160000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Joco",
+      "qty": 6,
+      "revenue": 90000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 5,
+      "revenue": 80000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 4,
+      "revenue": 60000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 4,
+      "revenue": 60000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "JOCO ĐẬU XANH",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Boncha Vị Tắc",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Yuzu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 66,
+    "revenue": 1056000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 8,
+      "revenue": 160000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 5,
+      "revenue": 150000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 3,
+      "revenue": 75000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 16,
+    "revenue": 385000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 5,
+      "revenue": 40000,
+      "unit": "gói"
+     },
+     {
+      "name": "VELA SANWICH",
+      "qty": 4,
+      "revenue": 32000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA to",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA ruốc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 15,
+    "revenue": 157000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 9,
+      "revenue": 261000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bài",
+      "qty": 4,
+      "revenue": 40000,
+      "unit": "bộ"
+     }
+    ],
+    "name": "Khác",
+    "qty": 13,
+    "revenue": 301000
+   }
+  ]
+ }
+}

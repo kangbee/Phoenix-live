@@ -1,0 +1,257 @@
+{
+ "ca1": {
+  "closed": false,
+  "invoices": 4,
+  "items": 8,
+  "revenue": 201000
+ },
+ "ca2": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-20",
+ "day_label": "Chủ nhật, 20/12/2026",
+ "drinks": {
+  "qty": 4,
+  "revenue": 65000
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   },
+   {
+    "date": "20/12",
+    "revenue": 201000
+   }
+  ],
+  "invoices": 797,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 20/12/2026",
+  "revenue": 70613250
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Quét live 12:20–12:28 ngày 20/12/2026 sau khi khôi phục phiên Sapo: Ca 1 hiện tại 201.000đ/4 HĐ/8 món (HĐ #5281–#5284, mới nhất 10:31); giảm giá 0đ, 0 hủy, toàn tiền mặt; chưa hoàn tất 3 đơn/281.750đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 70.613.250đ/797 HĐ.",
+ "totals": {
+  "invoices": 4,
+  "items": 8,
+  "revenue": 201000
+ },
+ "unpaid": {
+  "checked_at": "12:26 ngày 20/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 3,
+     "total": 281750
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 3,
+   "total": 281750
+  }
+ },
+ "updated_label": "Quét live 12:28 ngày 20/12/2026",
+ "views": {
+  "ca1": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 3,
+      "revenue": 106000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 3,
+    "revenue": 106000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 2,
+      "revenue": 34000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 4,
+    "revenue": 65000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 30000
+   }
+  ],
+  "ca_ngay": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 3,
+      "revenue": 106000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 3,
+    "revenue": 106000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 2,
+      "revenue": 34000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 4,
+    "revenue": 65000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 30000
+   }
+  ]
+ }
+}

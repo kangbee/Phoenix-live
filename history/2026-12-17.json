@@ -6,7 +6,7 @@
   "revenue": 1965750
  },
  "ca2": {
-  "closed": false,
+  "closed": true,
   "invoices": 13,
   "items": 42,
   "revenue": 1538000
@@ -97,7 +97,7 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Chốt Ca 1 19:15 ngày 19/12/2026: KHÔNG chốt được — phiên Sapo hết hạn từ 01:04 ngày 18/12, SSO accounts.sapo.vn bị Cloudflare Turnstile chặn, cần đăng nhập lại trong trình duyệt. Số giữ nguyên lần đọc cuối 01:03 ngày 18/12: ngày 17/12 3.503.750đ/33 HĐ/108 món (Ca 2 chưa chốt 1.538.000đ/13/42); chưa có số 18–19/12. Tháng 12: 59.256.000đ/684 HĐ đến 17/12.",
+ "source_note": "Chốt bù ngày 17/12/2026 (đọc lại Sapo 12:20–12:28 ngày 20/12 sau khi khôi phục phiên): 3.503.750đ/33 HĐ/108 món (Ca 1 1.965.750đ/20/66 đã chốt; Ca 2 1.538.000đ/13/42, HĐ #5159–#5171, cuối 00:22 ngày 18/12, Hoàng Hà); giảm giá 0đ, 0 hủy, toàn tiền mặt; chưa hoàn tất 0 lúc 00:59; chờ xác nhận/ghi nợ 0. Tháng 12 59.256.000đ/684 HĐ.",
  "totals": {
   "invoices": 33,
   "items": 108,
@@ -133,7 +133,7 @@
    "total": 0
   }
  },
- "updated_label": "Chốt Ca 1 19:15 ngày 19/12/2026 chưa thực hiện được (phiên Sapo hết hạn, cần đăng nhập lại; số đến 01:03 ngày 18/12)",
+ "updated_label": "Chốt bù ngày 17/12/2026 (đọc lại 20/12/2026)",
  "views": {
   "ca1": [
    {
@@ -559,6 +559,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Tiền Hải Ngọt",
+      "qty": 3,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Warriod Nho",
       "qty": 2,
       "revenue": 30000,
@@ -571,15 +577,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Tiền Hải Ngọt",
-      "qty": 3,
-      "revenue": 30000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "Nutri Dâu",
       "qty": 1,
       "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000,
       "unit": "chai/lon"
      },
      {
@@ -590,12 +596,6 @@
      },
      {
       "name": "O độ",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
