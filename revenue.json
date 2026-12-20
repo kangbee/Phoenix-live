@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 13,
-  "items": 36,
-  "revenue": 1411750
+  "invoices": 14,
+  "items": 37,
+  "revenue": 1426750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 57,
-  "revenue": 897000
+  "qty": 58,
+  "revenue": 912000
  },
  "month": {
   "daily": [
@@ -99,24 +99,24 @@
    },
    {
     "date": "20/12",
-    "revenue": 4612000
+    "revenue": 4627000
    }
   ],
-  "invoices": 846,
+  "invoices": 847,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 75024250
+  "revenue": 75039250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:12 ngày 21/12/2026 (đọc số 01:08–01:12 ngày 21/12): ngày vận hành 20/12 4.612.000đ/53 HĐ/131 món (không đổi so với quét 01:06, HĐ cuối #2400005333); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 1.411.750đ/13 HĐ/36 món; giảm giá 0đ; chưa hoàn tất 5 đơn/1.065.000đ tại bàn (+14.500đ); chờ xác nhận/ghi nợ 0. Tháng 12 75.024.250đ/846 HĐ.",
+ "source_note": "Quét live 01:19 ngày 21/12/2026 (đọc số 01:14–01:19 ngày 21/12): ngày vận hành 20/12 4.627.000đ/54 HĐ/132 món (+15.000đ/+1 HĐ/+1 món so với quét 01:12, HĐ #2400005334 ICE Trà Đào 15.000đ lúc 01:13); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 1.426.750đ/14 HĐ/37 món; giảm giá 0đ; chưa hoàn tất 5 đơn/1.065.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 75.039.250đ/847 HĐ.",
  "totals": {
-  "invoices": 53,
-  "items": 131,
-  "revenue": 4612000
+  "invoices": 54,
+  "items": 132,
+  "revenue": 4627000
  },
  "unpaid": {
-  "checked_at": "01:12 ngày 21/12/2026",
+  "checked_at": "01:14 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -145,7 +145,7 @@
    "total": 1065000
   }
  },
- "updated_label": "Quét live 01:12 ngày 21/12/2026",
+ "updated_label": "Quét live 01:19 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
@@ -345,6 +345,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "ICE Trà Đào",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Nutri Dâu",
       "qty": 1,
       "revenue": 16000,
@@ -354,12 +360,6 @@
       "name": "Latte Caramen",
       "qty": 1,
       "revenue": 16000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "ICE Trà Đào",
-      "qty": 1,
-      "revenue": 15000,
       "unit": "chai/lon"
      },
      {
@@ -376,8 +376,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 16,
-    "revenue": 246000
+    "qty": 17,
+    "revenue": 261000
    },
    {
     "items": [
@@ -477,6 +477,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "ICE Trà Đào",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Latte Caramen",
       "qty": 2,
       "revenue": 32000,
@@ -486,12 +492,6 @@
       "name": "Latte Socola",
       "qty": 2,
       "revenue": 32000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "ICE Trà Đào",
-      "qty": 2,
-      "revenue": 30000,
       "unit": "chai/lon"
      },
      {
@@ -514,8 +514,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 57,
-    "revenue": 897000
+    "qty": 58,
+    "revenue": 912000
    },
    {
     "items": [
