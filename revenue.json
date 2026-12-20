@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 2,
-  "items": 3,
-  "revenue": 191000
+  "invoices": 3,
+  "items": 5,
+  "revenue": 292000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 42,
-  "revenue": 666000
+  "qty": 43,
+  "revenue": 681000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 3391250
+    "revenue": 3492250
    }
   ],
-  "invoices": 835,
+  "invoices": 836,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 73803500
+  "revenue": 73904500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:32 ngày 20/12/2026: ngày vận hành 3.391.250đ/42 HĐ/98 món, tăng 191.000đ/+2 HĐ/+3 món so với quét 21:26; Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 191.000đ/2 HĐ/3 món; giảm giá 0đ; chưa hoàn tất 7 đơn/870.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 73.803.500đ/835 HĐ.",
+ "source_note": "Quét live 21:37 ngày 20/12/2026: ngày vận hành 3.492.250đ/43 HĐ/100 món, tăng 101.000đ/+1 HĐ/+2 món so với quét 21:32; Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 292.000đ/3 HĐ/5 món; giảm giá 0đ; chưa hoàn tất 7 đơn/837.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 73.904.500đ/836 HĐ.",
  "totals": {
-  "invoices": 42,
-  "items": 98,
-  "revenue": 3391250
+  "invoices": 43,
+  "items": 100,
+  "revenue": 3492250
  },
  "unpaid": {
-  "checked_at": "21:32 ngày 20/12/2026",
+  "checked_at": "21:37 ngày 20/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 7,
-     "total": 870250
+     "total": 837500
     },
     {
      "channel": "Mang đi",
@@ -142,10 +142,10 @@
     }
    ],
    "count": 7,
-   "total": 870250
+   "total": 837500
   }
  },
- "updated_label": "Quét live 21:32 ngày 20/12/2026",
+ "updated_label": "Quét live 21:37 ngày 20/12/2026",
  "views": {
   "ca1": [
    {
@@ -303,27 +303,27 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 2,
-      "revenue": 176000,
+      "qty": 3,
+      "revenue": 262000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 176000
+    "qty": 3,
+    "revenue": 262000
    },
    {
     "items": [
      {
       "name": "Trà Vải Joco",
-      "qty": 1,
-      "revenue": 15000,
+      "qty": 2,
+      "revenue": 30000,
       "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 1,
-    "revenue": 15000
+    "qty": 2,
+    "revenue": 30000
    }
   ],
   "ca_ngay": [
@@ -331,8 +331,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 25,
-      "revenue": 1292000,
+      "qty": 26,
+      "revenue": 1378000,
       "unit": "lượt"
      },
      {
@@ -343,8 +343,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 38,
-    "revenue": 2338250
+    "qty": 39,
+    "revenue": 2424250
    },
    {
     "items": [
@@ -373,15 +373,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Boncha Ô Long Đào",
-      "qty": 4,
-      "revenue": 64000,
+      "name": "Trà Vải Joco",
+      "qty": 5,
+      "revenue": 75000,
       "unit": "chai/lon"
      },
      {
-      "name": "Trà Vải Joco",
+      "name": "Boncha Ô Long Đào",
       "qty": 4,
-      "revenue": 60000,
+      "revenue": 64000,
       "unit": "chai/lon"
      },
      {
@@ -416,8 +416,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 42,
-    "revenue": 666000
+    "qty": 43,
+    "revenue": 681000
    },
    {
     "items": [
