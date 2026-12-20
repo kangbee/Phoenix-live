@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 34,
-  "items": 79,
-  "revenue": 2547250
+  "invoices": 35,
+  "items": 84,
+  "revenue": 2711000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 35,
-  "revenue": 554000
+  "qty": 37,
+  "revenue": 586000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 2547250
+    "revenue": 2711000
    }
   ],
-  "invoices": 827,
+  "invoices": 828,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 72959500
+  "revenue": 73123250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:28 ngày 20/12/2026: Ca 1 2.547.250đ/34 HĐ/79 món (tăng 20.000đ/1 HĐ Thăng Long so với 17:21); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 5 đơn/736.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 72.959.500đ/827 HĐ.",
+ "source_note": "Quét live 17:38 ngày 20/12/2026: Ca 1 2.711.000đ/35 HĐ/84 món (tăng 163.750đ/1 HĐ/5 món so với 17:28); giảm giá 0đ; Ca 2 0đ/0 HĐ; chưa hoàn tất 5 đơn/626.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 73.123.250đ/828 HĐ.",
  "totals": {
-  "invoices": 34,
-  "items": 79,
-  "revenue": 2547250
+  "invoices": 35,
+  "items": 84,
+  "revenue": 2711000
  },
  "unpaid": {
-  "checked_at": "17:28 ngày 20/12/2026",
+  "checked_at": "17:38 ngày 20/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 736000
+     "total": 626250
     },
     {
      "channel": "Mang đi",
@@ -142,18 +142,18 @@
     }
    ],
    "count": 5,
-   "total": 736000
+   "total": 626250
   }
  },
- "updated_label": "Quét live 17:28 ngày 20/12/2026",
+ "updated_label": "Quét live 17:38 ngày 20/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Vip",
-      "qty": 11,
-      "revenue": 893250,
+      "qty": 12,
+      "revenue": 990000,
       "unit": "lượt"
      },
      {
@@ -164,8 +164,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 30,
-    "revenue": 1699250
+    "qty": 31,
+    "revenue": 1796000
    },
    {
     "items": [
@@ -194,15 +194,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Trà Vải Joco",
-      "qty": 3,
-      "revenue": 45000,
+      "name": "Boncha Ô Long Đào",
+      "qty": 4,
+      "revenue": 64000,
       "unit": "chai/lon"
      },
      {
-      "name": "Nutri Dâu",
-      "qty": 2,
-      "revenue": 32000,
+      "name": "Trà Vải Joco",
+      "qty": 3,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
@@ -212,7 +212,7 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Boncha Ô Long Đào",
+      "name": "Nutri Dâu",
       "qty": 2,
       "revenue": 32000,
       "unit": "chai/lon"
@@ -231,15 +231,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 35,
-    "revenue": 554000
+    "qty": 37,
+    "revenue": 586000
    },
    {
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 5,
-      "revenue": 100000,
+      "qty": 6,
+      "revenue": 120000,
       "unit": "bao"
      },
      {
@@ -250,15 +250,15 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 6,
-    "revenue": 130000
+    "qty": 7,
+    "revenue": 150000
    },
    {
     "items": [
      {
       "name": "VELA to",
-      "qty": 2,
-      "revenue": 30000,
+      "qty": 3,
+      "revenue": 45000,
       "unit": "cái"
      },
      {
@@ -269,8 +269,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 3,
-    "revenue": 38000
+    "qty": 4,
+    "revenue": 53000
    },
    {
     "items": [
@@ -297,8 +297,8 @@
     "items": [
      {
       "name": "Giờ Vip",
-      "qty": 11,
-      "revenue": 893250,
+      "qty": 12,
+      "revenue": 990000,
       "unit": "lượt"
      },
      {
@@ -309,8 +309,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 30,
-    "revenue": 1699250
+    "qty": 31,
+    "revenue": 1796000
    },
    {
     "items": [
@@ -339,15 +339,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Trà Vải Joco",
-      "qty": 3,
-      "revenue": 45000,
+      "name": "Boncha Ô Long Đào",
+      "qty": 4,
+      "revenue": 64000,
       "unit": "chai/lon"
      },
      {
-      "name": "Nutri Dâu",
-      "qty": 2,
-      "revenue": 32000,
+      "name": "Trà Vải Joco",
+      "qty": 3,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
@@ -357,7 +357,7 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Boncha Ô Long Đào",
+      "name": "Nutri Dâu",
       "qty": 2,
       "revenue": 32000,
       "unit": "chai/lon"
@@ -376,15 +376,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 35,
-    "revenue": 554000
+    "qty": 37,
+    "revenue": 586000
    },
    {
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 5,
-      "revenue": 100000,
+      "qty": 6,
+      "revenue": 120000,
       "unit": "bao"
      },
      {
@@ -395,15 +395,15 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 6,
-    "revenue": 130000
+    "qty": 7,
+    "revenue": 150000
    },
    {
     "items": [
      {
       "name": "VELA to",
-      "qty": 2,
-      "revenue": 30000,
+      "qty": 3,
+      "revenue": 45000,
       "unit": "cái"
      },
      {
@@ -414,8 +414,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 3,
-    "revenue": 38000
+    "qty": 4,
+    "revenue": 53000
    },
    {
     "items": [
