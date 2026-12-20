@@ -109,14 +109,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 03:21 ngày 21/12/2026 (đọc số 03:19–03:21 ngày 21/12): ngày vận hành 20/12 5.959.250đ/60 HĐ/174 món (+24.000đ/+1 HĐ/+3 món Bimbim Oishi so với quét 03:16); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 2.759.000đ/20 HĐ/79 món; giảm giá 0đ; chưa hoàn tất 1 đơn/299.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 76.371.500đ/853 HĐ.",
+ "source_note": "Quét live 03:27 ngày 21/12/2026 (đọc số 03:25–03:27 ngày 21/12): ngày vận hành 20/12 5.959.250đ/60 HĐ/174 món (không đổi so với quét 03:21); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 2.759.000đ/20 HĐ/79 món; giảm giá 0đ; chưa hoàn tất 1 đơn/299.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 76.371.500đ/853 HĐ.",
  "totals": {
   "invoices": 60,
   "items": 174,
   "revenue": 5959250
  },
  "unpaid": {
-  "checked_at": "03:21 ngày 21/12/2026",
+  "checked_at": "03:27 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -145,7 +145,7 @@
    "total": 299500
   }
  },
- "updated_label": "Quét live 03:21 ngày 21/12/2026",
+ "updated_label": "Quét live 03:27 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
