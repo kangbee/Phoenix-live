@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 9,
-  "revenue": 217000
+  "invoices": 6,
+  "items": 11,
+  "revenue": 258000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 5,
-  "revenue": 81000
+  "qty": 6,
+  "revenue": 96000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 217000
+    "revenue": 258000
    }
   ],
-  "invoices": 798,
+  "invoices": 799,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 70629250
+  "revenue": 70670250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:01–13:05 ngày 20/12/2026: Ca 1 giữ nguyên 217.000đ/5 HĐ/9 món (HĐ mới nhất #5285 lúc 12:33); giảm giá 0đ; chưa hoàn tất tăng lên 11 đơn/509.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 70.629.250đ/798 HĐ.",
+ "source_note": "Quét live 13:08–13:10 ngày 20/12/2026: Ca 1 tăng lên 258.000đ/6 HĐ/11 món (HĐ mới nhất #5286 lúc 13:07, 41.000đ); giảm giá 0đ; chưa hoàn tất 11 đơn/583.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 70.670.250đ/799 HĐ.",
  "totals": {
-  "invoices": 5,
-  "items": 9,
-  "revenue": 217000
+  "invoices": 6,
+  "items": 11,
+  "revenue": 258000
  },
  "unpaid": {
-  "checked_at": "13:05 ngày 20/12/2026",
+  "checked_at": "13:10 ngày 20/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 509000
+     "total": 583250
     },
     {
      "channel": "Mang đi",
@@ -142,24 +142,24 @@
     }
    ],
    "count": 11,
-   "total": 509000
+   "total": 583250
   }
  },
- "updated_label": "Quét live 13:05 ngày 20/12/2026",
+ "updated_label": "Quét live 13:10 ngày 20/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 106000,
+      "qty": 4,
+      "revenue": 132000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 3,
-    "revenue": 106000
+    "qty": 4,
+    "revenue": 132000
    },
    {
     "items": [
@@ -182,6 +182,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Trà Vải Joco",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "O độ",
       "qty": 1,
       "revenue": 15000,
@@ -189,8 +195,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 5,
-    "revenue": 81000
+    "qty": 6,
+    "revenue": 96000
    },
    {
     "items": [
@@ -211,14 +217,14 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 106000,
+      "qty": 4,
+      "revenue": 132000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 3,
-    "revenue": 106000
+    "qty": 4,
+    "revenue": 132000
    },
    {
     "items": [
@@ -241,6 +247,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Trà Vải Joco",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "O độ",
       "qty": 1,
       "revenue": 15000,
@@ -248,8 +260,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 5,
-    "revenue": 81000
+    "qty": 6,
+    "revenue": 96000
    },
    {
     "items": [
