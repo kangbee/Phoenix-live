@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 20,
-  "items": 79,
-  "revenue": 2759000
+  "invoices": 21,
+  "items": 88,
+  "revenue": 3087750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-20",
  "day_label": "Chủ nhật, 20/12/2026",
  "drinks": {
-  "qty": 74,
-  "revenue": 1153000
+  "qty": 79,
+  "revenue": 1233000
  },
  "month": {
   "daily": [
@@ -99,31 +99,31 @@
    },
    {
     "date": "20/12",
-    "revenue": 5959250
+    "revenue": 6288000
    }
   ],
-  "invoices": 853,
+  "invoices": 854,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 20/12/2026",
-  "revenue": 76371500
+  "revenue": 76700250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 03:32 ngày 21/12/2026 (đọc số 03:31–03:32 ngày 21/12): ngày vận hành 20/12 5.959.250đ/60 HĐ/174 món (không đổi so với quét 03:27); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 2.759.000đ/20 HĐ/79 món; giảm giá 0đ; chưa hoàn tất 1 đơn/299.500đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 76.371.500đ/853 HĐ.",
+ "source_note": "Quét live 03:44 ngày 21/12/2026 (đọc số 03:39–03:44 ngày 21/12): ngày vận hành 20/12 6.288.000đ/61 HĐ/183 món (+328.750đ/+1 HĐ/+9 món so với quét 03:32, HĐ 2400005341 Bàn Chơi - 11 hoàn tất 03:37); Ca 1 3.200.250đ/40 HĐ/95 món (đã chốt), Ca 2 3.087.750đ/21 HĐ/88 món; giảm giá 0đ; chưa hoàn tất 0 đơn/0đ; chờ xác nhận/ghi nợ 0. Tháng 12 76.700.250đ/854 HĐ.",
  "totals": {
-  "invoices": 60,
-  "items": 174,
-  "revenue": 5959250
+  "invoices": 61,
+  "items": 183,
+  "revenue": 6288000
  },
  "unpaid": {
-  "checked_at": "03:32 ngày 21/12/2026",
+  "checked_at": "03:44 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 299500
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -141,11 +141,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 299500
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 03:32 ngày 21/12/2026",
+ "updated_label": "Quét live 03:44 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
@@ -309,21 +309,21 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 6,
-      "revenue": 441000,
+      "qty": 7,
+      "revenue": 654750,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 15,
-    "revenue": 1735000
+    "qty": 16,
+    "revenue": 1948750
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 8,
-      "revenue": 136000,
+      "qty": 10,
+      "revenue": 170000,
       "unit": "chai/lon"
      },
      {
@@ -345,6 +345,18 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Warriod Dâu",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "ICE Trà Đào",
       "qty": 2,
       "revenue": 30000,
@@ -354,12 +366,6 @@
       "name": "Tiền Hải Ngọt",
       "qty": 2,
       "revenue": 20000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Nutri Dâu",
-      "qty": 1,
-      "revenue": 16000,
       "unit": "chai/lon"
      },
      {
@@ -375,19 +381,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Coca",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Warriod Dâu",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "Trà C2",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Coca Cola",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
@@ -406,8 +406,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 33,
-    "revenue": 502000
+    "qty": 38,
+    "revenue": 582000
    },
    {
     "items": [
@@ -419,14 +419,14 @@
      },
      {
       "name": "Thăng Long",
-      "qty": 4,
-      "revenue": 80000,
+      "qty": 5,
+      "revenue": 100000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 11,
-    "revenue": 290000
+    "qty": 12,
+    "revenue": 310000
    },
    {
     "items": [
@@ -466,11 +466,23 @@
       "qty": 3,
       "revenue": 87000,
       "unit": "lần"
+     },
+     {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "bộ"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
      }
     ],
     "name": "Khác",
-    "qty": 3,
-    "revenue": 87000
+    "qty": 5,
+    "revenue": 102000
    }
   ],
   "ca_ngay": [
@@ -484,21 +496,21 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 19,
-      "revenue": 1487250,
+      "qty": 20,
+      "revenue": 1701000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 51,
-    "revenue": 3897250
+    "qty": 52,
+    "revenue": 4111000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 16,
-      "revenue": 272000,
+      "qty": 18,
+      "revenue": 306000,
       "unit": "chai/lon"
      },
      {
@@ -526,15 +538,21 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Nutri Dâu",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Boncha Ô Long Đào",
       "qty": 4,
       "revenue": 64000,
       "unit": "chai/lon"
      },
      {
-      "name": "Nutri Dâu",
+      "name": "Warriod Dâu",
       "qty": 3,
-      "revenue": 48000,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
@@ -544,13 +562,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Latte Caramen",
+      "name": "Latte Socola",
       "qty": 2,
       "revenue": 32000,
       "unit": "chai/lon"
      },
      {
-      "name": "Latte Socola",
+      "name": "Latte Caramen",
       "qty": 2,
       "revenue": 32000,
       "unit": "chai/lon"
@@ -568,19 +586,13 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Coca",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
-      "name": "Warriod Dâu",
-      "qty": 1,
-      "revenue": 15000,
-      "unit": "chai/lon"
-     },
-     {
       "name": "Trà C2",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Coca Cola",
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
@@ -599,8 +611,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 74,
-    "revenue": 1153000
+    "qty": 79,
+    "revenue": 1233000
    },
    {
     "items": [
@@ -612,14 +624,14 @@
      },
      {
       "name": "Thăng Long",
-      "qty": 10,
-      "revenue": 200000,
+      "qty": 11,
+      "revenue": 220000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 18,
-    "revenue": 440000
+    "qty": 19,
+    "revenue": 460000
    },
    {
     "items": [
@@ -668,14 +680,20 @@
      },
      {
       "name": "Bài",
-      "qty": 1,
-      "revenue": 10000,
+      "qty": 2,
+      "revenue": 20000,
       "unit": "bộ"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
      }
     ],
     "name": "Khác",
-    "qty": 10,
-    "revenue": 271000
+    "qty": 12,
+    "revenue": 286000
    }
   ]
  }
