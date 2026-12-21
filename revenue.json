@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 14,
-  "items": 46,
-  "revenue": 1405750
+  "invoices": 15,
+  "items": 49,
+  "revenue": 1490750
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-21",
  "day_label": "Thứ hai, 21/12/2026",
  "drinks": {
-  "qty": 17,
-  "revenue": 253000
+  "qty": 19,
+  "revenue": 284000
  },
  "month": {
   "daily": [
@@ -103,31 +103,31 @@
    },
    {
     "date": "21/12",
-    "revenue": 1405750
+    "revenue": 1490750
    }
   ],
-  "invoices": 868,
+  "invoices": 869,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 21/12/2026",
-  "revenue": 78106000
+  "revenue": 78191000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:18 ngày 21/12/2026 (đọc 18:15–18:18): ngày vận hành 21/12 1.405.750đ/14 HĐ/46 món, giảm giá 0đ, không đổi so với quét 18:11; Ca 1 1.405.750đ/14 HĐ/46 món, Ca 2 chưa bắt đầu 0đ/0 HĐ/0 món; chưa hoàn tất 2 đơn/85.000đ (Tại bàn, không đổi so với 18:11); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 18:22 ngày 21/12/2026 (đọc 18:20–18:22): ngày vận hành 21/12 1.490.750đ/15 HĐ/49 món, giảm giá 0đ, tăng 85.000đ/1 HĐ/3 món so với quét 18:18; Ca 1 1.490.750đ/15 HĐ/49 món, Ca 2 chưa bắt đầu 0đ/0 HĐ/0 món; chưa hoàn tất 1 đơn/50.000đ (Tại bàn); chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 14,
-  "items": 46,
-  "revenue": 1405750
+  "invoices": 15,
+  "items": 49,
+  "revenue": 1490750
  },
  "unpaid": {
-  "checked_at": "18:18 ngày 21/12/2026",
+  "checked_at": "18:22 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 85000
+     "count": 1,
+     "total": 50000
     },
     {
      "channel": "Mang đi",
@@ -145,19 +145,19 @@
      "total": 0
     }
    ],
-   "count": 2,
-   "total": 85000
+   "count": 1,
+   "total": 50000
   }
  },
- "updated_label": "Quét live 18:18 ngày 21/12/2026",
+ "updated_label": "Quét live 18:22 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 5,
-      "revenue": 300000,
+      "qty": 6,
+      "revenue": 354000,
       "unit": "lượt"
      },
      {
@@ -168,8 +168,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 7,
-    "revenue": 423750
+    "qty": 8,
+    "revenue": 477750
    },
    {
     "items": [
@@ -211,15 +211,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Nước Lọc",
+      "name": "Boncha",
       "qty": 2,
-      "revenue": 20000,
+      "revenue": 32000,
       "unit": "chai/lon"
      },
      {
-      "name": "Boncha",
-      "qty": 1,
-      "revenue": 16000,
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000,
       "unit": "chai/lon"
      },
      {
@@ -241,6 +241,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Warriod Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Tiền Hải Ngọt",
       "qty": 1,
       "revenue": 10000,
@@ -248,8 +254,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 17,
-    "revenue": 253000
+    "qty": 19,
+    "revenue": 284000
    },
    {
     "items": [
@@ -309,8 +315,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 5,
-      "revenue": 300000,
+      "qty": 6,
+      "revenue": 354000,
       "unit": "lượt"
      },
      {
@@ -321,8 +327,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 7,
-    "revenue": 423750
+    "qty": 8,
+    "revenue": 477750
    },
    {
     "items": [
@@ -364,15 +370,15 @@
       "unit": "chai/lon"
      },
      {
-      "name": "Nước Lọc",
+      "name": "Boncha",
       "qty": 2,
-      "revenue": 20000,
+      "revenue": 32000,
       "unit": "chai/lon"
      },
      {
-      "name": "Boncha",
-      "qty": 1,
-      "revenue": 16000,
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000,
       "unit": "chai/lon"
      },
      {
@@ -394,6 +400,12 @@
       "unit": "chai/lon"
      },
      {
+      "name": "Warriod Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
       "name": "Tiền Hải Ngọt",
       "qty": 1,
       "revenue": 10000,
@@ -401,8 +413,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 17,
-    "revenue": 253000
+    "qty": 19,
+    "revenue": 284000
    },
    {
     "items": [
