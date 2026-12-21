@@ -1,0 +1,154 @@
+{
+ "ca1": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "ca2": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-21",
+ "day_label": "Thứ hai, 21/12/2026",
+ "drinks": {
+  "qty": 0,
+  "revenue": 0
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   },
+   {
+    "date": "20/12",
+    "revenue": 6288000
+   }
+  ],
+  "invoices": 854,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 20/12/2026",
+  "revenue": 76700250
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Quét live 07:34 ngày 21/12/2026 (đọc số 07:32–07:34 ngày 21/12): ngày vận hành 21/12 0đ/0 HĐ/0 món, giảm giá 0đ; Ca 1 0đ/0 HĐ/0 món, Ca 2 0đ/0 HĐ/0 món; chưa hoàn tất 0 đơn/0đ; chờ xác nhận/ghi nợ 0. Ngày 20/12 đã chốt 6.288.000đ/61 HĐ/183 món.",
+ "totals": {
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "unpaid": {
+  "checked_at": "07:34 ngày 21/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 0,
+   "total": 0
+  }
+ },
+ "updated_label": "Quét live 07:34 ngày 21/12/2026",
+ "views": {
+  "ca1": [],
+  "ca2": [],
+  "ca_ngay": []
+ }
+}
