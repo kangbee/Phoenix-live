@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 7,
-  "items": 13,
-  "revenue": 369500
+  "invoices": 8,
+  "items": 14,
+  "revenue": 474500
  },
  "ca2": {
   "closed": false,
@@ -103,24 +103,24 @@
    },
    {
     "date": "21/12",
-    "revenue": 369500
+    "revenue": 474500
    }
   ],
-  "invoices": 861,
+  "invoices": 862,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 21/12/2026",
-  "revenue": 77069750
+  "revenue": 77174750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 15:14 ngày 21/12/2026 (đọc số live 15:11–15:13, chưa thanh toán 15:14): ngày vận hành 21/12 369.500đ/7 HĐ/13 món, giảm giá 0đ; Ca 1 369.500đ/7 HĐ/13 món, Ca 2 chưa bắt đầu 0đ/0 HĐ/0 món; chưa hoàn tất 6 đơn/343.500đ (Tại bàn); chờ xác nhận/ghi nợ 0. Số live và chưa hoàn tất không đổi so với quét 15:07.",
+ "source_note": "Quét live 15:22 ngày 21/12/2026 (đọc số live 15:17–15:20, chưa thanh toán 15:21–15:22): ngày vận hành 21/12 474.500đ/8 HĐ/14 món, giảm giá 0đ, tăng 105.000đ/1 HĐ/1 món so với quét 15:14; Ca 1 474.500đ/8 HĐ/14 món, Ca 2 chưa bắt đầu 0đ/0 HĐ/0 món; chưa hoàn tất 6 đơn/343.500đ (Tại bàn), không đổi; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 7,
-  "items": 13,
-  "revenue": 369500
+  "invoices": 8,
+  "items": 14,
+  "revenue": 474500
  },
  "unpaid": {
-  "checked_at": "15:14 ngày 21/12/2026",
+  "checked_at": "15:22 ngày 21/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -149,7 +149,7 @@
    "total": 343500
   }
  },
- "updated_label": "Quét live 15:14 ngày 21/12/2026",
+ "updated_label": "Quét live 15:22 ngày 21/12/2026",
  "views": {
   "ca1": [
    {
@@ -175,14 +175,14 @@
     "items": [
      {
       "name": "Combo79",
-      "qty": 1,
-      "revenue": 79000,
+      "qty": 2,
+      "revenue": 184000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 1,
-    "revenue": 79000
+    "qty": 2,
+    "revenue": 184000
    },
    {
     "items": [
@@ -254,14 +254,14 @@
     "items": [
      {
       "name": "Combo79",
-      "qty": 1,
-      "revenue": 79000,
+      "qty": 2,
+      "revenue": 184000,
       "unit": "lượt"
      }
     ],
     "name": "Combo",
-    "qty": 1,
-    "revenue": 79000
+    "qty": 2,
+    "revenue": 184000
    },
    {
     "items": [
