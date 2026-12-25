@@ -20,10 +20,6 @@
   "revenue": 339000
  },
  "month": {
-  "label": "Tháng 12/2026 lũy kế",
-  "revenue": 92609500,
-  "invoices": 1053,
-  "note": "Tính đến hết ngày vận hành 25/12/2026",
   "daily": [
    {
     "date": "01/12",
@@ -125,21 +121,24 @@
     "date": "25/12",
     "revenue": 2085250
    }
-  ]
+  ],
+  "invoices": 1053,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 25/12/2026",
+  "revenue": 92609500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:11–18:12 ngày 25/12/2026: ngày vận hành 25/12 hiện 2.085.250đ/25 HĐ/59 món (Ca 1 2.085.250đ/25 HĐ, Ca 2 chưa bắt đầu 0đ/0 HĐ), không đổi so với quét 18:07, giảm giá 0, toàn bộ tiền mặt; chưa hoàn tất 3 đơn/6.000đ tại bàn; chờ xác nhận thanh toán 0, ghi nợ 0. Tháng 12 lũy kế đến 25/12: 92.609.500đ/1.053 HĐ.",
+ "source_note": "Quét live 18:15–18:18 ngày 25/12/2026: ngày vận hành 25/12 hiện 2.085.250đ/25 HĐ/59 món (Ca 1 2.085.250đ/25 HĐ, Ca 2 chưa bắt đầu 0đ/0 HĐ), không đổi so với quét 18:11, giảm giá 0, toàn bộ tiền mặt; chưa hoàn tất 3 đơn/6.000đ tại bàn; chờ xác nhận thanh toán 0, ghi nợ 0. Tháng 12 lũy kế đến 25/12: 92.609.500đ/1.053 HĐ.",
  "totals": {
   "invoices": 25,
   "items": 59,
   "revenue": 2085250
  },
  "unpaid": {
-  "checked_at": "18:12 ngày 25/12/2026",
+  "checked_at": "18:17 ngày 25/12/2026",
+  "orders": [],
   "unfinished": {
-   "count": 3,
-   "total": 6000,
    "channels": [
     {
      "channel": "Tại bàn",
@@ -161,11 +160,12 @@
      "count": 0,
      "total": 0
     }
-   ]
-  },
-  "orders": []
+   ],
+   "count": 3,
+   "total": 6000
+  }
  },
- "updated_label": "Quét live 18:11 ngày 25/12/2026",
+ "updated_label": "Quét live 18:15 ngày 25/12/2026",
  "views": {
   "ca1": [
    {
