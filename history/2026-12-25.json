@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 16,
-  "items": 43,
-  "revenue": 1541250
+  "invoices": 18,
+  "items": 47,
+  "revenue": 1706250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-25",
  "day_label": "Thứ sáu, 25/12/2026",
  "drinks": {
-  "qty": 45,
-  "revenue": 680000
+  "qty": 47,
+  "revenue": 714000
  },
  "month": {
   "daily": [
@@ -119,31 +119,31 @@
    },
    {
     "date": "25/12",
-    "revenue": 3819500
+    "revenue": 3984500
    }
   ],
-  "invoices": 1073,
+  "invoices": 1075,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 25/12/2026",
-  "revenue": 94343750
+  "revenue": 94508750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:49 ngày 25/12/2026: ngày vận hành 25/12 hiện 3.819.500đ/45 HĐ/106 món (Ca 1 đã chốt 2.278.250đ/29 HĐ/63 món, Ca 2 1.541.250đ/16 HĐ/43 món), không đổi so với 22:45; giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 9 đơn/582.750đ tại bàn (không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 94.343.750đ/1.073 HĐ.",
+ "source_note": "Quét live 22:55 ngày 25/12/2026: ngày vận hành 25/12 hiện 3.984.500đ/47 HĐ/110 món (Ca 1 đã chốt 2.278.250đ/29 HĐ/63 món, Ca 2 1.706.250đ/18 HĐ/47 món), tăng 165.000đ/2 HĐ/4 món so với 22:49 (HĐ 2400005561, 2400005562 lúc 22:52); giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 8 đơn/464.750đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12 94.508.750đ/1.075 HĐ.",
  "totals": {
-  "invoices": 45,
-  "items": 106,
-  "revenue": 3819500
+  "invoices": 47,
+  "items": 110,
+  "revenue": 3984500
  },
  "unpaid": {
-  "checked_at": "22:49 ngày 25/12/2026",
+  "checked_at": "22:55 ngày 25/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 9,
-     "total": 582750
+     "count": 8,
+     "total": 464750
     },
     {
      "channel": "Mang đi",
@@ -161,11 +161,11 @@
      "total": 0
     }
    ],
-   "count": 9,
-   "total": 582750
+   "count": 8,
+   "total": 464750
   }
  },
- "updated_label": "Quét live 22:49 ngày 25/12/2026",
+ "updated_label": "Quét live 22:55 ngày 25/12/2026",
  "views": {
   "ca1": [
    {
@@ -336,21 +336,34 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 6,
-      "revenue": 432000,
+      "qty": 7,
+      "revenue": 434000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 14,
-    "revenue": 1037250
+    "qty": 15,
+    "revenue": 1039250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 129000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 129000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 6,
-      "revenue": 102000,
+      "qty": 8,
+      "revenue": 136000,
       "unit": "chai/lon"
      },
      {
@@ -421,8 +434,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 21,
-    "revenue": 326000
+    "qty": 23,
+    "revenue": 360000
    },
    {
     "items": [
@@ -474,8 +487,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 26,
-      "revenue": 1556000,
+      "qty": 27,
+      "revenue": 1558000,
       "unit": "lượt"
      },
      {
@@ -486,11 +499,17 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 41,
-    "revenue": 2631500
+    "qty": 42,
+    "revenue": 2633500
    },
    {
     "items": [
+     {
+      "name": "Combo 79",
+      "qty": 1,
+      "revenue": 129000,
+      "unit": "lượt"
+     },
      {
       "name": "Combo HS",
       "qty": 1,
@@ -499,15 +518,15 @@
      }
     ],
     "name": "Combo",
-    "qty": 1,
-    "revenue": 80000
+    "qty": 2,
+    "revenue": 209000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 10,
-      "revenue": 170000,
+      "qty": 12,
+      "revenue": 204000,
       "unit": "chai/lon"
      },
      {
@@ -596,8 +615,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 45,
-    "revenue": 680000
+    "qty": 47,
+    "revenue": 714000
    },
    {
     "items": [
