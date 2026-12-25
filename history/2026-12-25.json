@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 24,
-  "items": 60,
-  "revenue": 2069250
+  "invoices": 25,
+  "items": 61,
+  "revenue": 2079250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -119,24 +119,24 @@
    },
    {
     "date": "25/12",
-    "revenue": 4347500
+    "revenue": 4357500
    }
   ],
-  "invoices": 1081,
+  "invoices": 1082,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 25/12/2026",
-  "revenue": 94871750
+  "revenue": 94881750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:50–23:51 ngày 25/12/2026: ngày vận hành 25/12 hiện 4.347.500đ/53 HĐ/123 món (Ca 1 đã chốt 2.278.250đ/29 HĐ/63 món, Ca 2 2.069.250đ/24 HĐ/60 món), không đổi so với 23:47; giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 5 đơn/620.500đ tại bàn lúc 23:51 (không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 94.871.750đ/1.081 HĐ.",
+ "source_note": "Quét live 23:55–23:58 ngày 25/12/2026: ngày vận hành 25/12 hiện 4.357.500đ/54 HĐ/124 món (Ca 1 đã chốt 2.278.250đ/29 HĐ/63 món, Ca 2 2.079.250đ/25 HĐ/61 món), tăng 10.000đ/1 HĐ/1 món Bimbim Lays so với 23:51; giảm giá 0đ, toàn bộ tiền mặt. Chưa hoàn tất 5 đơn/620.500đ tại bàn lúc 23:57 (không đổi); chờ xác nhận/ghi nợ 0. Tháng 12 94.881.750đ/1.082 HĐ.",
  "totals": {
-  "invoices": 53,
-  "items": 123,
-  "revenue": 4347500
+  "invoices": 54,
+  "items": 124,
+  "revenue": 4357500
  },
  "unpaid": {
-  "checked_at": "23:51 ngày 25/12/2026",
+  "checked_at": "23:57 ngày 25/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -165,7 +165,7 @@
    "total": 620500
   }
  },
- "updated_label": "Quét live 23:51 ngày 25/12/2026",
+ "updated_label": "Quét live 23:57 ngày 25/12/2026",
  "views": {
   "ca1": [
    {
@@ -469,11 +469,17 @@
       "qty": 2,
       "revenue": 16000,
       "unit": "cái"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "cái"
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 2,
-    "revenue": 16000
+    "qty": 3,
+    "revenue": 26000
    },
    {
     "items": [
@@ -669,11 +675,17 @@
       "qty": 3,
       "revenue": 24000,
       "unit": "cái"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "cái"
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 4,
-    "revenue": 39000
+    "qty": 5,
+    "revenue": 49000
    },
    {
     "items": [
