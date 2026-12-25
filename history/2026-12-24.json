@@ -1,0 +1,761 @@
+{
+ "ca1": {
+  "closed": true,
+  "invoices": 31,
+  "items": 66,
+  "revenue": 2047500
+ },
+ "ca2": {
+  "closed": true,
+  "invoices": 24,
+  "items": 48,
+  "revenue": 1684250
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-24",
+ "day_label": "Thứ năm, 24/12/2026",
+ "drinks": {
+  "qty": 37,
+  "revenue": 557000
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   },
+   {
+    "date": "20/12",
+    "revenue": 6288000
+   },
+   {
+    "date": "21/12",
+    "revenue": 3202000
+   },
+   {
+    "date": "22/12",
+    "revenue": 2998000
+   },
+   {
+    "date": "23/12",
+    "revenue": 3892250
+   },
+   {
+    "date": "24/12",
+    "revenue": 3731750
+   }
+  ],
+  "invoices": 1028,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 24/12/2026",
+  "revenue": 90524250
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Chốt bù 08:53 ngày 25/12/2026: ngày 24/12 3.731.750đ/55 HĐ/114 món, giảm giá 0đ, toàn tiền mặt; Ca 1 2.047.500đ/31/66, phiên mở 08:35 chưa bàn giao dự kiến 2.047.500đ; Ca 2 1.684.250đ/24/48 đã bàn giao chênh 0đ.",
+ "totals": {
+  "invoices": 55,
+  "items": 114,
+  "revenue": 3731750
+ },
+ "unpaid": {
+  "checked_at": "08:53 ngày 25/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 1,
+     "total": 50000
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 1,
+   "total": 50000
+  }
+ },
+ "updated_label": "Quét bù 08:53 ngày 25/12/2026",
+ "views": {
+  "ca1": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 9,
+      "revenue": 292000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 2,
+      "revenue": 175500,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 11,
+    "revenue": 467500
+   },
+   {
+    "items": [
+     {
+      "name": "Combo HS",
+      "qty": 15,
+      "revenue": 886000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Combo79",
+      "qty": 1,
+      "revenue": 103000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 16,
+    "revenue": 989000
+   },
+   {
+    "items": [
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Bò Húc",
+      "qty": 1,
+      "revenue": 17000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Boost Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Chanh",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Truyền Thống",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Chanh",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 19,
+    "revenue": 290000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 5,
+      "revenue": 40000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Oishi",
+      "qty": 5,
+      "revenue": 40000,
+      "unit": "gói"
+     },
+     {
+      "name": "VELA ruốc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA to",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 13,
+    "revenue": 120000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 2,
+      "revenue": 40000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 3,
+    "revenue": 65000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 4,
+      "revenue": 116000,
+      "unit": "lần"
+     }
+    ],
+    "name": "Khác",
+    "qty": 4,
+    "revenue": 116000
+   }
+  ],
+  "ca2": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 14,
+      "revenue": 756000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 6,
+      "revenue": 398250,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 20,
+    "revenue": 1154250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo79",
+      "qty": 1,
+      "revenue": 79000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 79000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 3,
+      "revenue": 51000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Truyền Thống",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 3,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Boost Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Chanh",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 18,
+    "revenue": 267000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 1,
+    "revenue": 10000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 3,
+      "revenue": 60000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 2,
+      "revenue": 50000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 6,
+    "revenue": 140000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 1,
+      "revenue": 29000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Khác",
+    "qty": 2,
+    "revenue": 34000
+   }
+  ],
+  "ca_ngay": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 23,
+      "revenue": 1048000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 8,
+      "revenue": 573750,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 31,
+    "revenue": 1621750
+   },
+   {
+    "items": [
+     {
+      "name": "Combo HS",
+      "qty": 15,
+      "revenue": 886000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Combo79",
+      "qty": 2,
+      "revenue": 182000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 17,
+    "revenue": 1068000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 4,
+      "revenue": 68000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Truyền Thống",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Boost Dâu",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Chanh",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 3,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Chanh",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 37,
+    "revenue": 557000
+   },
+   {
+    "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 5,
+      "revenue": 40000,
+      "unit": "cái"
+     },
+     {
+      "name": "Bimbim Oishi",
+      "qty": 5,
+      "revenue": 40000,
+      "unit": "gói"
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 2,
+      "revenue": 20000,
+      "unit": "gói"
+     },
+     {
+      "name": "VELA ruốc",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     },
+     {
+      "name": "VELA to",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 14,
+    "revenue": 130000
+   },
+   {
+    "items": [
+     {
+      "name": "Thăng Long",
+      "qty": 5,
+      "revenue": 100000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 3,
+      "revenue": 75000,
+      "unit": "bao"
+     },
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 9,
+    "revenue": 205000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 5,
+      "revenue": 145000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Khác",
+    "qty": 6,
+    "revenue": 150000
+   }
+  ]
+ }
+}

@@ -1,0 +1,613 @@
+{
+ "ca1": {
+  "closed": true,
+  "invoices": 20,
+  "items": 54,
+  "revenue": 1722000
+ },
+ "ca2": {
+  "closed": true,
+  "invoices": 29,
+  "items": 60,
+  "revenue": 2170250
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-23",
+ "day_label": "Thứ tư, 23/12/2026",
+ "drinks": {
+  "qty": 53,
+  "revenue": 787000
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   },
+   {
+    "date": "20/12",
+    "revenue": 6288000
+   },
+   {
+    "date": "21/12",
+    "revenue": 3202000
+   },
+   {
+    "date": "22/12",
+    "revenue": 2998000
+   },
+   {
+    "date": "23/12",
+    "revenue": 3892250
+   },
+   {
+    "date": "24/12",
+    "revenue": 3731750
+   }
+  ],
+  "invoices": 1028,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 24/12/2026",
+  "revenue": 90524250
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Chốt bù 08:53 ngày 25/12/2026: ngày 23/12 3.892.250đ/49 HĐ/114 món, giảm giá 0đ; Ca 1 1.722.000đ/20/54 (tiền mặt 1.579.000đ + chuyển khoản 143.000đ HĐ5412); Ca 2 2.170.250đ/29/60 toàn tiền mặt; không có phiên bàn giao riêng.",
+ "totals": {
+  "invoices": 49,
+  "items": 114,
+  "revenue": 3892250
+ },
+ "unpaid": {
+  "checked_at": "08:53 ngày 25/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 1,
+     "total": 50000
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 1,
+   "total": 50000
+  }
+ },
+ "updated_label": "Quét bù 08:53 ngày 25/12/2026",
+ "views": {
+  "ca1": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 11,
+      "revenue": 528000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 5,
+      "revenue": 387000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 16,
+    "revenue": 915000
+   },
+   {
+    "items": [
+     {
+      "name": "Combo HS",
+      "qty": 3,
+      "revenue": 152000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Combo79",
+      "qty": 1,
+      "revenue": 79000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 4,
+    "revenue": 231000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 4,
+      "revenue": 68000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Chanh",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 4,
+      "revenue": 40000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 3,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Chanh",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 25,
+    "revenue": 354000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 3,
+      "revenue": 90000,
+      "unit": "bao"
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 2,
+      "revenue": 40000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 5,
+    "revenue": 130000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 3,
+      "revenue": 87000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Khác",
+    "qty": 4,
+    "revenue": 92000
+   }
+  ],
+  "ca2": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 17,
+      "revenue": 956000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 6,
+      "revenue": 398250,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 23,
+    "revenue": 1354250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo79",
+      "qty": 1,
+      "revenue": 183000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 183000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 8,
+      "revenue": 136000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 4,
+      "revenue": 60000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Chanh",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 28,
+    "revenue": 433000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 4,
+      "revenue": 120000,
+      "unit": "bao"
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 4,
+      "revenue": 80000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 8,
+    "revenue": 200000
+   }
+  ],
+  "ca_ngay": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 28,
+      "revenue": 1484000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Giờ Vip",
+      "qty": 11,
+      "revenue": 785250,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 39,
+    "revenue": 2269250
+   },
+   {
+    "items": [
+     {
+      "name": "Combo79",
+      "qty": 2,
+      "revenue": 262000,
+      "unit": "lượt"
+     },
+     {
+      "name": "Combo HS",
+      "qty": 3,
+      "revenue": 152000,
+      "unit": "lượt"
+     }
+    ],
+    "name": "Combo",
+    "qty": 5,
+    "revenue": 414000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 12,
+      "revenue": 204000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "O độ",
+      "qty": 5,
+      "revenue": 75000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Joco Sữa Chua Vị Cam",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Boncha Chanh",
+      "qty": 4,
+      "revenue": 64000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 4,
+      "revenue": 60000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 5,
+      "revenue": 50000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 3,
+      "revenue": 48000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Trà Vải Dâu",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "ICE Trà Chanh",
+      "qty": 3,
+      "revenue": 45000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 4,
+      "revenue": 40000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Number One",
+      "qty": 2,
+      "revenue": 32000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 2,
+      "revenue": 30000,
+      "unit": "chai/lon"
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 53,
+    "revenue": 787000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 7,
+      "revenue": 210000,
+      "unit": "bao"
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 6,
+      "revenue": 120000,
+      "unit": "bao"
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 13,
+    "revenue": 330000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 3,
+      "revenue": 87000,
+      "unit": "lần"
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Khác",
+    "qty": 4,
+    "revenue": 92000
+   }
+  ]
+ }
+}
