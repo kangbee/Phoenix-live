@@ -133,21 +133,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:02–23:06 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 4.175.000đ/53 HĐ/123 món (+71.250đ/3 HĐ/3 món so với 22:59); Ca 1 chốt 2.316.000đ/33/70, Ca 2 1.859.000đ/20/53, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 7 đơn/798.000đ tại bàn lúc 23:04; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 23:08–23:10 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 4.175.000đ/53 HĐ/123 món, không đổi so với quét 23:04; Ca 1 chốt 2.316.000đ/33/70, Ca 2 1.859.000đ/20/53, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 7 đơn/815.000đ tại bàn lúc 23:10 (+17.000đ so với 23:04); chờ xác nhận/ghi nợ 0.",
  "totals": {
   "invoices": 53,
   "items": 123,
   "revenue": 4175000
  },
  "unpaid": {
-  "checked_at": "23:04 ngày 26/12/2026",
+  "checked_at": "23:10 ngày 26/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 7,
-     "total": 798000
+     "total": 815000
     },
     {
      "channel": "Mang đi",
@@ -166,7 +166,7 @@
     }
    ],
    "count": 7,
-   "total": 798000
+   "total": 815000
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -478,20 +478,20 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 33,
-      "revenue": 1846000,
+      "qty": 34,
+      "revenue": 1888000,
       "unit": "lượt"
      },
      {
       "name": "Giờ Vip",
-      "qty": 13,
-      "revenue": 1005750,
+      "qty": 15,
+      "revenue": 1035000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 46,
-    "revenue": 2851750
+    "qty": 49,
+    "revenue": 2923000
    },
    {
     "items": [
