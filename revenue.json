@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 29,
-  "items": 94,
-  "revenue": 3098750
+  "invoices": 30,
+  "items": 95,
+  "revenue": 3136750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 5414750
+    "revenue": 5452750
    }
   ],
-  "invoices": 1152,
+  "invoices": 1153,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 101806250
+  "revenue": 101844250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:27–00:32 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.414.750đ/62 HĐ/164 món, tăng 178.000đ/1 HĐ/9 món (Giờ Thường, Tiền Hải Ngọt, VELA SANWICH, Trà C2, Warriod Dâu, Nước Lọc) so với quét 00:24; Ca 1 chốt 2.316.000đ/33/70, Ca 2 3.098.750đ/29/94, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 5 đơn/225.000đ tại bàn lúc 00:31; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 00:41–00:43 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.452.750đ/63 HĐ/165 món, tăng 38.000đ/1 HĐ/1 món (Giờ Thường) so với quét 00:32; Ca 1 chốt 2.316.000đ/33/70, Ca 2 3.136.750đ/30/95, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 4 đơn/223.000đ tại bàn lúc 00:43; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 62,
-  "items": 164,
-  "revenue": 5414750
+  "invoices": 63,
+  "items": 165,
+  "revenue": 5452750
  },
  "unpaid": {
-  "checked_at": "00:31 ngày 27/12/2026",
+  "checked_at": "00:43 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 225000
+     "count": 4,
+     "total": 223000
     },
     {
      "channel": "Mang đi",
@@ -165,8 +165,8 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 225000
+   "count": 4,
+   "total": 223000
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -345,14 +345,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 9,
-      "revenue": 824000,
+      "qty": 10,
+      "revenue": 862000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 22,
-    "revenue": 1946750
+    "qty": 23,
+    "revenue": 1984750
    },
    {
     "items": [
@@ -532,8 +532,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 36,
-      "revenue": 2124000,
+      "qty": 37,
+      "revenue": 2162000,
       "unit": "lượt"
      },
      {
@@ -544,8 +544,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 54,
-    "revenue": 3633750
+    "qty": 55,
+    "revenue": 3671750
    },
    {
     "items": [
