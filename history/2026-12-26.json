@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 7,
-  "revenue": 269250
+  "invoices": 7,
+  "items": 13,
+  "revenue": 463250
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-26",
  "day_label": "Thứ bảy, 26/12/2026",
  "drinks": {
-  "qty": 2,
-  "revenue": 34000
+  "qty": 4,
+  "revenue": 66000
  },
  "month": {
   "daily": [
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 269250
+    "revenue": 463250
    }
   ],
-  "invoices": 1095,
+  "invoices": 1097,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 96660750
+  "revenue": 96854750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:25–12:27 ngày 26/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 269.250đ/5 HĐ/7 món, không đổi so với 12:11, Ca 1 269.250đ/5 HĐ, Ca 2 chưa bắt đầu; tiền hàng 269.250đ, giảm giá 0đ, toàn tiền mặt; Giờ Thường 4 lượt 170.000đ, Giờ Vip 1 lượt 65.250đ, Bò Húc 2 34.000đ. Chưa hoàn tất 5 đơn/58.000đ tại bàn (không đổi, tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 96.660.750đ/1.095 HĐ (đến 26/12).",
+ "source_note": "Quét live 12:44–12:49 ngày 26/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 463.250đ/7 HĐ/13 món, tăng 194.000đ/2 HĐ/6 món so với 12:27, Ca 1 463.250đ/7 HĐ, Ca 2 chưa bắt đầu; tiền hàng 463.250đ, giảm giá 0đ, toàn tiền mặt; Giờ Thường 6 lượt 316.000đ, Giờ Vip 1 lượt 65.250đ, đồ uống 4 món 66.000đ, Bimbim Oishi 2 16.000đ. Chưa hoàn tất 3 đơn/140.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 96.854.750đ/1.097 HĐ (đến 26/12).",
  "totals": {
-  "invoices": 5,
-  "items": 7,
-  "revenue": 269250
+  "invoices": 7,
+  "items": 13,
+  "revenue": 463250
  },
  "unpaid": {
-  "checked_at": "12:27 ngày 26/12/2026",
+  "checked_at": "12:49 ngày 26/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 58000
+     "count": 3,
+     "total": 140000
     },
     {
      "channel": "Mang đi",
@@ -165,19 +165,19 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 58000
+   "count": 3,
+   "total": 140000
   }
  },
- "updated_label": "Quét live 12:27 ngày 26/12/2026",
+ "updated_label": "Quét live 12:49 ngày 26/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 170000,
+      "qty": 6,
+      "revenue": 316000,
       "unit": "lượt"
      },
      {
@@ -188,8 +188,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 5,
-    "revenue": 235250
+    "qty": 7,
+    "revenue": 381250
    },
    {
     "items": [
@@ -198,11 +198,36 @@
       "qty": 2,
       "revenue": 34000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
+    "qty": 4,
+    "revenue": 66000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
     "qty": 2,
-    "revenue": 34000
+    "revenue": 16000
    }
   ],
   "ca2": [],
@@ -211,8 +236,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 170000,
+      "qty": 6,
+      "revenue": 316000,
       "unit": "lượt"
      },
      {
@@ -223,8 +248,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 5,
-    "revenue": 235250
+    "qty": 7,
+    "revenue": 381250
    },
    {
     "items": [
@@ -233,11 +258,36 @@
       "qty": 2,
       "revenue": 34000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
+    "qty": 4,
+    "revenue": 66000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 2,
+      "revenue": 16000,
+      "unit": "cái"
+     }
+    ],
+    "name": "Đồ Ăn",
     "qty": 2,
-    "revenue": 34000
+    "revenue": 16000
    }
   ]
  }
