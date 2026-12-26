@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 28,
-  "items": 85,
-  "revenue": 2920750
+  "invoices": 29,
+  "items": 94,
+  "revenue": 3098750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-26",
  "day_label": "Thứ bảy, 26/12/2026",
  "drinks": {
-  "qty": 70,
-  "revenue": 1064000
+  "qty": 76,
+  "revenue": 1134000
  },
  "month": {
   "daily": [
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 5236750
+    "revenue": 5414750
    }
   ],
-  "invoices": 1151,
+  "invoices": 1152,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 101628250
+  "revenue": 101806250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:21–00:24 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.236.750đ/61 HĐ/155 món, tăng 142.250đ/1 HĐ/3 món (Giờ Vip, Bò Húc, O độ) so với quét 00:18; Ca 1 chốt 2.316.000đ/33/70, Ca 2 2.920.750đ/28/85, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 5 đơn/397.000đ tại bàn lúc 00:21; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 00:27–00:32 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.414.750đ/62 HĐ/164 món, tăng 178.000đ/1 HĐ/9 món (Giờ Thường, Tiền Hải Ngọt, VELA SANWICH, Trà C2, Warriod Dâu, Nước Lọc) so với quét 00:24; Ca 1 chốt 2.316.000đ/33/70, Ca 2 3.098.750đ/29/94, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 5 đơn/225.000đ tại bàn lúc 00:31; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 61,
-  "items": 155,
-  "revenue": 5236750
+  "invoices": 62,
+  "items": 164,
+  "revenue": 5414750
  },
  "unpaid": {
-  "checked_at": "00:21 ngày 27/12/2026",
+  "checked_at": "00:31 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 397000
+     "total": 225000
     },
     {
      "channel": "Mang đi",
@@ -166,7 +166,7 @@
     }
    ],
    "count": 5,
-   "total": 397000
+   "total": 225000
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -345,14 +345,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 8,
-      "revenue": 732000,
+      "qty": 9,
+      "revenue": 824000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 21,
-    "revenue": 1854750
+    "qty": 22,
+    "revenue": 1946750
    },
    {
     "items": [
@@ -370,8 +370,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 3,
-      "revenue": 30000,
+      "qty": 4,
+      "revenue": 40000,
       "unit": "chai/lon"
      },
      {
@@ -424,8 +424,8 @@
      },
      {
       "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000,
+      "qty": 4,
+      "revenue": 40000,
       "unit": "chai/lon"
      },
      {
@@ -433,11 +433,23 @@
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Trà C2",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
+     },
+     {
+      "name": "Warriod Dâu",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 43,
-    "revenue": 671000
+    "qty": 49,
+    "revenue": 741000
    },
    {
     "items": [
@@ -474,8 +486,8 @@
      },
      {
       "name": "VELA SANWICH",
-      "qty": 1,
-      "revenue": 8000,
+      "qty": 3,
+      "revenue": 24000,
       "unit": "cái"
      },
      {
@@ -486,8 +498,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 8,
-    "revenue": 88000
+    "qty": 10,
+    "revenue": 104000
    },
    {
     "items": [
@@ -520,8 +532,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 35,
-      "revenue": 2032000,
+      "qty": 36,
+      "revenue": 2124000,
       "unit": "lượt"
      },
      {
@@ -532,8 +544,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 53,
-    "revenue": 3541750
+    "qty": 54,
+    "revenue": 3633750
    },
    {
     "items": [
@@ -557,8 +569,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 7,
-      "revenue": 70000,
+      "qty": 8,
+      "revenue": 80000,
       "unit": "chai/lon"
      },
      {
@@ -575,8 +587,8 @@
      },
      {
       "name": "Trà C2",
-      "qty": 2,
-      "revenue": 30000,
+      "qty": 3,
+      "revenue": 45000,
       "unit": "chai/lon"
      },
      {
@@ -587,14 +599,14 @@
      },
      {
       "name": "Warriod Dâu",
-      "qty": 3,
-      "revenue": 45000,
+      "qty": 4,
+      "revenue": 60000,
       "unit": "chai/lon"
      },
      {
       "name": "Tiền Hải Ngọt",
-      "qty": 2,
-      "revenue": 20000,
+      "qty": 5,
+      "revenue": 50000,
       "unit": "chai/lon"
      },
      {
@@ -647,8 +659,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 70,
-    "revenue": 1064000
+    "qty": 76,
+    "revenue": 1134000
    },
    {
     "items": [
@@ -697,8 +709,8 @@
      },
      {
       "name": "VELA SANWICH",
-      "qty": 1,
-      "revenue": 8000,
+      "qty": 3,
+      "revenue": 24000,
       "unit": "cái"
      },
      {
@@ -709,8 +721,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 11,
-    "revenue": 119000
+    "qty": 13,
+    "revenue": 135000
    },
    {
     "items": [
