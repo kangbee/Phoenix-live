@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 24,
-  "items": 79,
-  "revenue": 2738500
+  "invoices": 25,
+  "items": 80,
+  "revenue": 2753500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 5054500
+    "revenue": 5069500
    }
   ],
-  "invoices": 1147,
+  "invoices": 1148,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 101446000
+  "revenue": 101461000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:54–00:00 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 5.054.500đ/57 HĐ/149 món, không đổi so với quét 23:52; Ca 1 chốt 2.316.000đ/33/70, Ca 2 2.738.500đ/24/79, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 5 đơn/324.750đ tại bàn lúc 23:59, không đổi; chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 00:02–00:04 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.069.500đ/58 HĐ/150 món, tăng 15.000đ/1 HĐ/1 món (VELA bánh mì) so với quét 23:59; Ca 1 chốt 2.316.000đ/33/70, Ca 2 2.753.500đ/25/80, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 5 đơn/400.750đ tại bàn lúc 00:03; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 57,
-  "items": 149,
-  "revenue": 5054500
+  "invoices": 58,
+  "items": 150,
+  "revenue": 5069500
  },
  "unpaid": {
-  "checked_at": "23:59 ngày 26/12/2026",
+  "checked_at": "00:03 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 324750
+     "total": 400750
     },
     {
      "channel": "Mang đi",
@@ -166,7 +166,7 @@
     }
    ],
    "count": 5,
-   "total": 324750
+   "total": 400750
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -477,11 +477,17 @@
       "qty": 1,
       "revenue": 8000,
       "unit": "cái"
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 5,
-    "revenue": 48000
+    "qty": 6,
+    "revenue": 63000
    },
    {
     "items": [
@@ -694,11 +700,17 @@
       "qty": 1,
       "revenue": 8000,
       "unit": "cái"
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 1,
+      "revenue": 15000,
+      "unit": "cái"
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 8,
-    "revenue": 79000
+    "qty": 9,
+    "revenue": 94000
    },
    {
     "items": [
