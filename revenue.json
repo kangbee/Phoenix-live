@@ -133,21 +133,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:10–21:13 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 3.059.250đ/40 HĐ/90 món, tăng 58.500đ/1 HĐ/1 món so với quét 21:08; Ca 1 chốt 2.316.000đ/33/70, Ca 2 743.250đ/7/20, giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 11 đơn/988.000đ tại bàn lúc 21:13; chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 99.450.750đ/1.130 HĐ.",
+ "source_note": "Quét live 21:16–21:18 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 3.059.250đ/40 HĐ/90 món, không đổi so với quét 21:13; Ca 1 chốt 2.316.000đ/33/70, Ca 2 743.250đ/7/20, giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 11 đơn/1.016.250đ tại bàn lúc 21:18 (tăng 28.250đ); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 99.450.750đ/1.130 HĐ.",
  "totals": {
   "invoices": 40,
   "items": 90,
   "revenue": 3059250
  },
  "unpaid": {
-  "checked_at": "21:13 ngày 26/12/2026",
+  "checked_at": "21:18 ngày 26/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 988000
+     "total": 1016250
     },
     {
      "channel": "Mang đi",
@@ -166,7 +166,7 @@
     }
    ],
    "count": 11,
-   "total": 988000
+   "total": 1016250
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
