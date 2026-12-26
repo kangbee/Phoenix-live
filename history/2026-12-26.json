@@ -133,21 +133,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 14:04–14:06 ngày 26/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 791.250đ/13 HĐ/25 món, tăng 61.000đ/+1 HĐ/+2 món so với 13:43, Ca 1 791.250đ/13 HĐ, Ca 2 chưa bắt đầu; tiền hàng 791.250đ, giảm giá 0đ, toàn tiền mặt; Giờ Thường 11 lượt 552.000đ, Giờ Vip 1 lượt 65.250đ, đồ uống 11 món 158.000đ, Bimbim Oishi 2 16.000đ. Chưa hoàn tất 6 đơn/184.750đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 97.182.750đ/1.103 HĐ (đến 26/12).",
+ "source_note": "Quét live 14:22–14:24 ngày 26/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 791.250đ/13 HĐ/25 món, không đổi so với 14:06, Ca 1 791.250đ/13 HĐ, Ca 2 chưa bắt đầu; tiền hàng 791.250đ, giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 7 đơn/224.750đ tại bàn (tải lại + cuộn widget), tăng 1 đơn/40.000đ so với 14:06; chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 97.182.750đ/1.103 HĐ (đến 26/12).",
  "totals": {
   "invoices": 13,
   "items": 25,
   "revenue": 791250
  },
  "unpaid": {
-  "checked_at": "14:06 ngày 26/12/2026",
+  "checked_at": "14:24 ngày 26/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 6,
-     "total": 184750
+     "count": 7,
+     "total": 224750
     },
     {
      "channel": "Mang đi",
@@ -165,11 +165,11 @@
      "total": 0
     }
    ],
-   "count": 6,
-   "total": 184750
+   "count": 7,
+   "total": 224750
   }
  },
- "updated_label": "Quét live 14:06 ngày 26/12/2026",
+ "updated_label": "Quét live 14:24 ngày 26/12/2026",
  "views": {
   "ca1": [
    {
