@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 30,
-  "items": 95,
-  "revenue": 3136750
+  "invoices": 31,
+  "items": 99,
+  "revenue": 3261750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-26",
  "day_label": "Thứ bảy, 26/12/2026",
  "drinks": {
-  "qty": 76,
-  "revenue": 1134000
+  "qty": 78,
+  "revenue": 1159000
  },
  "month": {
   "daily": [
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 5452750
+    "revenue": 5577750
    }
   ],
-  "invoices": 1153,
+  "invoices": 1154,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 101844250
+  "revenue": 101969250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:54–00:57 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.452.750đ/63 HĐ/165 món, không đổi so với quét 00:43; Ca 1 chốt 2.316.000đ/33/70, Ca 2 3.136.750đ/30/95, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 4 đơn/247.000đ tại bàn lúc 00:57 (tăng 24.000đ); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 01:11–01:13 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 26/12: 5.577.750đ/64 HĐ/169 món (+125.000đ/1 HĐ/4 món so với 00:57); Ca 1 chốt 2.316.000đ/33/70, Ca 2 3.261.750đ/31/99, toàn tiền mặt, giảm giá 0đ. Chưa hoàn tất 3 đơn/188.000đ tại bàn lúc 01:13; chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 63,
-  "items": 165,
-  "revenue": 5452750
+  "invoices": 64,
+  "items": 169,
+  "revenue": 5577750
  },
  "unpaid": {
-  "checked_at": "00:57 ngày 27/12/2026",
+  "checked_at": "01:13 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 247000
+     "count": 3,
+     "total": 188000
     },
     {
      "channel": "Mang đi",
@@ -165,8 +165,8 @@
      "total": 0
     }
    ],
-   "count": 4,
-   "total": 247000
+   "count": 3,
+   "total": 188000
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -345,14 +345,14 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 10,
-      "revenue": 862000,
+      "qty": 11,
+      "revenue": 942000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 23,
-    "revenue": 1984750
+    "qty": 24,
+    "revenue": 2064750
    },
    {
     "items": [
@@ -370,8 +370,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 4,
-      "revenue": 40000,
+      "qty": 5,
+      "revenue": 50000,
       "unit": "chai/lon"
      },
      {
@@ -436,8 +436,8 @@
      },
      {
       "name": "Trà C2",
-      "qty": 1,
-      "revenue": 15000,
+      "qty": 2,
+      "revenue": 30000,
       "unit": "chai/lon"
      },
      {
@@ -448,8 +448,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 49,
-    "revenue": 741000
+    "qty": 51,
+    "revenue": 766000
    },
    {
     "items": [
@@ -467,14 +467,14 @@
      },
      {
       "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000,
+      "qty": 3,
+      "revenue": 60000,
       "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 8,
-    "revenue": 205000
+    "qty": 9,
+    "revenue": 225000
    },
    {
     "items": [
@@ -532,8 +532,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 37,
-      "revenue": 2162000,
+      "qty": 38,
+      "revenue": 2242000,
       "unit": "lượt"
      },
      {
@@ -544,8 +544,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 55,
-    "revenue": 3671750
+    "qty": 56,
+    "revenue": 3751750
    },
    {
     "items": [
@@ -569,8 +569,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 8,
-      "revenue": 80000,
+      "qty": 9,
+      "revenue": 90000,
       "unit": "chai/lon"
      },
      {
@@ -587,8 +587,8 @@
      },
      {
       "name": "Trà C2",
-      "qty": 3,
-      "revenue": 45000,
+      "qty": 4,
+      "revenue": 60000,
       "unit": "chai/lon"
      },
      {
@@ -659,8 +659,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 76,
-    "revenue": 1134000
+    "qty": 78,
+    "revenue": 1159000
    },
    {
     "items": [
@@ -672,8 +672,8 @@
      },
      {
       "name": "Thăng Long",
-      "qty": 3,
-      "revenue": 60000,
+      "qty": 4,
+      "revenue": 80000,
       "unit": "bao"
      },
      {
@@ -684,8 +684,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 10,
-    "revenue": 255000
+    "qty": 11,
+    "revenue": 275000
    },
    {
     "items": [
