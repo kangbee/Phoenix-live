@@ -1,0 +1,174 @@
+{
+ "ca1": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "ca2": {
+  "closed": false,
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "costs": {},
+ "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
+ "day": "2026-12-26",
+ "day_label": "Thứ bảy, 26/12/2026",
+ "drinks": {
+  "qty": 0,
+  "revenue": 0
+ },
+ "month": {
+  "daily": [
+   {
+    "date": "01/12",
+    "revenue": 2823000
+   },
+   {
+    "date": "02/12",
+    "revenue": 3032250
+   },
+   {
+    "date": "03/12",
+    "revenue": 2303500
+   },
+   {
+    "date": "04/12",
+    "revenue": 2410000
+   },
+   {
+    "date": "05/12",
+    "revenue": 5834750
+   },
+   {
+    "date": "06/12",
+    "revenue": 5214500
+   },
+   {
+    "date": "07/12",
+    "revenue": 2072750
+   },
+   {
+    "date": "08/12",
+    "revenue": 2436000
+   },
+   {
+    "date": "09/12",
+    "revenue": 2547750
+   },
+   {
+    "date": "10/12",
+    "revenue": 2966500
+   },
+   {
+    "date": "11/12",
+    "revenue": 3626000
+   },
+   {
+    "date": "12/12",
+    "revenue": 6781250
+   },
+   {
+    "date": "13/12",
+    "revenue": 5569000
+   },
+   {
+    "date": "14/12",
+    "revenue": 2210250
+   },
+   {
+    "date": "15/12",
+    "revenue": 2419250
+   },
+   {
+    "date": "16/12",
+    "revenue": 3505500
+   },
+   {
+    "date": "17/12",
+    "revenue": 3503750
+   },
+   {
+    "date": "18/12",
+    "revenue": 5626250
+   },
+   {
+    "date": "19/12",
+    "revenue": 5530000
+   },
+   {
+    "date": "20/12",
+    "revenue": 6288000
+   },
+   {
+    "date": "21/12",
+    "revenue": 3202000
+   },
+   {
+    "date": "22/12",
+    "revenue": 2998000
+   },
+   {
+    "date": "23/12",
+    "revenue": 3892250
+   },
+   {
+    "date": "24/12",
+    "revenue": 3731750
+   },
+   {
+    "date": "25/12",
+    "revenue": 5867250
+   }
+  ],
+  "invoices": 1090,
+  "label": "Tháng 12/2026 lũy kế",
+  "note": "Tính đến hết ngày vận hành 25/12/2026",
+  "revenue": 96391500
+ },
+ "provisional": false,
+ "schema": 1,
+ "source_note": "Quét live 07:24–07:31 ngày 26/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 26/12 mới 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh, Ca 2 0; tiền hàng 0đ, giảm giá 0đ. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 96.391.500đ/1.090 HĐ (đến 25/12).",
+ "totals": {
+  "invoices": 0,
+  "items": 0,
+  "revenue": 0
+ },
+ "unpaid": {
+  "checked_at": "07:31 ngày 26/12/2026",
+  "orders": [],
+  "unfinished": {
+   "channels": [
+    {
+     "channel": "Tại bàn",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Mang đi",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Giao hàng",
+     "count": 0,
+     "total": 0
+    },
+    {
+     "channel": "Đối tác tích hợp",
+     "count": 0,
+     "total": 0
+    }
+   ],
+   "count": 0,
+   "total": 0
+  }
+ },
+ "updated_label": "Quét live 07:31 ngày 26/12/2026",
+ "views": {
+  "ca1": [],
+  "ca2": [],
+  "ca_ngay": []
+ }
+}
