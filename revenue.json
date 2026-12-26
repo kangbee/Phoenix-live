@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 2,
-  "items": 8,
-  "revenue": 203000
+  "invoices": 3,
+  "items": 12,
+  "revenue": 375000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-26",
  "day_label": "Thứ bảy, 26/12/2026",
  "drinks": {
-  "qty": 32,
-  "revenue": 471000
+  "qty": 34,
+  "revenue": 505000
  },
  "month": {
   "daily": [
@@ -123,31 +123,31 @@
    },
    {
     "date": "26/12",
-    "revenue": 2519000
+    "revenue": 2691000
    }
   ],
-  "invoices": 1125,
+  "invoices": 1126,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 26/12/2026",
-  "revenue": 98910500
+  "revenue": 99082500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 19:55–19:58 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 2.519.000đ/35 HĐ/78 món, không đổi tổng so với 19:53; Ca 1 chốt 2.316.000đ/33/70, Ca 2 203.000đ/2/8, giảm giá 0đ, toàn tiền mặt. Sửa chi tiết món Ca 2 theo báo cáo sản phẩm (tên nay khớp) + HĐ 2400005611/5612. Chưa hoàn tất 11 đơn/405.750đ tại bàn lúc 19:58; chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 98.910.500đ/1.125 HĐ.",
+ "source_note": "Quét live 20:00–20:05 ngày 26/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 26/12: 2.691.000đ/36 HĐ/82 món, tăng 172.000đ/1 HĐ so với 19:58 (HĐ 2400005613 Bàn 8 thanh toán 20:00); Ca 1 chốt 2.316.000đ/33/70, Ca 2 375.000đ/3/12, giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 11 đơn/383.750đ tại bàn lúc 20:05; chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 99.082.500đ/1.126 HĐ.",
  "totals": {
-  "invoices": 35,
-  "items": 78,
-  "revenue": 2519000
+  "invoices": 36,
+  "items": 82,
+  "revenue": 2691000
  },
  "unpaid": {
-  "checked_at": "19:58 ngày 26/12/2026",
+  "checked_at": "20:05 ngày 26/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 405750
+     "total": 383750
     },
     {
      "channel": "Mang đi",
@@ -166,7 +166,7 @@
     }
    ],
    "count": 11,
-   "total": 405750
+   "total": 383750
   }
  },
  "updated_label": "Chốt Ca 1 19:15 ngày 26/12/2026",
@@ -345,14 +345,14 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 1,
-      "revenue": 63000,
+      "qty": 2,
+      "revenue": 171000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 105000
+    "qty": 3,
+    "revenue": 213000
    },
    {
     "items": [
@@ -364,8 +364,8 @@
      },
      {
       "name": "Bò Húc",
-      "qty": 1,
-      "revenue": 17000,
+      "qty": 3,
+      "revenue": 51000,
       "unit": "chai/lon"
      },
      {
@@ -382,8 +382,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 5,
-    "revenue": 78000
+    "qty": 7,
+    "revenue": 112000
    },
    {
     "items": [
@@ -392,11 +392,17 @@
       "qty": 1,
       "revenue": 20000,
       "unit": "bao"
+     },
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000,
+      "unit": "bao"
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 20000
+    "qty": 2,
+    "revenue": 50000
    }
   ],
   "ca_ngay": [
@@ -410,21 +416,21 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 6,
-      "revenue": 450000,
+      "qty": 7,
+      "revenue": 558000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 34,
-    "revenue": 1792000
+    "qty": 35,
+    "revenue": 1900000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 3,
-      "revenue": 51000,
+      "qty": 5,
+      "revenue": 85000,
       "unit": "chai/lon"
      },
      {
@@ -513,15 +519,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 32,
-    "revenue": 471000
+    "qty": 34,
+    "revenue": 505000
    },
    {
     "items": [
      {
       "name": "Saigon Dưa Lưới",
-      "qty": 1,
-      "revenue": 30000,
+      "qty": 2,
+      "revenue": 60000,
       "unit": "bao"
      },
      {
@@ -532,8 +538,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 3,
-    "revenue": 70000
+    "qty": 4,
+    "revenue": 100000
    },
    {
     "items": [
