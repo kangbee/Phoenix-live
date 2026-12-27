@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 10,
-  "items": 15,
-  "revenue": 651750
+  "invoices": 11,
+  "items": 16,
+  "revenue": 661750
  },
  "ca2": {
   "closed": false,
@@ -127,24 +127,24 @@
    },
    {
     "date": "27/12",
-    "revenue": 651750
+    "revenue": 661750
    }
   ],
-  "invoices": 1169,
+  "invoices": 1170,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 103148000
+  "revenue": 103158000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:01–13:06 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 651.750đ/10 HĐ/15 món, tăng 126.000đ/1 HĐ/1 món so với 13:00 (Giờ Vip +1); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 651.750đ, giảm giá 0đ, tiền mặt 651.750đ, chuyển khoản 0đ. Chưa hoàn tất 7 đơn/656.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
+ "source_note": "Quét live 13:07–13:12 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 661.750đ/11 HĐ/16 món, tăng 10.000đ/1 HĐ/1 món so với 13:06 (Bimbim Lays +1); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 661.750đ, giảm giá 0đ, tiền mặt 661.750đ, chuyển khoản 0đ. Chưa hoàn tất 7 đơn/656.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
  "totals": {
-  "invoices": 10,
-  "items": 15,
-  "revenue": 651750
+  "invoices": 11,
+  "items": 16,
+  "revenue": 661750
  },
  "unpaid": {
-  "checked_at": "13:06 ngày 27/12/2026",
+  "checked_at": "13:12 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -173,7 +173,7 @@
    "total": 656500
   }
  },
- "updated_label": "Quét live 13:06 ngày 27/12/2026",
+ "updated_label": "Quét live 13:12 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
@@ -232,6 +232,19 @@
     "name": "Thuốc Lá",
     "qty": 1,
     "revenue": 20000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 1,
+    "revenue": 10000
    },
    {
     "items": [
@@ -305,6 +318,19 @@
     "name": "Thuốc Lá",
     "qty": 1,
     "revenue": 20000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000,
+      "unit": "gói"
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 1,
+    "revenue": 10000
    },
    {
     "items": [
