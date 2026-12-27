@@ -137,21 +137,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:10–11:13 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 449.750đ/7 HĐ/12 món, không đổi so với 11:06; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 449.750đ, giảm giá 0đ, tiền mặt 449.750đ. Món khớp hệt lần trước từng dòng (Giờ Thường/Vip, Boncha, Latte Socola/Mãng Cầu, Thăng Long, Bài). Chưa hoàn tất 2 đơn/113.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 102.946.000đ/1.166 HĐ.",
+ "source_note": "Quét live 11:15–11:19 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 449.750đ/7 HĐ/12 món, không đổi so với 11:13; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 449.750đ, giảm giá 0đ, tiền mặt 449.750đ. Món khớp hệt lần trước từng dòng (Giờ Thường/Vip, Boncha, Latte Socola/Mãng Cầu, Thăng Long, Bài). Chưa hoàn tất 3 đơn/115.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 102.946.000đ/1.166 HĐ.",
  "totals": {
   "invoices": 7,
   "items": 12,
   "revenue": 449750
  },
  "unpaid": {
-  "checked_at": "11:13 ngày 27/12/2026",
+  "checked_at": "11:19 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 113250
+     "count": 3,
+     "total": 115250
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 2,
-   "total": 113250
+   "count": 3,
+   "total": 115250
   }
  },
- "updated_label": "Quét live 11:13 ngày 27/12/2026",
+ "updated_label": "Quét live 11:19 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
