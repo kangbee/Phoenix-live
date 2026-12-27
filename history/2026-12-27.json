@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 20,
-  "items": 63,
-  "revenue": 2368000
+  "invoices": 21,
+  "items": 66,
+  "revenue": 2511000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-27",
  "day_label": "Chủ nhật, 27/12/2026",
  "drinks": {
-  "qty": 72,
-  "revenue": 1143000
+  "qty": 73,
+  "revenue": 1158000
  },
  "month": {
   "daily": [
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 5901500
+    "revenue": 6044500
    }
   ],
-  "invoices": 1212,
+  "invoices": 1213,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 108397750
+  "revenue": 108540750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:40–00:46 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 5.901.500đ/53 HĐ/164 món, không đổi so với quét 00:37; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.368.000đ/20/63; giảm giá 0đ; bảng mặt hàng cộng khớp tổng ngày nhưng tên món lệch hệ tên hóa đơn nên giữ chi tiết đã nạp. Chưa hoàn tất 5 đơn/764.000đ tại bàn (đọc 00:45 sau tải lại + cuộn widget), chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 00:47–00:50 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 6.044.500đ/54 HĐ/167 món, tăng 143.000đ/+1 HĐ/+3 món (Giờ Thường +118.000đ, O độ +15.000đ, Bimbim Lays +10.000đ) so với quét 00:46; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.511.000đ/21/66; giảm giá 0đ. Chưa hoàn tất 4 đơn/729.000đ tại bàn (đọc 00:49 sau tải lại + cuộn widget), chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 53,
-  "items": 164,
-  "revenue": 5901500
+  "invoices": 54,
+  "items": 167,
+  "revenue": 6044500
  },
  "unpaid": {
-  "checked_at": "00:46 ngày 28/12/2026",
+  "checked_at": "00:50 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 764000
+     "count": 4,
+     "total": 729000
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 764000
+   "count": 4,
+   "total": 729000
   }
  },
- "updated_label": "Quét live 00:46 ngày 28/12/2026",
+ "updated_label": "Quét live 00:50 ngày 28/12/2026",
  "views": {
   "ca1": [
    {
@@ -352,8 +352,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 12,
-      "revenue": 1300000
+      "qty": 13,
+      "revenue": 1418000
      },
      {
       "name": "Giờ Vip",
@@ -362,8 +362,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 19,
-    "revenue": 1633000
+    "qty": 20,
+    "revenue": 1751000
    },
    {
     "items": [
@@ -411,11 +411,16 @@
       "name": "Warriod Dâu",
       "qty": 1,
       "revenue": 15000
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 31,
-    "revenue": 496000
+    "qty": 32,
+    "revenue": 511000
    },
    {
     "items": [
@@ -450,11 +455,16 @@
       "name": "VELA SANWICH",
       "qty": 3,
       "revenue": 24000
+     },
+     {
+      "name": "Bimbim Lays",
+      "qty": 1,
+      "revenue": 10000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 5,
-    "revenue": 54000
+    "qty": 6,
+    "revenue": 64000
    },
    {
     "items": [
@@ -474,8 +484,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 30,
-      "revenue": 2608000
+      "qty": 31,
+      "revenue": 2726000
      },
      {
       "name": "Giờ Vip",
@@ -484,8 +494,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 51,
-    "revenue": 3953500
+    "qty": 52,
+    "revenue": 4071500
    },
    {
     "items": [
@@ -550,6 +560,11 @@
       "revenue": 30000
      },
      {
+      "name": "O độ",
+      "qty": 2,
+      "revenue": 30000
+     },
+     {
       "name": "Latte Caramen",
       "qty": 1,
       "revenue": 16000
@@ -565,19 +580,14 @@
       "revenue": 15000
      },
      {
-      "name": "O độ",
-      "qty": 1,
-      "revenue": 15000
-     },
-     {
       "name": "Warriod Nho",
       "qty": 1,
       "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 72,
-    "revenue": 1143000
+    "qty": 73,
+    "revenue": 1158000
    },
    {
     "items": [
@@ -625,8 +635,8 @@
      },
      {
       "name": "Bimbim Lays",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 3,
+      "revenue": 30000
      },
      {
       "name": "Bimbim Oishi",
@@ -635,8 +645,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 14,
-    "revenue": 158000
+    "qty": 15,
+    "revenue": 168000
    },
    {
     "items": [
