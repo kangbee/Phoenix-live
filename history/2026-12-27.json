@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 14,
-  "items": 21,
-  "revenue": 848750
+  "invoices": 15,
+  "items": 24,
+  "revenue": 950750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-27",
  "day_label": "Chủ nhật, 27/12/2026",
  "drinks": {
-  "qty": 43,
-  "revenue": 679000
+  "qty": 45,
+  "revenue": 711000
  },
  "month": {
   "daily": [
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 4382250
+    "revenue": 4484250
    }
   ],
-  "invoices": 1206,
+  "invoices": 1207,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 106878500
+  "revenue": 106980500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:40–22:41 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 4.382.250đ/47 HĐ/122 món, không đổi so với 22:36; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 848.750đ/14/21; giảm giá 0đ. Chưa hoàn tất 6 đơn/1.542.000đ tại bàn (đọc 22:41, không đổi); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 22:45–22:47 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 4.484.250đ/48 HĐ/125 món, tăng 102.000đ/+1 HĐ/+3 món so với 22:41; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 950.750đ/15/24; giảm giá 0đ. Chưa hoàn tất 5 đơn/1.565.000đ tại bàn (đọc 22:47); chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 47,
-  "items": 122,
-  "revenue": 4382250
+  "invoices": 48,
+  "items": 125,
+  "revenue": 4484250
  },
  "unpaid": {
-  "checked_at": "22:41 ngày 27/12/2026",
+  "checked_at": "22:47 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 6,
-     "total": 1542000
+     "count": 5,
+     "total": 1565000
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 6,
-   "total": 1542000
+   "count": 5,
+   "total": 1565000
   }
  },
- "updated_label": "Quét live 22:41 ngày 27/12/2026",
+ "updated_label": "Quét live 22:47 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
@@ -352,8 +352,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 9,
-      "revenue": 482000
+      "qty": 10,
+      "revenue": 552000
      },
      {
       "name": "Giờ Vip",
@@ -362,25 +362,30 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 15,
-    "revenue": 758750
+    "qty": 16,
+    "revenue": 828750
    },
    {
     "items": [
      {
       "name": "Number One",
-      "qty": 1,
-      "revenue": 16000
+      "qty": 2,
+      "revenue": 32000
      },
      {
       "name": "Joco Sữa Việt Quất",
       "qty": 1,
       "revenue": 16000
+     },
+     {
+      "name": "Latte Trà Sữa",
+      "qty": 1,
+      "revenue": 16000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 32000
+    "qty": 4,
+    "revenue": 64000
    },
    {
     "items": [
@@ -417,8 +422,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 27,
-      "revenue": 1790000
+      "qty": 28,
+      "revenue": 1860000
      },
      {
       "name": "Giờ Vip",
@@ -427,8 +432,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 47,
-    "revenue": 3079250
+    "qty": 48,
+    "revenue": 3149250
    },
    {
     "items": [
@@ -439,8 +444,8 @@
      },
      {
       "name": "Number One",
-      "qty": 6,
-      "revenue": 96000
+      "qty": 7,
+      "revenue": 112000
      },
      {
       "name": "Latte Socola",
@@ -463,6 +468,11 @@
       "revenue": 32000
      },
      {
+      "name": "Latte Trà Sữa",
+      "qty": 2,
+      "revenue": 32000
+     },
+     {
       "name": "Latte Mãng Cầu",
       "qty": 2,
       "revenue": 30000
@@ -479,11 +489,6 @@
      },
      {
       "name": "Nutri Dâu",
-      "qty": 1,
-      "revenue": 16000
-     },
-     {
-      "name": "Latte Trà Sữa",
       "qty": 1,
       "revenue": 16000
      },
@@ -514,8 +519,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 43,
-    "revenue": 679000
+    "qty": 45,
+    "revenue": 711000
    },
    {
     "items": [
