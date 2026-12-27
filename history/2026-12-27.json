@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 7,
-  "items": 7,
-  "revenue": 390000
+  "invoices": 9,
+  "items": 12,
+  "revenue": 525500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 3923500
+    "revenue": 4059000
    }
   ],
-  "invoices": 1199,
+  "invoices": 1201,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 106419750
+  "revenue": 106555250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:10–21:14 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 3.923.500đ/40 HĐ/108 món, không đổi so với 21:06; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 390.000đ/7/7; giảm giá 0đ. Chưa hoàn tất 11 đơn/1.463.250đ tại bàn (đọc 21:14, +121.000đ); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 21:15–21:26 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 4.059.000đ/42 HĐ/113 món, tăng 135.500đ/+2 HĐ/+5 món so với 21:14; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 525.500đ/9/12; giảm giá 0đ. Chưa hoàn tất 9 đơn/1.470.000đ tại bàn (đọc 21:25); chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 40,
-  "items": 108,
-  "revenue": 3923500
+  "invoices": 42,
+  "items": 113,
+  "revenue": 4059000
  },
  "unpaid": {
-  "checked_at": "21:14 ngày 27/12/2026",
+  "checked_at": "21:25 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 11,
-     "total": 1463250
+     "count": 9,
+     "total": 1470000
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 11,
-   "total": 1463250
+   "count": 9,
+   "total": 1470000
   }
  },
- "updated_label": "Quét live 21:14 ngày 27/12/2026",
+ "updated_label": "Quét live 21:26 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
@@ -352,18 +352,35 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 5,
-      "revenue": 300000
+      "qty": 6,
+      "revenue": 366000
      },
      {
       "name": "Giờ Vip",
-      "qty": 2,
-      "revenue": 90000
+      "qty": 3,
+      "revenue": 121500
      }
     ],
     "name": "Giờ chơi",
-    "qty": 7,
-    "revenue": 390000
+    "qty": 9,
+    "revenue": 487500
+   },
+   {
+    "items": [
+     {
+      "name": "VELA to",
+      "qty": 2,
+      "revenue": 30000
+     },
+     {
+      "name": "VELA SANWICH",
+      "qty": 1,
+      "revenue": 8000
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 3,
+    "revenue": 38000
    }
   ],
   "ca_ngay": [
@@ -371,18 +388,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 23,
-      "revenue": 1608000
+      "qty": 24,
+      "revenue": 1674000
      },
      {
       "name": "Giờ Vip",
-      "qty": 16,
-      "revenue": 1102500
+      "qty": 17,
+      "revenue": 1134000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 39,
-    "revenue": 2710500
+    "qty": 41,
+    "revenue": 2808000
    },
    {
     "items": [
@@ -501,14 +518,19 @@
       "revenue": 60000
      },
      {
-      "name": "Bimbim Lays",
+      "name": "VELA to",
       "qty": 2,
-      "revenue": 20000
+      "revenue": 30000
      },
      {
       "name": "VELA SANWICH",
+      "qty": 3,
+      "revenue": 24000
+     },
+     {
+      "name": "Bimbim Lays",
       "qty": 2,
-      "revenue": 16000
+      "revenue": 20000
      },
      {
       "name": "Bimbim Oishi",
@@ -517,8 +539,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 9,
-    "revenue": 104000
+    "qty": 12,
+    "revenue": 142000
    },
    {
     "items": [
