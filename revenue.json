@@ -137,21 +137,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:30–10:32 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 367.750đ/5 HĐ/10 món, tăng 145.500đ/+1 HĐ/+4 món so với 10:26 (Giờ Thường 2/86.000đ, Giờ Vip 3/204.750đ, Thăng Long 1/20.000đ, Boncha Ô Long Đào 1/16.000đ, Latte Socola 1/16.000đ, Latte Mãng Cầu 1/15.000đ, Bài 1/10.000đ); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; giảm giá 0đ, tiền mặt 367.750đ. Chưa hoàn tất 3 đơn/38.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 102.864.000đ/1.164 HĐ.",
+ "source_note": "Quét live 10:35–10:37 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 367.750đ/5 HĐ/10 món, không đổi so với 10:32; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 367.750đ, giảm giá 0đ, tiền mặt 367.750đ. Báo cáo món lần này hiện tên khác hẳn (Coca/Nước lọc TH/Nutri/Revive/Sting/Giờ chơi 1-2) dù SL/tiền khớp từng dòng — giữ nguyên tên món cũ, không nạp đè. Chưa hoàn tất 4 đơn/40.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 102.864.000đ/1.164 HĐ.",
  "totals": {
   "invoices": 5,
   "items": 10,
   "revenue": 367750
  },
  "unpaid": {
-  "checked_at": "10:32 ngày 27/12/2026",
+  "checked_at": "10:37 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 38250
+     "count": 4,
+     "total": 40500
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 38250
+   "count": 4,
+   "total": 40500
   }
  },
- "updated_label": "Quét live 10:32 ngày 27/12/2026",
+ "updated_label": "Quét live 10:37 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
