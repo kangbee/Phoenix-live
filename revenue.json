@@ -137,14 +137,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:21–01:38 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 6.748.000đ/57 HĐ/195 món, tăng 81.250đ/+1 HĐ/+2 món so với quét 01:19 (HĐ 2400005703 Bàn Chơi-7 đóng 01:25: Giờ Vip 65.250đ + Boncha Ô Long Đào 16.000đ); Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 3.214.500đ/24/94; giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 2 đơn/178.000đ tại bàn (đọc 01:31 và 01:38 sau tải lại + cuộn widget), chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 01:40–01:42 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 6.748.000đ/57 HĐ/195 món, KHÔNG ĐỔI so với quét 01:38, không hóa đơn mới; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 3.214.500đ/24/94; giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 2 đơn/178.000đ tại bàn (đọc 01:42 sau tải lại + cuộn widget, kiểm tra lại lần 2), chờ xác nhận/ghi nợ 0.",
  "totals": {
   "invoices": 57,
   "items": 195,
   "revenue": 6748000
  },
  "unpaid": {
-  "checked_at": "01:38 ngày 28/12/2026",
+  "checked_at": "01:42 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -173,7 +173,7 @@
    "total": 178000
   }
  },
- "updated_label": "Quét live 01:38 ngày 28/12/2026",
+ "updated_label": "Quét live 01:42 ngày 28/12/2026",
  "views": {
   "ca1": [
    {
