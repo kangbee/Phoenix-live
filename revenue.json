@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 12,
-  "items": 17,
-  "revenue": 718000
+  "invoices": 13,
+  "items": 19,
+  "revenue": 770000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-27",
  "day_label": "Chủ nhật, 27/12/2026",
  "drinks": {
-  "qty": 3,
-  "revenue": 47000
+  "qty": 4,
+  "revenue": 72000
  },
  "month": {
   "daily": [
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 718000
+    "revenue": 770000
    }
   ],
-  "invoices": 1171,
+  "invoices": 1172,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 103214250
+  "revenue": 103266250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:38–13:41 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 718.000đ/12 HĐ/17 món, tăng 56.250đ/1 HĐ/1 món so với 13:19 (Giờ Vip +1); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 718.000đ, giảm giá 0đ, tiền mặt 718.000đ, chuyển khoản 0đ. Chưa hoàn tất 11 đơn/966.750đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
+ "source_note": "Quét live 13:56–14:05 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 770.000đ/13 HĐ/19 món, tăng 52.000đ/1 HĐ/2 món so với 13:41 (Giờ Vip +1/+27.000đ, Saigon Bạc +1/+25.000đ); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 770.000đ, giảm giá 0đ, tiền mặt 770.000đ, chuyển khoản 0đ. Chưa hoàn tất 10 đơn/964.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
  "totals": {
-  "invoices": 12,
-  "items": 17,
-  "revenue": 718000
+  "invoices": 13,
+  "items": 19,
+  "revenue": 770000
  },
  "unpaid": {
-  "checked_at": "13:41 ngày 27/12/2026",
+  "checked_at": "14:04 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 11,
-     "total": 966750
+     "count": 10,
+     "total": 964500
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 11,
-   "total": 966750
+   "count": 10,
+   "total": 964500
   }
  },
- "updated_label": "Quét live 13:41 ngày 27/12/2026",
+ "updated_label": "Quét live 14:04 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
@@ -186,14 +186,14 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 6,
-      "revenue": 405000,
+      "qty": 7,
+      "revenue": 432000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 11,
-    "revenue": 631000
+    "qty": 12,
+    "revenue": 658000
    },
    {
     "items": [
@@ -214,11 +214,17 @@
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 47000
+    "qty": 4,
+    "revenue": 72000
    },
    {
     "items": [
@@ -272,14 +278,14 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 6,
-      "revenue": 405000,
+      "qty": 7,
+      "revenue": 432000,
       "unit": "lượt"
      }
     ],
     "name": "Giờ chơi",
-    "qty": 11,
-    "revenue": 631000
+    "qty": 12,
+    "revenue": 658000
    },
    {
     "items": [
@@ -300,11 +306,17 @@
       "qty": 1,
       "revenue": 15000,
       "unit": "chai/lon"
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000,
+      "unit": "chai/lon"
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 47000
+    "qty": 4,
+    "revenue": 72000
    },
    {
     "items": [
