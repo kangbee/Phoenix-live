@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 8,
-  "items": 13,
-  "revenue": 495750
+  "invoices": 9,
+  "items": 14,
+  "revenue": 525750
  },
  "ca2": {
   "closed": false,
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 495750
+    "revenue": 525750
    }
   ],
-  "invoices": 1167,
+  "invoices": 1168,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 102992000
+  "revenue": 103022000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:30–12:31 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 495.750đ/8 HĐ/13 món, không đổi so với 12:28; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 495.750đ, giảm giá 0đ, tiền mặt 495.750đ/8 HĐ, chuyển khoản 0đ. Chưa hoàn tất 7 đơn/253.250đ tại bàn (tải lại + cuộn widget), không đổi; chờ xác nhận 0, ghi nợ 0. Tên món Sapo trả 'Trà sữa Boncha' thay 'Boncha Ô Long Đào' cùng 1/16.000đ, giữ tên cũ.",
+ "source_note": "Quét live 12:35–12:36 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 525.750đ/9 HĐ/14 món, tăng 30.000đ/+1 HĐ/+1 món Giờ Thường so với 12:31; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 525.750đ, giảm giá 0đ, tiền mặt 525.750đ/9 HĐ, chuyển khoản 0đ. Chưa hoàn tất 6 đơn/437.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
  "totals": {
-  "invoices": 8,
-  "items": 13,
-  "revenue": 495750
+  "invoices": 9,
+  "items": 14,
+  "revenue": 525750
  },
  "unpaid": {
-  "checked_at": "12:31 ngày 27/12/2026",
+  "checked_at": "12:36 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 7,
-     "total": 253250
+     "count": 6,
+     "total": 437500
     },
     {
      "channel": "Mang đi",
@@ -169,19 +169,19 @@
      "total": 0
     }
    ],
-   "count": 7,
-   "total": 253250
+   "count": 6,
+   "total": 437500
   }
  },
- "updated_label": "Quét live 12:31 ngày 27/12/2026",
+ "updated_label": "Quét live 12:36 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 196000,
+      "qty": 5,
+      "revenue": 226000,
       "unit": "lượt"
      },
      {
@@ -192,8 +192,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 8,
-    "revenue": 418750
+    "qty": 9,
+    "revenue": 448750
    },
    {
     "items": [
@@ -253,8 +253,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 196000,
+      "qty": 5,
+      "revenue": 226000,
       "unit": "lượt"
      },
      {
@@ -265,8 +265,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 8,
-    "revenue": 418750
+    "qty": 9,
+    "revenue": 448750
    },
    {
     "items": [
