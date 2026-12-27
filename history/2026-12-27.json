@@ -137,14 +137,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:25–12:28 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 495.750đ/8 HĐ/13 món, tăng 46.000đ/+1 HĐ/+1 món so với 12:22 (Giờ Thường +1 lượt); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 495.750đ, giảm giá 0đ, tiền mặt 495.750đ/8 HĐ, chuyển khoản 0đ. Chưa hoàn tất 7 đơn/253.250đ tại bàn (tải lại + cuộn widget), giảm 1 đơn/2.000đ; chờ xác nhận 0, ghi nợ 0.",
+ "source_note": "Quét live 12:30–12:31 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 495.750đ/8 HĐ/13 món, không đổi so với 12:28; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 495.750đ, giảm giá 0đ, tiền mặt 495.750đ/8 HĐ, chuyển khoản 0đ. Chưa hoàn tất 7 đơn/253.250đ tại bàn (tải lại + cuộn widget), không đổi; chờ xác nhận 0, ghi nợ 0. Tên món Sapo trả 'Trà sữa Boncha' thay 'Boncha Ô Long Đào' cùng 1/16.000đ, giữ tên cũ.",
  "totals": {
   "invoices": 8,
   "items": 13,
   "revenue": 495750
  },
  "unpaid": {
-  "checked_at": "12:28 ngày 27/12/2026",
+  "checked_at": "12:31 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -173,7 +173,7 @@
    "total": 253250
   }
  },
- "updated_label": "Quét live 12:28 ngày 27/12/2026",
+ "updated_label": "Quét live 12:31 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
