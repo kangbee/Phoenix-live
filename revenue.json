@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 17,
-  "items": 56,
-  "revenue": 2023750
+  "invoices": 18,
+  "items": 61,
+  "revenue": 2295750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-27",
  "day_label": "Chủ nhật, 27/12/2026",
  "drinks": {
-  "qty": 67,
-  "revenue": 1073000
+  "qty": 71,
+  "revenue": 1127000
  },
  "month": {
   "daily": [
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 5557250
+    "revenue": 5829250
    }
   ],
-  "invoices": 1209,
+  "invoices": 1210,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 108053500
+  "revenue": 108325500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 23:20–23:22 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 5.557.250đ/50 HĐ/157 món, không đổi so với quét 23:18; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.023.750đ/17/56; giảm giá 0đ. Chưa hoàn tất 5 đơn/739.250đ tại bàn (đọc 23:22); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 23:25–23:27 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày 27/12: 5.829.250đ/51 HĐ/162 món, tăng 272.000đ/+1 HĐ/+5 món so với quét 23:22; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.295.750đ/18/61; giảm giá 0đ. Chưa hoàn tất 4 đơn/493.250đ tại bàn (đọc 23:27); chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 50,
-  "items": 157,
-  "revenue": 5557250
+  "invoices": 51,
+  "items": 162,
+  "revenue": 5829250
  },
  "unpaid": {
-  "checked_at": "23:22 ngày 27/12/2026",
+  "checked_at": "23:27 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 739250
+     "count": 4,
+     "total": 493250
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 739250
+   "count": 4,
+   "total": 493250
   }
  },
- "updated_label": "Quét live 23:22 ngày 27/12/2026",
+ "updated_label": "Quét live 23:27 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
@@ -352,8 +352,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 11,
-      "revenue": 1082000
+      "qty": 12,
+      "revenue": 1300000
      },
      {
       "name": "Giờ Vip",
@@ -362,15 +362,15 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 17,
-    "revenue": 1358750
+    "qty": 18,
+    "revenue": 1576750
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 13,
-      "revenue": 221000
+      "qty": 15,
+      "revenue": 255000
      },
      {
       "name": "Nutri Dâu",
@@ -386,6 +386,11 @@
       "name": "Coca Cola",
       "qty": 2,
       "revenue": 30000
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000
      },
      {
       "name": "Joco Sữa Việt Quất",
@@ -409,8 +414,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 26,
-    "revenue": 426000
+    "qty": 30,
+    "revenue": 480000
    },
    {
     "items": [
@@ -469,8 +474,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 29,
-      "revenue": 2390000
+      "qty": 30,
+      "revenue": 2608000
      },
      {
       "name": "Giờ Vip",
@@ -479,15 +484,15 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 49,
-    "revenue": 3679250
+    "qty": 50,
+    "revenue": 3897250
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 26,
-      "revenue": 442000
+      "qty": 28,
+      "revenue": 476000
      },
      {
       "name": "Number One",
@@ -515,6 +520,11 @@
       "revenue": 45000
      },
      {
+      "name": "Nước Lọc",
+      "qty": 4,
+      "revenue": 40000
+     },
+     {
       "name": "Boncha Ô Long Đào",
       "qty": 2,
       "revenue": 32000
@@ -538,11 +548,6 @@
       "name": "Coca Cola",
       "qty": 2,
       "revenue": 30000
-     },
-     {
-      "name": "Nước Lọc",
-      "qty": 2,
-      "revenue": 20000
      },
      {
       "name": "Latte Caramen",
@@ -571,8 +576,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 67,
-    "revenue": 1073000
+    "qty": 71,
+    "revenue": 1127000
    },
    {
     "items": [
@@ -609,14 +614,14 @@
       "revenue": 60000
      },
      {
+      "name": "VELA SANWICH",
+      "qty": 5,
+      "revenue": 40000
+     },
+     {
       "name": "VELA to",
       "qty": 2,
       "revenue": 30000
-     },
-     {
-      "name": "VELA SANWICH",
-      "qty": 3,
-      "revenue": 24000
      },
      {
       "name": "Bimbim Lays",
@@ -630,8 +635,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 12,
-    "revenue": 142000
+    "qty": 14,
+    "revenue": 158000
    },
    {
     "items": [
