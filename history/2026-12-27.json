@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 23,
-  "items": 92,
-  "revenue": 3133250
+  "invoices": 24,
+  "items": 94,
+  "revenue": 3214500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-27",
  "day_label": "Chủ nhật, 27/12/2026",
  "drinks": {
-  "qty": 89,
-  "revenue": 1430000
+  "qty": 90,
+  "revenue": 1446000
  },
  "month": {
   "daily": [
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 6666750
+    "revenue": 6748000
    }
   ],
-  "invoices": 1215,
+  "invoices": 1216,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 109163000
+  "revenue": 109244250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:15–01:19 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 6.666.750đ/56 HĐ/193 món, không đổi so với quét 01:13, không có hóa đơn mới; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 3.133.250đ/23/92; giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 3 đơn/250.250đ tại bàn (tăng 70.000đ so với 01:13; đọc 01:16 và 01:19 sau tải lại + cuộn widget), chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 01:21–01:38 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 6.748.000đ/57 HĐ/195 món, tăng 81.250đ/+1 HĐ/+2 món so với quét 01:19 (HĐ 2400005703 Bàn Chơi-7 đóng 01:25: Giờ Vip 65.250đ + Boncha Ô Long Đào 16.000đ); Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 3.214.500đ/24/94; giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 2 đơn/178.000đ tại bàn (đọc 01:31 và 01:38 sau tải lại + cuộn widget), chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 56,
-  "items": 193,
-  "revenue": 6666750
+  "invoices": 57,
+  "items": 195,
+  "revenue": 6748000
  },
  "unpaid": {
-  "checked_at": "01:19 ngày 28/12/2026",
+  "checked_at": "01:38 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 250250
+     "count": 2,
+     "total": 178000
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 250250
+   "count": 2,
+   "total": 178000
   }
  },
- "updated_label": "Quét live 01:19 ngày 28/12/2026",
+ "updated_label": "Quét live 01:38 ngày 28/12/2026",
  "views": {
   "ca1": [
    {
@@ -357,13 +357,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 8,
-      "revenue": 380250
+      "qty": 9,
+      "revenue": 445500
      }
     ],
     "name": "Giờ chơi",
-    "qty": 23,
-    "revenue": 2028250
+    "qty": 24,
+    "revenue": 2093500
    },
    {
     "items": [
@@ -428,6 +428,11 @@
       "revenue": 16000
      },
      {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
       "name": "Warriod Dâu",
       "qty": 1,
       "revenue": 15000
@@ -464,8 +469,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 48,
-    "revenue": 783000
+    "qty": 49,
+    "revenue": 799000
    },
    {
     "items": [
@@ -554,13 +559,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 22,
-      "revenue": 1392750
+      "qty": 23,
+      "revenue": 1458000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 55,
-    "revenue": 4348750
+    "qty": 56,
+    "revenue": 4414000
    },
    {
     "items": [
@@ -600,6 +605,11 @@
       "revenue": 48000
      },
      {
+      "name": "Boncha Ô Long Đào",
+      "qty": 3,
+      "revenue": 48000
+     },
+     {
       "name": "Trà C2",
       "qty": 3,
       "revenue": 45000
@@ -608,11 +618,6 @@
       "name": "Nước Lọc",
       "qty": 4,
       "revenue": 40000
-     },
-     {
-      "name": "Boncha Ô Long Đào",
-      "qty": 2,
-      "revenue": 32000
      },
      {
       "name": "Latte Trà Sữa",
@@ -696,8 +701,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 89,
-    "revenue": 1430000
+    "qty": 90,
+    "revenue": 1446000
    },
    {
     "items": [
