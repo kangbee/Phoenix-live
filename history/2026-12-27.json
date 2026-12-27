@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 19,
-  "items": 62,
-  "revenue": 2311750
+  "invoices": 20,
+  "items": 63,
+  "revenue": 2368000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -127,31 +127,31 @@
    },
    {
     "date": "27/12",
-    "revenue": 5845250
+    "revenue": 5901500
    }
   ],
-  "invoices": 1211,
+  "invoices": 1212,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 108341500
+  "revenue": 108397750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:00–00:02 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 5.845.250đ/52 HĐ/163 món, không đổi so với quét 23:57; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.311.750đ/19/62; giảm giá 0đ. Báo cáo mặt hàng lệch tên, cao hơn 1 món/56.250đ so với doanh thu, giữ chi tiết đã nạp. Chưa hoàn tất 4 đơn/493.250đ tại bàn (đọc 00:02); chờ xác nhận/ghi nợ 0.",
+ "source_note": "Quét live 00:05–00:10 ngày 28/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 5.901.500đ/53 HĐ/164 món, tăng 56.250đ/+1 HĐ/+1 món (Giờ Vip) so với quét 00:02; Ca 1 đã chốt 3.533.500đ/33/101, Ca 2 2.368.000đ/20/63; giảm giá 0đ; chi tiết mặt hàng khớp doanh thu. Chưa hoàn tất 4 đơn/548.250đ tại bàn (đọc 00:09); chờ xác nhận/ghi nợ 0.",
  "totals": {
-  "invoices": 52,
-  "items": 163,
-  "revenue": 5845250
+  "invoices": 53,
+  "items": 164,
+  "revenue": 5901500
  },
  "unpaid": {
-  "checked_at": "00:02 ngày 28/12/2026",
+  "checked_at": "00:09 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 4,
-     "total": 493250
+     "total": 548250
     },
     {
      "channel": "Mang đi",
@@ -170,10 +170,10 @@
     }
    ],
    "count": 4,
-   "total": 493250
+   "total": 548250
   }
  },
- "updated_label": "Quét live 00:02 ngày 28/12/2026",
+ "updated_label": "Quét live 00:09 ngày 28/12/2026",
  "views": {
   "ca1": [
    {
@@ -357,13 +357,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 6,
-      "revenue": 276750
+      "qty": 7,
+      "revenue": 333000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 18,
-    "revenue": 1576750
+    "qty": 19,
+    "revenue": 1633000
    },
    {
     "items": [
@@ -479,13 +479,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 20,
-      "revenue": 1289250
+      "qty": 21,
+      "revenue": 1345500
      }
     ],
     "name": "Giờ chơi",
-    "qty": 50,
-    "revenue": 3897250
+    "qty": 51,
+    "revenue": 3953500
    },
    {
     "items": [
