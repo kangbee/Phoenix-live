@@ -137,21 +137,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:56–14:05 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 770.000đ/13 HĐ/19 món, tăng 52.000đ/1 HĐ/2 món so với 13:41 (Giờ Vip +1/+27.000đ, Saigon Bạc +1/+25.000đ); Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 770.000đ, giảm giá 0đ, tiền mặt 770.000đ, chuyển khoản 0đ. Chưa hoàn tất 10 đơn/964.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận 0, ghi nợ 0.",
+ "source_note": "Quét live 14:07–14:12 ngày 27/12/2026 (phiên còn hiệu lực; chỉ đọc). Ngày vận hành 27/12: 770.000đ/13 HĐ/19 món, không đổi so với 14:04; Ca 1 toàn bộ, Ca 2 chưa bắt đầu; tiền hàng 770.000đ, giảm giá 0đ, tiền mặt 770.000đ, chuyển khoản 0đ. Chưa hoàn tất 11 đơn/1.005.750đ tại bàn (tải lại + cuộn widget, đọc 14:11, tăng 1 đơn/41.250đ); chờ xác nhận 0, ghi nợ 0.",
  "totals": {
   "invoices": 13,
   "items": 19,
   "revenue": 770000
  },
  "unpaid": {
-  "checked_at": "14:04 ngày 27/12/2026",
+  "checked_at": "14:11 ngày 27/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 10,
-     "total": 964500
+     "count": 11,
+     "total": 1005750
     },
     {
      "channel": "Mang đi",
@@ -169,11 +169,11 @@
      "total": 0
     }
    ],
-   "count": 10,
-   "total": 964500
+   "count": 11,
+   "total": 1005750
   }
  },
- "updated_label": "Quét live 14:04 ngày 27/12/2026",
+ "updated_label": "Quét live 14:11 ngày 27/12/2026",
  "views": {
   "ca1": [
    {
