@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 16,
-  "items": 43,
-  "revenue": 1326500
+  "invoices": 17,
+  "items": 45,
+  "revenue": 1420500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-28",
  "day_label": "Thứ hai, 28/12/2026",
  "drinks": {
-  "qty": 35,
-  "revenue": 544000
+  "qty": 36,
+  "revenue": 560000
  },
  "month": {
   "daily": [
@@ -131,31 +131,31 @@
    },
    {
     "date": "28/12",
-    "revenue": 2559500
+    "revenue": 2653500
    }
   ],
-  "invoices": 1250,
+  "invoices": 1251,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 28/12/2026",
-  "revenue": 112111750
+  "revenue": 112205750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:45–22:49 ngày 28/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 2.559.500đ/31 HĐ/85 món (tiền hàng 2.559.500đ, giảm giá 0đ), không đổi so với 22:43, hóa đơn cuối vẫn 2400005737 lúc 22:31; Ca 1 đã chốt 1.233.000đ/15 HĐ/42 món, Ca 2 1.326.500đ/16 HĐ/43 món. Chưa hoàn tất 2 đơn/337.000đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.111.750đ/1.250 HĐ (đến 28/12).",
+ "source_note": "Quét live 22:50–22:53 ngày 28/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 2.653.500đ/32 HĐ/87 món (tiền hàng 2.653.500đ, giảm giá 0đ), tăng 94.000đ/1 HĐ/2 món so với 22:49 (HĐ mới 2400005738 lúc 22:51, Bàn Chơi-6); Ca 1 đã chốt 1.233.000đ/15 HĐ/42 món, Ca 2 1.420.500đ/17 HĐ/45 món. Chưa hoàn tất 1 đơn/305.000đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.205.750đ/1.251 HĐ (đến 28/12).",
  "totals": {
-  "invoices": 31,
-  "items": 85,
-  "revenue": 2559500
+  "invoices": 32,
+  "items": 87,
+  "revenue": 2653500
  },
  "unpaid": {
-  "checked_at": "22:49 ngày 28/12/2026",
+  "checked_at": "22:52 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 337000
+     "count": 1,
+     "total": 305000
     },
     {
      "channel": "Mang đi",
@@ -173,11 +173,11 @@
      "total": 0
     }
    ],
-   "count": 2,
-   "total": 337000
+   "count": 1,
+   "total": 305000
   }
  },
- "updated_label": "Quét live 22:49 ngày 28/12/2026",
+ "updated_label": "Quét live 22:52 ngày 28/12/2026",
  "views": {
   "ca1": [
    {
@@ -322,19 +322,19 @@
    {
     "items": [
      {
+      "name": "Giờ Thường",
+      "qty": 7,
+      "revenue": 364000
+     },
+     {
       "name": "Giờ Vip",
       "qty": 6,
       "revenue": 355500
-     },
-     {
-      "name": "Giờ Thường",
-      "qty": 6,
-      "revenue": 286000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 12,
-    "revenue": 641500
+    "qty": 13,
+    "revenue": 719500
    },
    {
     "items": [
@@ -342,6 +342,11 @@
       "name": "Bò Húc",
       "qty": 8,
       "revenue": 136000
+     },
+     {
+      "name": "Latte Caramen",
+      "qty": 2,
+      "revenue": 32000
      },
      {
       "name": "Warriod Dâu",
@@ -355,11 +360,6 @@
      },
      {
       "name": "Number One",
-      "qty": 1,
-      "revenue": 16000
-     },
-     {
-      "name": "Latte Caramen",
       "qty": 1,
       "revenue": 16000
      },
@@ -385,8 +385,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 17,
-    "revenue": 269000
+    "qty": 18,
+    "revenue": 285000
    },
    {
     "items": [
@@ -455,8 +455,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 13,
-      "revenue": 644000
+      "qty": 14,
+      "revenue": 722000
      },
      {
       "name": "Giờ Vip",
@@ -465,8 +465,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 24,
-    "revenue": 1269500
+    "qty": 25,
+    "revenue": 1347500
    },
    {
     "items": [
@@ -476,17 +476,22 @@
       "revenue": 221000
      },
      {
+      "name": "Latte Caramen",
+      "qty": 3,
+      "revenue": 48000
+     },
+     {
       "name": "Number One",
       "qty": 3,
       "revenue": 48000
      },
      {
-      "name": "O độ",
+      "name": "Warriod Dâu",
       "qty": 3,
       "revenue": 45000
      },
      {
-      "name": "Warriod Dâu",
+      "name": "O độ",
       "qty": 3,
       "revenue": 45000
      },
@@ -496,14 +501,14 @@
       "revenue": 45000
      },
      {
-      "name": "Latte Caramen",
-      "qty": 2,
-      "revenue": 32000
-     },
-     {
       "name": "Tiền Hải Ngọt",
       "qty": 2,
       "revenue": 20000
+     },
+     {
+      "name": "Boncha Ô Long Đào",
+      "qty": 1,
+      "revenue": 16000
      },
      {
       "name": "Nutri Dâu",
@@ -516,17 +521,12 @@
       "revenue": 16000
      },
      {
-      "name": "Boncha Ô Long Đào",
-      "qty": 1,
-      "revenue": 16000
-     },
-     {
-      "name": "ICE Trà Đào",
+      "name": "Trà C2",
       "qty": 1,
       "revenue": 15000
      },
      {
-      "name": "Trà C2",
+      "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000
      },
@@ -537,8 +537,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 35,
-    "revenue": 544000
+    "qty": 36,
+    "revenue": 560000
    },
    {
     "items": [
