@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 10,
+  "revenue": 236000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-28",
  "day_label": "Thứ hai, 28/12/2026",
  "drinks": {
-  "qty": 0,
-  "revenue": 0
+  "qty": 3,
+  "revenue": 51000
  },
  "month": {
   "daily": [
@@ -128,30 +128,34 @@
    {
     "date": "27/12",
     "revenue": 7056000
+   },
+   {
+    "date": "28/12",
+    "revenue": 236000
    }
   ],
-  "invoices": 1219,
+  "invoices": 1220,
   "label": "Tháng 12/2026 lũy kế",
-  "note": "Tính đến hết ngày vận hành 27/12/2026",
-  "revenue": 109552250
+  "note": "Tính đến hết ngày vận hành 28/12/2026",
+  "revenue": 109788250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:30–10:33 ngày 28/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12 vẫn 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh hóa đơn hoàn tất, Ca 2 chưa bắt đầu; tiền hàng 0đ, giảm giá 0đ. Chưa hoàn tất 3 đơn/398.000đ tại bàn (tải lại + cuộn widget, kiểm chứng 2 lần lúc 10:33; lần hiện 0 lúc 10:32 là lazy-load, tăng từ 311.000đ lúc 10:25); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 109.552.250đ/1.219 HĐ (đến 27/12).",
+ "source_note": "Quét live 10:34–10:37 ngày 28/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 236.000đ/1 HĐ/10 món, toàn bộ Ca 1 (tiền hàng 236.000đ, giảm giá 0đ), Ca 2 chưa bắt đầu. Chưa hoàn tất 2 đơn/166.000đ tại bàn (tải lại + cuộn widget; giảm từ 3 đơn/398.000đ lúc 10:33); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 109.788.250đ/1.220 HĐ (đến 28/12).",
  "totals": {
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 10,
+  "revenue": 236000
  },
  "unpaid": {
-  "checked_at": "10:33 ngày 28/12/2026",
+  "checked_at": "10:37 ngày 28/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 398000
+     "count": 2,
+     "total": 166000
     },
     {
      "channel": "Mang đi",
@@ -169,14 +173,142 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 398000
+   "count": 2,
+   "total": 166000
   }
  },
- "updated_label": "Quét live 10:33 ngày 28/12/2026",
+ "updated_label": "Quét live 10:37 ngày 28/12/2026",
  "views": {
-  "ca1": [],
+  "ca1": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 62000
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 1,
+    "revenue": 62000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 3,
+      "revenue": 51000
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 3,
+    "revenue": 51000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 1,
+      "revenue": 20000
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 3,
+    "revenue": 60000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 2,
+      "revenue": 58000
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000
+     }
+    ],
+    "name": "Khác",
+    "qty": 3,
+    "revenue": 63000
+   }
+  ],
   "ca2": [],
-  "ca_ngay": []
+  "ca_ngay": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 62000
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 1,
+    "revenue": 62000
+   },
+   {
+    "items": [
+     {
+      "name": "Bò Húc",
+      "qty": 3,
+      "revenue": 51000
+     }
+    ],
+    "name": "Đồ Uống",
+    "qty": 3,
+    "revenue": 51000
+   },
+   {
+    "items": [
+     {
+      "name": "Saigon Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000
+     },
+     {
+      "name": "Thăng Long",
+      "qty": 1,
+      "revenue": 20000
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 3,
+    "revenue": 60000
+   },
+   {
+    "items": [
+     {
+      "name": "Cơ Thuê",
+      "qty": 2,
+      "revenue": 58000
+     },
+     {
+      "name": "Bật Lửa",
+      "qty": 1,
+      "revenue": 5000
+     }
+    ],
+    "name": "Khác",
+    "qty": 3,
+    "revenue": 63000
+   }
+  ]
  }
 }
