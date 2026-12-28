@@ -141,21 +141,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:15–01:25 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 3.122.500đ/38 HĐ/109 món (tiền hàng 3.122.500đ, giảm giá 0đ), tăng 54.000đ/1 HĐ/3 món so với quét 01:12 (HĐ 2400005744 lúc 01:17, Bàn Chơi - 4, Hoàng Hà, tiền mặt); Ca 1 đã chốt 1.233.000đ/15/42, Ca 2 1.889.500đ/23/67. Chưa hoàn tất 1 đơn/32.000đ tại bàn (tải lại + cuộn widget 01:23); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.674.750đ/1.257 HĐ (đến 28/12).",
+ "source_note": "Quét live 01:27–01:31 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 3.122.500đ/38 HĐ/109 món (tiền hàng 3.122.500đ, giảm giá 0đ), không đổi so với quét 01:23 (HĐ mới nhất 2400005744 lúc 01:17); Ca 1 đã chốt 1.233.000đ/15/42, Ca 2 1.889.500đ/23/67. Chưa hoàn tất 1 đơn/64.000đ tại bàn (tăng 32.000đ; tải lại + cuộn widget 01:30); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.674.750đ/1.257 HĐ (đến 28/12).",
  "totals": {
   "invoices": 38,
   "items": 109,
   "revenue": 3122500
  },
  "unpaid": {
-  "checked_at": "01:23 ngày 29/12/2026",
+  "checked_at": "01:30 ngày 29/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 1,
-     "total": 32000
+     "total": 64000
     },
     {
      "channel": "Mang đi",
@@ -174,10 +174,10 @@
     }
    ],
    "count": 1,
-   "total": 32000
+   "total": 64000
   }
  },
- "updated_label": "Quét live 01:23 ngày 29/12/2026",
+ "updated_label": "Quét live 01:30 ngày 29/12/2026",
  "views": {
   "ca1": [
    {
