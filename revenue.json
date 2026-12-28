@@ -141,21 +141,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:30–00:34 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 3.032.500đ/36 HĐ/105 món (tiền hàng 3.032.500đ, giảm giá 0đ), tăng 10.000đ/1 HĐ/1 món so với quét 00:24–00:28 do HĐ mới 2400005742 lúc 00:31 (Bài x1, Hoàng Hà, tiền mặt); Ca 1 đã chốt 1.233.000đ/15/42, Ca 2 1.799.500đ/21/63. Chưa hoàn tất 1 đơn/2.000đ tại bàn (tải lại + cuộn widget 00:33); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.584.750đ/1.255 HĐ (đến 28/12).",
+ "source_note": "Quét live 00:36–00:41 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 28/12: 3.032.500đ/36 HĐ/105 món (tiền hàng 3.032.500đ, giảm giá 0đ, hủy 0), không đổi so với quét 00:30–00:34; Ca 1 đã chốt 1.233.000đ/15/42, Ca 2 1.799.500đ/21/63; HĐ mới nhất 2400005742 lúc 00:31. Chưa hoàn tất 2 đơn/4.000đ tại bàn (tải lại + cuộn widget 00:40); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 112.584.750đ/1.255 HĐ (đến 28/12).",
  "totals": {
   "invoices": 36,
   "items": 105,
   "revenue": 3032500
  },
  "unpaid": {
-  "checked_at": "00:33 ngày 29/12/2026",
+  "checked_at": "00:40 ngày 29/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 2000
+     "count": 2,
+     "total": 4000
     },
     {
      "channel": "Mang đi",
@@ -173,11 +173,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 2000
+   "count": 2,
+   "total": 4000
   }
  },
- "updated_label": "Quét live 00:34 ngày 29/12/2026",
+ "updated_label": "Quét live 00:41 ngày 29/12/2026",
  "views": {
   "ca1": [
    {
@@ -424,8 +424,8 @@
      },
      {
       "name": "Bimbim Lays",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 3,
+      "revenue": 30000
      },
      {
       "name": "Bimbim Oishi",
@@ -434,8 +434,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 6,
-    "revenue": 52000
+    "qty": 7,
+    "revenue": 62000
    },
    {
     "items": [
@@ -463,8 +463,8 @@
      },
      {
       "name": "Bài",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 1,
+      "revenue": 10000
      },
      {
       "name": "Bật Lửa",
@@ -473,8 +473,8 @@
      }
     ],
     "name": "Khác",
-    "qty": 6,
-    "revenue": 112000
+    "qty": 5,
+    "revenue": 102000
    }
   ],
   "ca_ngay": [
@@ -598,8 +598,8 @@
      },
      {
       "name": "Bimbim Lays",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 3,
+      "revenue": 30000
      },
      {
       "name": "Bimbim Oishi",
@@ -608,8 +608,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 7,
-    "revenue": 60000
+    "qty": 8,
+    "revenue": 70000
    },
    {
     "items": [
@@ -642,13 +642,13 @@
      },
      {
       "name": "Bài",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 1,
+      "revenue": 10000
      }
     ],
     "name": "Khác",
-    "qty": 10,
-    "revenue": 180000
+    "qty": 9,
+    "revenue": 170000
    }
   ]
  }
