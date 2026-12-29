@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 3,
-  "items": 9,
-  "revenue": 239000
+  "invoices": 4,
+  "items": 19,
+  "revenue": 407000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-29",
  "day_label": "Thứ ba, 29/12/2026",
  "drinks": {
-  "qty": 3,
-  "revenue": 41000
+  "qty": 5,
+  "revenue": 67000
  },
  "month": {
   "daily": [
@@ -135,31 +135,31 @@
    },
    {
     "date": "29/12",
-    "revenue": 239000
+    "revenue": 407000
    }
   ],
-  "invoices": 1263,
+  "invoices": 1264,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 29/12/2026",
-  "revenue": 113116500
+  "revenue": 113284500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:15 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 29/12: 239.000đ/3 HĐ/9 món (tiền hàng 239.000đ, giảm giá 0đ), Ca 1 239.000đ/3 HĐ, Ca 2 chưa bắt đầu; không đổi so với 13:10. Tên món báo cáo mặt hàng lệch hệ tên đã nạp dù tổng khớp — giữ tên đã nạp, chưa nạp đè. Chưa hoàn tất 1 đơn/126.000đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 113.116.500đ/1.263 HĐ đến 29/12.",
+ "source_note": "Quét live 13:21 ngày 29/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 29/12: 407.000đ/4 HĐ/19 món (tiền hàng 407.000đ, giảm giá 0đ), Ca 1 407.000đ/4 HĐ, Ca 2 chưa bắt đầu; tăng 168.000đ/+1 HĐ/+10 món so với 13:15 (HĐ mới 13:21 Bàn Chơi -1), tên món khớp hóa đơn. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget 13:22); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 113.284.500đ/1.264 HĐ đến 29/12.",
  "totals": {
-  "invoices": 3,
-  "items": 9,
-  "revenue": 239000
+  "invoices": 4,
+  "items": 19,
+  "revenue": 407000
  },
  "unpaid": {
-  "checked_at": "13:15 ngày 29/12/2026",
+  "checked_at": "13:22 ngày 29/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 126000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -177,27 +177,37 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 126000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 13:15 ngày 29/12/2026",
+ "updated_label": "Quét live 13:21 ngày 29/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 150000
+      "qty": 4,
+      "revenue": 212000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 3,
-    "revenue": 150000
+    "qty": 4,
+    "revenue": 212000
    },
    {
     "items": [
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 2,
+      "revenue": 20000
+     },
+     {
+      "name": "Joco Sữa Việt Quất",
+      "qty": 1,
+      "revenue": 16000
+     },
      {
       "name": "Nutri Dâu",
       "qty": 1,
@@ -207,16 +217,11 @@
       "name": "Trà C2",
       "qty": 1,
       "revenue": 15000
-     },
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 41000
+    "qty": 5,
+    "revenue": 67000
    },
    {
     "items": [
@@ -224,14 +229,29 @@
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 30000
+    "qty": 2,
+    "revenue": 55000
    },
    {
     "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 5,
+      "revenue": 40000
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 1,
+      "revenue": 15000
+     },
      {
       "name": "Bimbim Oishi",
       "qty": 1,
@@ -239,8 +259,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 1,
-    "revenue": 8000
+    "qty": 7,
+    "revenue": 63000
    },
    {
     "items": [
@@ -261,16 +281,26 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 150000
+      "qty": 4,
+      "revenue": 212000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 3,
-    "revenue": 150000
+    "qty": 4,
+    "revenue": 212000
    },
    {
     "items": [
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 2,
+      "revenue": 20000
+     },
+     {
+      "name": "Joco Sữa Việt Quất",
+      "qty": 1,
+      "revenue": 16000
+     },
      {
       "name": "Nutri Dâu",
       "qty": 1,
@@ -280,16 +310,11 @@
       "name": "Trà C2",
       "qty": 1,
       "revenue": 15000
-     },
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 41000
+    "qty": 5,
+    "revenue": 67000
    },
    {
     "items": [
@@ -297,14 +322,29 @@
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000
+     },
+     {
+      "name": "Saigon Bạc",
+      "qty": 1,
+      "revenue": 25000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 30000
+    "qty": 2,
+    "revenue": 55000
    },
    {
     "items": [
+     {
+      "name": "VELA SANWICH",
+      "qty": 5,
+      "revenue": 40000
+     },
+     {
+      "name": "VELA bánh mì",
+      "qty": 1,
+      "revenue": 15000
+     },
      {
       "name": "Bimbim Oishi",
       "qty": 1,
@@ -312,8 +352,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 1,
-    "revenue": 8000
+    "qty": 7,
+    "revenue": 63000
    },
    {
     "items": [
