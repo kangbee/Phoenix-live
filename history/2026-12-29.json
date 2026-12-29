@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 17,
-  "items": 53,
-  "revenue": 1600500
+  "invoices": 18,
+  "items": 55,
+  "revenue": 1655750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -135,31 +135,31 @@
    },
    {
     "date": "29/12",
-    "revenue": 2924500
+    "revenue": 2979750
    }
   ],
-  "invoices": 1297,
+  "invoices": 1298,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 29/12/2026",
-  "revenue": 115802000
+  "revenue": 115857250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:06 ngày 30/12/2026: ngày vận hành 29/12 đạt 2.924.500đ/37 HĐ/95 món (Ca 1 đã chốt 1.324.000đ/20 HĐ/42 món, Ca 2 1.600.500đ/17 HĐ/53 món), tăng 118.000đ/2 HĐ/9 món so với 23:32, HĐ mới nhất 2400005784 lúc 23:56; giảm giá 0đ, toàn tiền mặt. Chưa hoàn tất 3 đơn/383.000đ tại bàn lúc 00:08; chờ xác nhận/ghi nợ 0. Tháng 12 115.802.000đ/1.297 HĐ.",
+ "source_note": "Quét live 00:20 ngày 30/12/2026: ngày vận hành 29/12 đạt 2.979.750đ/38 HĐ/97 món (Ca 1 1.324.000đ/20 HĐ/42 món, Ca 2 1.655.750đ/18 HĐ/55 món), tăng 55.250đ/1 HĐ/2 món so với 00:06, HĐ mới nhất #5785 lúc 00:08; giảm giá 0đ. Chưa hoàn tất 0 đơn/0đ lúc 00:20; chờ xác nhận/ghi nợ 0. Tháng 12 115.857.250đ/1.298 HĐ.",
  "totals": {
-  "invoices": 37,
-  "items": 95,
-  "revenue": 2924500
+  "invoices": 38,
+  "items": 97,
+  "revenue": 2979750
  },
  "unpaid": {
-  "checked_at": "00:08 ngày 30/12/2026",
+  "checked_at": "00:21 ngày 30/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 383000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -177,11 +177,11 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 383000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 00:08 ngày 30/12/2026",
+ "updated_label": "Quét live 00:21 ngày 30/12/2026",
  "views": {
   "ca1": [
    {
@@ -337,13 +337,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 3,
-      "revenue": 229500
+      "qty": 4,
+      "revenue": 276750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 11,
-    "revenue": 749500
+    "qty": 12,
+    "revenue": 796750
    },
    {
     "items": [
@@ -455,8 +455,8 @@
      },
      {
       "name": "Bimbim Oishi",
-      "qty": 1,
-      "revenue": 8000
+      "qty": 2,
+      "revenue": 16000
      },
      {
       "name": "VELA to",
@@ -470,8 +470,8 @@
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 6,
-    "revenue": 62000
+    "qty": 7,
+    "revenue": 70000
    },
    {
     "items": [
@@ -501,13 +501,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 3,
-      "revenue": 229500
+      "qty": 4,
+      "revenue": 276750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 20,
-    "revenue": 1249500
+    "qty": 21,
+    "revenue": 1296750
    },
    {
     "items": [
@@ -664,13 +664,13 @@
      },
      {
       "name": "Bimbim Oishi",
-      "qty": 3,
-      "revenue": 24000
+      "qty": 4,
+      "revenue": 32000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 16,
-    "revenue": 158000
+    "qty": 17,
+    "revenue": 166000
    },
    {
     "items": [
