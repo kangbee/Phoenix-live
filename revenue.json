@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 3,
-  "items": 7,
-  "revenue": 193000
+  "invoices": 4,
+  "items": 8,
+  "revenue": 245000
  },
  "ca2": {
   "closed": false,
@@ -139,31 +139,31 @@
    },
    {
     "date": "30/12",
-    "revenue": 193000
+    "revenue": 245000
    }
   ],
-  "invoices": 1306,
+  "invoices": 1307,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 30/12/2026",
-  "revenue": 116795250
+  "revenue": 116847250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 12:20–12:21 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 193.000đ/3 HĐ/7 món (tiền hàng 193.000đ, giảm giá 0đ), Ca 1 193.000đ/3 HĐ, Ca 2 chưa bắt đầu; không đổi so với 12:11. Chưa hoàn tất 3 đơn/163.000đ tại bàn (tải lại + cuộn widget 12:21); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 116.795.250đ/1.306 HĐ đến 30/12.",
+ "source_note": "Quét live 13:10–13:12 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 245.000đ/4 HĐ/8 món (tiền hàng 245.000đ, giảm giá 0đ), Ca 1 245.000đ/4 HĐ, Ca 2 chưa bắt đầu; tăng 52.000đ/1 HĐ/1 món (Combo Học Sinh) so với 12:21. Chưa hoàn tất 4 đơn/273.000đ tại bàn (tải lại + cuộn widget 13:12); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 116.847.250đ/1.307 HĐ đến 30/12.",
  "totals": {
-  "invoices": 3,
-  "items": 7,
-  "revenue": 193000
+  "invoices": 4,
+  "items": 8,
+  "revenue": 245000
  },
  "unpaid": {
-  "checked_at": "12:21 ngày 30/12/2026",
+  "checked_at": "13:12 ngày 30/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 3,
-     "total": 163000
+     "count": 4,
+     "total": 273000
     },
     {
      "channel": "Mang đi",
@@ -181,11 +181,11 @@
      "total": 0
     }
    ],
-   "count": 3,
-   "total": 163000
+   "count": 4,
+   "total": 273000
   }
  },
- "updated_label": "Quét live 12:21 ngày 30/12/2026",
+ "updated_label": "Quét live 13:12 ngày 30/12/2026",
  "views": {
   "ca1": [
    {
@@ -204,6 +204,18 @@
     "name": "Giờ chơi",
     "qty": 3,
     "revenue": 126000
+   },
+   {
+    "items": [
+     {
+      "name": "Combo Học Sinh",
+      "qty": 1,
+      "revenue": 52000
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 52000
    },
    {
     "items": [
@@ -265,6 +277,18 @@
     "name": "Giờ chơi",
     "qty": 3,
     "revenue": 126000
+   },
+   {
+    "items": [
+     {
+      "name": "Combo Học Sinh",
+      "qty": 1,
+      "revenue": 52000
+     }
+    ],
+    "name": "Combo",
+    "qty": 1,
+    "revenue": 52000
    },
    {
     "items": [
