@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 18,
-  "items": 42,
-  "revenue": 1286750
+  "invoices": 19,
+  "items": 51,
+  "revenue": 1652750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-30",
  "day_label": "Thứ tư, 30/12/2026",
  "drinks": {
-  "qty": 44,
-  "revenue": 661000
+  "qty": 50,
+  "revenue": 747000
  },
  "month": {
   "daily": [
@@ -139,31 +139,31 @@
    },
    {
     "date": "30/12",
-    "revenue": 3048250
+    "revenue": 3414250
    }
   ],
-  "invoices": 1342,
+  "invoices": 1343,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 30/12/2026",
-  "revenue": 119650500
+  "revenue": 120016500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 02:00–02:03 ngày 31/12/2026 (chỉ đọc). Ngày vận hành 30/12: 3.048.250đ/39 HĐ/97 món (giảm giá 0đ, toàn tiền mặt), không đổi so với 01:48; Ca 1 chốt 1.761.500đ/21/55, Ca 2 1.286.750đ/18/42, không HĐ mới sau #2400005829. Chưa hoàn tất 1 đơn/302.000đ tại bàn lúc 02:02; chờ xác nhận/ghi nợ 0. Tên món báo cáo mặt hàng lệch hệ tên đã nạp, giữ nguyên views.",
+ "source_note": "Quét live 02:31–02:34 ngày 31/12/2026 (chỉ đọc). Ngày vận hành 30/12: 3.414.250đ/40 HĐ/106 món (giảm giá 0đ, toàn tiền mặt, hủy 0), không đổi so với 02:20; Ca 1 chốt 1.761.500đ/21/55, Ca 2 1.652.750đ/19/51. Chưa hoàn tất 0 đơn/0đ lúc 02:31 (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0 lúc 02:33. Tháng 12 lũy kế 120.016.500đ/1.343 HĐ đến 30/12.",
  "totals": {
-  "invoices": 39,
-  "items": 97,
-  "revenue": 3048250
+  "invoices": 40,
+  "items": 106,
+  "revenue": 3414250
  },
  "unpaid": {
-  "checked_at": "02:02 ngày 31/12/2026",
+  "checked_at": "02:33 ngày 31/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 1,
-     "total": 302000
+     "count": 0,
+     "total": 0
     },
     {
      "channel": "Mang đi",
@@ -181,11 +181,11 @@
      "total": 0
     }
    ],
-   "count": 1,
-   "total": 302000
+   "count": 0,
+   "total": 0
   }
  },
- "updated_label": "Quét live 02:03 ngày 31/12/2026",
+ "updated_label": "Quét live 02:33 ngày 31/12/2026",
  "views": {
   "ca1": [
    {
@@ -336,8 +336,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 8,
-      "revenue": 560000
+      "qty": 9,
+      "revenue": 800000
      },
      {
       "name": "Giờ Vip",
@@ -346,8 +346,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 12,
-    "revenue": 791750
+    "qty": 13,
+    "revenue": 1031750
    },
    {
     "items": [
@@ -357,19 +357,24 @@
       "revenue": 80000
      },
      {
+      "name": "Bò Húc",
+      "qty": 3,
+      "revenue": 51000
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 5,
+      "revenue": 50000
+     },
+     {
       "name": "Latte Socola",
       "qty": 3,
       "revenue": 48000
      },
      {
-      "name": "Nước Lọc",
-      "qty": 3,
-      "revenue": 30000
-     },
-     {
       "name": "Trà C2",
-      "qty": 2,
-      "revenue": 30000
+      "qty": 3,
+      "revenue": 45000
      },
      {
       "name": "Latte Trà Sữa",
@@ -403,20 +408,20 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 19,
-    "revenue": 274000
+    "qty": 25,
+    "revenue": 360000
    },
    {
     "items": [
      {
+      "name": "Thăng Long",
+      "qty": 4,
+      "revenue": 80000
+     },
+     {
       "name": "Saigon Dưa Lưới",
       "qty": 2,
       "revenue": 60000
-     },
-     {
-      "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000
      },
      {
       "name": "Saigon Bạc",
@@ -425,8 +430,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 5,
-    "revenue": 125000
+    "qty": 7,
+    "revenue": 165000
    },
    {
     "items": [
@@ -463,8 +468,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 19,
-      "revenue": 1170000
+      "qty": 20,
+      "revenue": 1410000
      },
      {
       "name": "Giờ Vip",
@@ -473,8 +478,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 26,
-    "revenue": 1685250
+    "qty": 27,
+    "revenue": 1925250
    },
    {
     "items": [
@@ -491,14 +496,14 @@
    {
     "items": [
      {
+      "name": "Bò Húc",
+      "qty": 9,
+      "revenue": 153000
+     },
+     {
       "name": "Number One",
       "qty": 7,
       "revenue": 112000
-     },
-     {
-      "name": "Bò Húc",
-      "qty": 6,
-      "revenue": 102000
      },
      {
       "name": "Latte Socola",
@@ -511,6 +516,16 @@
       "revenue": 64000
      },
      {
+      "name": "Nước Lọc",
+      "qty": 6,
+      "revenue": 60000
+     },
+     {
+      "name": "Trà C2",
+      "qty": 3,
+      "revenue": 45000
+     },
+     {
       "name": "O độ",
       "qty": 3,
       "revenue": 45000
@@ -521,19 +536,9 @@
       "revenue": 45000
      },
      {
-      "name": "Nước Lọc",
-      "qty": 4,
-      "revenue": 40000
-     },
-     {
       "name": "Latte Trà Sữa",
       "qty": 2,
       "revenue": 32000
-     },
-     {
-      "name": "Trà C2",
-      "qty": 2,
-      "revenue": 30000
      },
      {
       "name": "Warriod Dâu",
@@ -546,6 +551,11 @@
       "revenue": 20000
      },
      {
+      "name": "Trà Vải Joco",
+      "qty": 1,
+      "revenue": 15000
+     },
+     {
       "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000
@@ -554,16 +564,11 @@
       "name": "Latte Mãng Cầu",
       "qty": 1,
       "revenue": 15000
-     },
-     {
-      "name": "Trà Vải Joco",
-      "qty": 1,
-      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 44,
-    "revenue": 661000
+    "qty": 50,
+    "revenue": 747000
    },
    {
     "items": [
@@ -573,19 +578,19 @@
       "revenue": 150000
      },
      {
+      "name": "Thăng Long",
+      "qty": 4,
+      "revenue": 80000
+     },
+     {
       "name": "Saigon Bạc",
       "qty": 2,
       "revenue": 50000
-     },
-     {
-      "name": "Thăng Long",
-      "qty": 2,
-      "revenue": 40000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 9,
-    "revenue": 240000
+    "qty": 11,
+    "revenue": 280000
    },
    {
     "items": [
