@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 0,
-  "items": 0,
-  "revenue": 0
+  "invoices": 1,
+  "items": 1,
+  "revenue": 56000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -139,31 +139,31 @@
    },
    {
     "date": "30/12",
-    "revenue": 1761500
+    "revenue": 1817500
    }
   ],
-  "invoices": 1324,
+  "invoices": 1325,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 30/12/2026",
-  "revenue": 118363750
+  "revenue": 118419750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 19:40–19:41 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 1.761.500đ/21 HĐ/55 món (tiền hàng 1.761.500đ, giảm giá 0đ); Ca 1 đã chốt 1.761.500đ/21 HĐ/55 món, Ca 2 chưa có HĐ sau 19:00 (HĐ cuối #2400005811 lúc 18:40). Chưa hoàn tất 4 đơn/74.000đ tại bàn (tải lại + cuộn widget 19:41); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 118.363.750đ/1.324 HĐ đến 30/12.",
+ "source_note": "Quét live 20:00–20:02 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 1.817.500đ/22 HĐ/56 món (tiền hàng 1.817.500đ, giảm giá 0đ); Ca 1 đã chốt 1.761.500đ/21 HĐ/55 món, Ca 2 56.000đ/1 HĐ/1 món (HĐ #2400005812 lúc 19:56, Hoàng Hà). Chưa hoàn tất 4 đơn/197.250đ tại bàn (tải lại + cuộn widget 20:01); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 118.419.750đ/1.325 HĐ đến 30/12.",
  "totals": {
-  "invoices": 21,
-  "items": 55,
-  "revenue": 1761500
+  "invoices": 22,
+  "items": 56,
+  "revenue": 1817500
  },
  "unpaid": {
-  "checked_at": "19:41 ngày 30/12/2026",
+  "checked_at": "20:01 ngày 30/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 4,
-     "total": 74000
+     "total": 197250
     },
     {
      "channel": "Mang đi",
@@ -182,10 +182,10 @@
     }
    ],
    "count": 4,
-   "total": 74000
+   "total": 197250
   }
  },
- "updated_label": "Quét live 19:41 ngày 30/12/2026",
+ "updated_label": "Quét live 20:01 ngày 30/12/2026",
  "views": {
   "ca1": [
    {
@@ -331,14 +331,27 @@
     "revenue": 30000
    }
   ],
-  "ca2": [],
+  "ca2": [
+   {
+    "items": [
+     {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 56000
+     }
+    ],
+    "name": "Giờ chơi",
+    "qty": 1,
+    "revenue": 56000
+   }
+  ],
   "ca_ngay": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 11,
-      "revenue": 610000
+      "qty": 12,
+      "revenue": 666000
      },
      {
       "name": "Giờ Vip",
@@ -347,8 +360,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 14,
-    "revenue": 893500
+    "qty": 15,
+    "revenue": 949500
    },
    {
     "items": [
