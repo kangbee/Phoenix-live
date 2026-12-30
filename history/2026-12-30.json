@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 5,
-  "items": 10,
-  "revenue": 325000
+  "invoices": 6,
+  "items": 16,
+  "revenue": 504000
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-30",
  "day_label": "Thứ tư, 30/12/2026",
  "drinks": {
-  "qty": 3,
-  "revenue": 48000
+  "qty": 7,
+  "revenue": 122000
  },
  "month": {
   "daily": [
@@ -139,31 +139,31 @@
    },
    {
     "date": "30/12",
-    "revenue": 325000
+    "revenue": 504000
    }
   ],
-  "invoices": 1308,
+  "invoices": 1309,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 30/12/2026",
-  "revenue": 116927250
+  "revenue": 117106250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 13:43–13:45 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 325.000đ/5 HĐ/10 món (tiền hàng 325.000đ, giảm giá 0đ), Ca 1 325.000đ/5 HĐ, Ca 2 chưa bắt đầu; tăng 80.000đ/1 HĐ/2 món so với 13:12. Chưa hoàn tất 4 đơn/315.000đ tại bàn (tải lại + cuộn widget 13:45); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 116.927.250đ/1.308 HĐ đến 30/12.",
+ "source_note": "Quét live 14:00–14:04 ngày 30/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 30/12: 504.000đ/6 HĐ/16 món (tiền hàng 504.000đ, giảm giá 0đ), Ca 1 504.000đ/6 HĐ, Ca 2 chưa bắt đầu; tăng 179.000đ/1 HĐ/6 món so với 13:45. Chưa hoàn tất 6 đơn/389.750đ tại bàn (tải lại + cuộn widget 14:03); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 117.106.250đ/1.309 HĐ đến 30/12.",
  "totals": {
-  "invoices": 5,
-  "items": 10,
-  "revenue": 325000
+  "invoices": 6,
+  "items": 16,
+  "revenue": 504000
  },
  "unpaid": {
-  "checked_at": "13:45 ngày 30/12/2026",
+  "checked_at": "14:03 ngày 30/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 315000
+     "count": 6,
+     "total": 389750
     },
     {
      "channel": "Mang đi",
@@ -181,11 +181,11 @@
      "total": 0
     }
    ],
-   "count": 4,
-   "total": 315000
+   "count": 6,
+   "total": 389750
   }
  },
- "updated_label": "Quét live 13:45 ngày 30/12/2026",
+ "updated_label": "Quét live 14:03 ngày 30/12/2026",
  "views": {
   "ca1": [
    {
@@ -197,13 +197,13 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 136000
+      "qty": 4,
+      "revenue": 226000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 4,
-    "revenue": 190000
+    "qty": 5,
+    "revenue": 280000
    },
    {
     "items": [
@@ -233,11 +233,26 @@
       "name": "Latte Trà Sữa",
       "qty": 1,
       "revenue": 16000
+     },
+     {
+      "name": "Coca Lon",
+      "qty": 2,
+      "revenue": 34000
+     },
+     {
+      "name": "Fanta Lon",
+      "qty": 1,
+      "revenue": 25000
+     },
+     {
+      "name": "Sữa Chua Uống",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 48000
+    "qty": 7,
+    "revenue": 122000
    },
    {
     "items": [
@@ -245,11 +260,16 @@
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000
+     },
+     {
+      "name": "Thuốc lá 3 số",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 30000
+    "qty": 2,
+    "revenue": 45000
    },
    {
     "items": [
@@ -275,13 +295,13 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 136000
+      "qty": 4,
+      "revenue": 226000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 4,
-    "revenue": 190000
+    "qty": 5,
+    "revenue": 280000
    },
    {
     "items": [
@@ -311,11 +331,26 @@
       "name": "Latte Trà Sữa",
       "qty": 1,
       "revenue": 16000
+     },
+     {
+      "name": "Coca Lon",
+      "qty": 2,
+      "revenue": 34000
+     },
+     {
+      "name": "Fanta Lon",
+      "qty": 1,
+      "revenue": 25000
+     },
+     {
+      "name": "Sữa Chua Uống",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 48000
+    "qty": 7,
+    "revenue": 122000
    },
    {
     "items": [
@@ -323,11 +358,16 @@
       "name": "Saigon Dưa Lưới",
       "qty": 1,
       "revenue": 30000
+     },
+     {
+      "name": "Thuốc lá 3 số",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 1,
-    "revenue": 30000
+    "qty": 2,
+    "revenue": 45000
    },
    {
     "items": [
