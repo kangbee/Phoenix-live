@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 2,
-  "items": 6,
-  "revenue": 156750
+  "invoices": 3,
+  "items": 7,
+  "revenue": 166750
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2026-12-31",
  "day_label": "Thứ năm, 31/12/2026",
  "drinks": {
-  "qty": 2,
-  "revenue": 26000
+  "qty": 3,
+  "revenue": 36000
  },
  "month": {
   "daily": [
@@ -143,24 +143,24 @@
    },
    {
     "date": "31/12",
-    "revenue": 156750
+    "revenue": 166750
    }
   ],
-  "invoices": 1345,
+  "invoices": 1346,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 31/12/2026",
-  "revenue": 120173250
+  "revenue": 120183250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:00–11:02 ngày 31/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 31/12: 156.750đ/2 HĐ/6 món, Ca 1 156.750đ/2 HĐ, Ca 2 chưa bắt đầu; tiền hàng 156.750đ, giảm giá 0đ, tăng 60.000đ/1 HĐ/2 món so với 10:43. Chưa hoàn tất 0 đơn (tải lại + cuộn widget 11:02); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 120.173.250đ/1.345 HĐ (đến 31/12).",
+ "source_note": "Quét live 11:31–11:34 ngày 31/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 31/12: 166.750đ/3 HĐ/7 món, Ca 1 166.750đ/3 HĐ, Ca 2 chưa bắt đầu; tiền hàng 166.750đ, giảm giá 0đ, tăng 10.000đ/1 HĐ/1 món so với 11:02. Chưa hoàn tất 0 đơn (tải lại + cuộn widget 11:33); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 120.183.250đ/1.346 HĐ (đến 31/12).",
  "totals": {
-  "invoices": 2,
-  "items": 6,
-  "revenue": 156750
+  "invoices": 3,
+  "items": 7,
+  "revenue": 166750
  },
  "unpaid": {
-  "checked_at": "11:02 ngày 31/12/2026",
+  "checked_at": "11:33 ngày 31/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -189,7 +189,7 @@
    "total": 0
   }
  },
- "updated_label": "Quét live 11:02 ngày 31/12/2026",
+ "updated_label": "Quét live 11:34 ngày 31/12/2026",
  "views": {
   "ca1": [
    {
@@ -225,13 +225,13 @@
      },
      {
       "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
+      "qty": 2,
+      "revenue": 20000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 26000
+    "qty": 3,
+    "revenue": 36000
    },
    {
     "items": [
@@ -293,13 +293,13 @@
      },
      {
       "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
+      "qty": 2,
+      "revenue": 20000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 26000
+    "qty": 3,
+    "revenue": 36000
    },
    {
     "items": [
