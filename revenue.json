@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 22,
-  "items": 48,
-  "revenue": 1757000
+  "invoices": 24,
+  "items": 52,
+  "revenue": 1877250
  },
  "ca2": {
   "closed": false,
@@ -143,31 +143,31 @@
    },
    {
     "date": "31/12",
-    "revenue": 1757000
+    "revenue": 1877250
    }
   ],
-  "invoices": 1365,
+  "invoices": 1367,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 31/12/2026",
-  "revenue": 121773500
+  "revenue": 121893750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:00–17:01 ngày 31/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 31/12: 1.757.000đ/22 HĐ/48 món, Ca 1 1.757.000đ/22 HĐ, Ca 2 chưa bắt đầu; tiền hàng 1.757.000đ, giảm giá 0đ, tăng 129.000đ/1 HĐ/4 món so với 16:41 (HĐ #2400005852 khớp, phí phòng 27.000đ gộp vào Giờ Thường). Chưa hoàn tất 7 đơn/587.000đ Tại bàn (tải lại + cuộn widget 17:01); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 121.773.500đ/1.365 HĐ (đến 31/12).",
+ "source_note": "Quét live 17:15–17:17 ngày 31/12/2026 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 31/12: 1.877.250đ/24 HĐ/52 món, Ca 1 1.877.250đ/24 HĐ, Ca 2 chưa bắt đầu; tiền hàng 1.877.250đ, giảm giá 0đ, tăng 120.250đ/2 HĐ/4 món so với 17:01 (HĐ #2400005853 76.250đ lúc 17:02, #2400005854 44.000đ lúc 17:16). Chưa hoàn tất 5 đơn/572.250đ Tại bàn (tải lại + cuộn widget 17:17); chờ xác nhận/ghi nợ 0. Tháng 12 lũy kế 121.893.750đ/1.367 HĐ (đến 31/12).",
  "totals": {
-  "invoices": 22,
-  "items": 48,
-  "revenue": 1757000
+  "invoices": 24,
+  "items": 52,
+  "revenue": 1877250
  },
  "unpaid": {
-  "checked_at": "17:01 ngày 31/12/2026",
+  "checked_at": "17:17 ngày 31/12/2026",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 7,
-     "total": 587000
+     "count": 5,
+     "total": 572250
     },
     {
      "channel": "Mang đi",
@@ -185,29 +185,29 @@
      "total": 0
     }
    ],
-   "count": 7,
-   "total": 587000
+   "count": 5,
+   "total": 572250
   }
  },
- "updated_label": "Quét live 17:01 ngày 31/12/2026",
+ "updated_label": "Quét live 17:17 ngày 31/12/2026",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 511000
+      "qty": 8,
+      "revenue": 513000
      },
      {
       "name": "Giờ Vip",
-      "qty": 7,
-      "revenue": 468000
+      "qty": 9,
+      "revenue": 578250
      }
     ],
     "name": "Giờ chơi",
-    "qty": 14,
-    "revenue": 979000
+    "qty": 17,
+    "revenue": 1091250
    },
    {
     "items": [
@@ -324,13 +324,13 @@
      },
      {
       "name": "Bimbim Oishi",
-      "qty": 1,
-      "revenue": 8000
+      "qty": 2,
+      "revenue": 16000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 2,
-    "revenue": 23000
+    "qty": 3,
+    "revenue": 31000
    },
    {
     "items": [
@@ -356,18 +356,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 7,
-      "revenue": 511000
+      "qty": 8,
+      "revenue": 513000
      },
      {
       "name": "Giờ Vip",
-      "qty": 7,
-      "revenue": 468000
+      "qty": 9,
+      "revenue": 578250
      }
     ],
     "name": "Giờ chơi",
-    "qty": 14,
-    "revenue": 979000
+    "qty": 17,
+    "revenue": 1091250
    },
    {
     "items": [
@@ -484,13 +484,13 @@
      },
      {
       "name": "Bimbim Oishi",
-      "qty": 1,
-      "revenue": 8000
+      "qty": 2,
+      "revenue": 16000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 2,
-    "revenue": 23000
+    "qty": 3,
+    "revenue": 31000
    },
    {
     "items": [
