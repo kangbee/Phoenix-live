@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 35,
-  "items": 128,
-  "revenue": 4036000
+  "invoices": 36,
+  "items": 129,
+  "revenue": 4054000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -143,31 +143,31 @@
    },
    {
     "date": "31/12",
-    "revenue": 6764500
+    "revenue": 6782500
    }
   ],
-  "invoices": 1409,
+  "invoices": 1410,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 31/12/2026",
-  "revenue": 126781000
+  "revenue": 126799000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 03:05–03:09 ngày 01/01/2027: ngày vận hành 31/12/2026 tổng 6.764.500đ/66 HĐ/206 món, giảm giá 0đ, tăng 561.000đ/+2 HĐ/+13 món so với quét 02:33 (Ca 1 đã chốt 2.728.500đ/31 HĐ/78 món; Ca 2 4.036.000đ/35 HĐ/128 món, hóa đơn cuối #2400005896 lúc 02:48). Chưa hoàn tất 4 đơn/592.250đ tại bàn lúc 03:07; chờ xác nhận/ghi nợ 0. Tháng 12/2026 126.781.000đ/1.409 HĐ.",
+ "source_note": "Quét live 03:20–03:22 ngày 01/01/2027: ngày vận hành 31/12/2026 tổng 6.782.500đ/67 HĐ/207 món, giảm giá 0đ, tăng 18.000đ/+1 HĐ/+1 món so với quét 03:09 (Ca 1 đã chốt 2.728.500đ/31 HĐ/78 món; Ca 2 4.054.000đ/36 HĐ/129 món, hóa đơn cuối #2400005897 lúc 03:12). Chưa hoàn tất 3 đơn/590.250đ tại bàn lúc 03:21; chờ xác nhận/ghi nợ 0. Tháng 12/2026 126.799.000đ/1.410 HĐ.",
  "totals": {
-  "invoices": 66,
-  "items": 206,
-  "revenue": 6764500
+  "invoices": 67,
+  "items": 207,
+  "revenue": 6782500
  },
  "unpaid": {
-  "checked_at": "03:07 ngày 01/01/2027",
+  "checked_at": "03:21 ngày 01/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 592250
+     "count": 3,
+     "total": 590250
     },
     {
      "channel": "Mang đi",
@@ -185,11 +185,11 @@
      "total": 0
     }
    ],
-   "count": 4,
-   "total": 592250
+   "count": 3,
+   "total": 590250
   }
  },
- "updated_label": "Quét live 03:09 ngày 01/01/2027",
+ "updated_label": "Quét live 03:22 ngày 01/01/2027",
  "views": {
   "ca1": [
    {
@@ -365,13 +365,13 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 14,
-      "revenue": 1114750
+      "qty": 15,
+      "revenue": 1132750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 32,
-    "revenue": 2488000
+    "qty": 33,
+    "revenue": 2506000
    },
    {
     "items": [
@@ -577,13 +577,13 @@
      },
      {
       "name": "Giờ Thường",
-      "qty": 24,
-      "revenue": 1884750
+      "qty": 25,
+      "revenue": 1902750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 52,
-    "revenue": 3901500
+    "qty": 53,
+    "revenue": 3919500
    },
    {
     "items": [
