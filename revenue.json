@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 24,
-  "items": 65,
-  "revenue": 1942750
+  "invoices": 27,
+  "items": 89,
+  "revenue": 2766750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2026-12-31",
  "day_label": "Thứ năm, 31/12/2026",
  "drinks": {
-  "qty": 59,
-  "revenue": 827000
+  "qty": 74,
+  "revenue": 1077000
  },
  "month": {
   "daily": [
@@ -143,31 +143,31 @@
    },
    {
     "date": "31/12",
-    "revenue": 4671250
+    "revenue": 5495250
    }
   ],
-  "invoices": 1398,
+  "invoices": 1401,
   "label": "Tháng 12/2026 lũy kế",
   "note": "Tính đến hết ngày vận hành 31/12/2026",
-  "revenue": 124687750
+  "revenue": 125511750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:05–00:09 ngày 01/01/2027: ngày vận hành 31/12/2026 tổng 4.671.250đ/55 HĐ/143 món, giảm giá 0đ, tăng 250.000đ/+2 HĐ/+8 món so với quét 23:32 ngày 31/12 (Ca 1 đã chốt 2.728.500đ/31 HĐ/78 món; Ca 2 1.942.750đ/24 HĐ/65 món). Chưa hoàn tất 9 đơn/1.495.750đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 12/2026 124.687.750đ/1.398 HĐ.",
+ "source_note": "Quét live 00:21–00:32 ngày 01/01/2027: ngày vận hành 31/12/2026 tổng 5.495.250đ/58 HĐ/167 món, giảm giá 0đ, tăng 824.000đ/+3 HĐ/+24 món so với quét 00:09 (Ca 1 đã chốt 2.728.500đ/31 HĐ/78 món; Ca 2 2.766.750đ/27 HĐ/89 món). Chưa hoàn tất 7 đơn/846.000đ tại bàn lúc 00:27; chờ xác nhận/ghi nợ 0. Tháng 12/2026 125.511.750đ/1.401 HĐ.",
  "totals": {
-  "invoices": 55,
-  "items": 143,
-  "revenue": 4671250
+  "invoices": 58,
+  "items": 167,
+  "revenue": 5495250
  },
  "unpaid": {
-  "checked_at": "00:09 ngày 01/01/2027",
+  "checked_at": "00:27 ngày 01/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 9,
-     "total": 1495750
+     "count": 7,
+     "total": 846000
     },
     {
      "channel": "Mang đi",
@@ -185,11 +185,11 @@
      "total": 0
     }
    ],
-   "count": 9,
-   "total": 1495750
+   "count": 7,
+   "total": 846000
   }
  },
- "updated_label": "Quét live 00:09 ngày 01/01/2027",
+ "updated_label": "Quét live 00:32 ngày 01/01/2027",
  "views": {
   "ca1": [
    {
@@ -359,26 +359,31 @@
    {
     "items": [
      {
-      "name": "Giờ Thường",
-      "qty": 10,
-      "revenue": 642000
+      "name": "Giờ Vip",
+      "qty": 14,
+      "revenue": 975000
      },
      {
-      "name": "Giờ Vip",
-      "qty": 12,
-      "revenue": 639750
+      "name": "Giờ Thường",
+      "qty": 11,
+      "revenue": 720750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 22,
-    "revenue": 1281750
+    "qty": 25,
+    "revenue": 1695750
    },
    {
     "items": [
      {
       "name": "Bò Húc",
+      "qty": 15,
+      "revenue": 255000
+     },
+     {
+      "name": "Nutri Dâu",
       "qty": 5,
-      "revenue": 85000
+      "revenue": 80000
      },
      {
       "name": "Nước Lọc",
@@ -467,11 +472,16 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 28,
-    "revenue": 395000
+    "qty": 43,
+    "revenue": 645000
    },
    {
     "items": [
+     {
+      "name": "SG Dưa Lưới",
+      "qty": 6,
+      "revenue": 180000
+     },
      {
       "name": "Thăng Long",
       "qty": 3,
@@ -483,19 +493,14 @@
       "revenue": 50000
      },
      {
-      "name": "SG Dưa Lưới",
-      "qty": 1,
-      "revenue": 30000
-     },
-     {
       "name": "Camel",
       "qty": 1,
       "revenue": 16000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 7,
-    "revenue": 156000
+    "qty": 12,
+    "revenue": 306000
    },
    {
     "items": [
@@ -527,33 +532,38 @@
       "revenue": 58000
      },
      {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000
+     },
+     {
       "name": "Bật Lửa",
       "qty": 1,
       "revenue": 5000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 3,
-    "revenue": 63000
+    "qty": 4,
+    "revenue": 73000
    }
   ],
   "ca_ngay": [
    {
     "items": [
      {
-      "name": "Giờ Thường",
-      "qty": 20,
-      "revenue": 1412000
+      "name": "Giờ Vip",
+      "qty": 24,
+      "revenue": 1618500
      },
      {
-      "name": "Giờ Vip",
-      "qty": 22,
-      "revenue": 1283250
+      "name": "Giờ Thường",
+      "qty": 21,
+      "revenue": 1490750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 42,
-    "revenue": 2695250
+    "qty": 45,
+    "revenue": 3109250
    },
    {
     "items": [
@@ -570,14 +580,19 @@
    {
     "items": [
      {
+      "name": "Bò Húc",
+      "qty": 17,
+      "revenue": 289000
+     },
+     {
       "name": "Nước Lọc",
       "qty": 13,
       "revenue": 130000
      },
      {
-      "name": "Bò Húc",
-      "qty": 7,
-      "revenue": 119000
+      "name": "Nutri Dâu",
+      "qty": 5,
+      "revenue": 80000
      },
      {
       "name": "O độ",
@@ -686,15 +701,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 59,
-    "revenue": 827000
+    "qty": 74,
+    "revenue": 1077000
    },
    {
     "items": [
      {
       "name": "SG Dưa Lưới",
-      "qty": 4,
-      "revenue": 120000
+      "qty": 9,
+      "revenue": 270000
      },
      {
       "name": "Thăng Long",
@@ -713,8 +728,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 13,
-    "revenue": 311000
+    "qty": 18,
+    "revenue": 461000
    },
    {
     "items": [
@@ -749,11 +764,16 @@
       "name": "Bật Lửa",
       "qty": 3,
       "revenue": 15000
+     },
+     {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 7,
-    "revenue": 131000
+    "qty": 8,
+    "revenue": 141000
    }
   ]
  }
