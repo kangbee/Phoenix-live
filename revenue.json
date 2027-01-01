@@ -33,14 +33,14 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 04:15 ngày 02/01/2027 (chỉ đọc; phiên còn hiệu lực, số live/tách ca 04:11-04:14, hóa đơn mới 04:13, widget/tab HĐ 04:13-04:15). Ngày vận hành 01/01/2027: 7.442.000đ/77 HĐ/197 món (tăng 90.500đ/+1 HĐ/+4 món so với 03:23, HĐ 2400005978), Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 3.626.500đ/39 HĐ/104 món; tiền hàng 7.442.000đ, giảm giá 0đ. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 7.442.000đ/77 HĐ.",
+ "source_note": "Quét live 04:20 ngày 02/01/2027 (chỉ đọc; phiên còn hiệu lực, số live 04:18, tách ca/mặt hàng 04:19-04:20, widget/tab HĐ 04:20). Ngày vận hành 01/01/2027: 7.442.000đ/77 HĐ/197 món, không đổi so với 04:15; Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 3.626.500đ/39 HĐ/104 món; tiền hàng 7.442.000đ, giảm giá 0đ. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 7.442.000đ/77 HĐ.",
  "totals": {
   "invoices": 77,
   "items": 197,
   "revenue": 7442000
  },
  "unpaid": {
-  "checked_at": "04:15 ngày 02/01/2027",
+  "checked_at": "04:20 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -69,7 +69,7 @@
    "total": 0
   }
  },
- "updated_label": "Quét live 04:15 ngày 02/01/2027",
+ "updated_label": "Quét live 04:20 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
