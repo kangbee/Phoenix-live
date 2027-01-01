@@ -1,6 +1,6 @@
 {
  "ca1": {
-  "closed": false,
+  "closed": true,
   "invoices": 38,
   "items": 93,
   "revenue": 3815500
@@ -33,21 +33,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 18:22 ngày 01/01/2027 (chỉ đọc; số live 18:20-18:21, widget/tab HĐ 18:22). Ngày vận hành 01/01/2027: 3.815.500đ/38 HĐ/93 món, Ca 1 3.815.500đ/38 HĐ, Ca 2 chưa bắt đầu; tiền hàng 3.815.500đ, giảm giá 0đ, tiền mặt 3.815.500đ, không đổi so với 18:07, không có HĐ mới sau 2400005939. Chưa hoàn tất 2 đơn/67.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 3.815.500đ/38 HĐ.",
+ "source_note": "Chốt Ca 1 19:15 ngày 01/01/2027: Ca 1 3.815.500đ/38 HĐ/93 món; giảm giá/hủy 0, toàn tiền mặt. Ca 2 hoàn tất sau 19:00: 0đ. Chưa hoàn tất 4 đơn/174.250đ tại bàn chuyển Ca 2; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 3.815.500đ/38 HĐ.",
  "totals": {
   "invoices": 38,
   "items": 93,
   "revenue": 3815500
  },
  "unpaid": {
-  "checked_at": "18:22 ngày 01/01/2027",
+  "checked_at": "19:15 ngày 01/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 2,
-     "total": 67000
+     "count": 4,
+     "total": 174250
     },
     {
      "channel": "Mang đi",
@@ -65,11 +65,11 @@
      "total": 0
     }
    ],
-   "count": 2,
-   "total": 67000
+   "count": 4,
+   "total": 174250
   }
  },
- "updated_label": "Quét live 18:22 ngày 01/01/2027",
+ "updated_label": "Chốt Ca 1 19:15 ngày 01/01/2027",
  "views": {
   "ca1": [
    {
