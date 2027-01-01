@@ -7,47 +7,47 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 31,
-  "items": 71,
-  "revenue": 2275500
+  "invoices": 32,
+  "items": 79,
+  "revenue": 2647500
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2027-01-01",
  "day_label": "Thứ sáu, 01/01/2027",
  "drinks": {
-  "qty": 69,
-  "revenue": 1020000
+  "qty": 74,
+  "revenue": 1098000
  },
  "month": {
   "daily": [
    {
     "date": "01/01",
-    "revenue": 6091000
+    "revenue": 6463000
    }
   ],
-  "invoices": 69,
+  "invoices": 70,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 01/01/2027",
-  "revenue": 6091000
+  "revenue": 6463000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:12 ngày 02/01/2027 (chỉ đọc; số live 01:10, tách ca/mặt hàng 01:11–01:12, widget/tab HĐ 01:12). Ngày vận hành 01/01/2027: 6.091.000đ/69 HĐ/164 món, không đổi so với 00:30; Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 2.275.500đ/31 HĐ/71 món; tiền hàng 6.091.000đ, giảm giá 0đ. Tên món báo cáo mặt hàng lệch hệ tên đã nạp dù tổng khớp nên giữ tên cũ, không nạp đè. Chưa hoàn tất 6 đơn/739.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 6.091.000đ/69 HĐ.",
+ "source_note": "Quét live 01:43 ngày 02/01/2027 (chỉ đọc; đăng nhập lại Sapo SSO 01:40, số live 01:41, tách ca/mặt hàng 01:42, widget/tab HĐ 01:43). Ngày vận hành 01/01/2027: 6.463.000đ/70 HĐ/172 món (tăng 372.000đ/+1 HĐ/+8 món so với 01:12), Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 2.647.500đ/32 HĐ/79 món; tiền hàng 6.463.000đ, giảm giá 0đ. Chưa hoàn tất 5 đơn/451.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 6.463.000đ/70 HĐ.",
  "totals": {
-  "invoices": 69,
-  "items": 164,
-  "revenue": 6091000
+  "invoices": 70,
+  "items": 172,
+  "revenue": 6463000
  },
  "unpaid": {
-  "checked_at": "01:12 ngày 02/01/2027",
+  "checked_at": "01:43 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 6,
-     "total": 739250
+     "count": 5,
+     "total": 451250
     },
     {
      "channel": "Mang đi",
@@ -65,11 +65,11 @@
      "total": 0
     }
    ],
-   "count": 6,
-   "total": 739250
+   "count": 5,
+   "total": 451250
   }
  },
- "updated_label": "Quét live 01:12 ngày 02/01/2027",
+ "updated_label": "Quét live 01:43 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
@@ -218,8 +218,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 15,
-      "revenue": 800000
+      "qty": 16,
+      "revenue": 1054000
      },
      {
       "name": "Giờ Vip",
@@ -228,15 +228,15 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 25,
-    "revenue": 1479500
+    "qty": 26,
+    "revenue": 1733500
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 6,
-      "revenue": 102000
+      "qty": 10,
+      "revenue": 170000
      },
      {
       "name": "Number One",
@@ -249,14 +249,14 @@
       "revenue": 60000
      },
      {
+      "name": "Nước Lọc",
+      "qty": 4,
+      "revenue": 40000
+     },
+     {
       "name": "Boncha Yuzu",
       "qty": 2,
       "revenue": 32000
-     },
-     {
-      "name": "Nước Lọc",
-      "qty": 3,
-      "revenue": 30000
      },
      {
       "name": "Trà Vải Joco",
@@ -305,15 +305,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 31,
-    "revenue": 457000
+    "qty": 36,
+    "revenue": 535000
    },
    {
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 3,
-      "revenue": 60000
+      "qty": 5,
+      "revenue": 100000
      },
      {
       "name": "SG Dưa Lưới",
@@ -327,8 +327,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 5,
-    "revenue": 115000
+    "qty": 7,
+    "revenue": 155000
    },
    {
     "items": [
@@ -365,8 +365,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 40,
-      "revenue": 2320000
+      "qty": 41,
+      "revenue": 2574000
      },
      {
       "name": "Giờ Vip",
@@ -375,15 +375,15 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 64,
-    "revenue": 4417000
+    "qty": 65,
+    "revenue": 4671000
    },
    {
     "items": [
      {
       "name": "Bò Húc",
-      "qty": 16,
-      "revenue": 272000
+      "qty": 20,
+      "revenue": 340000
      },
      {
       "name": "Number One",
@@ -392,8 +392,8 @@
      },
      {
       "name": "Nước Lọc",
-      "qty": 10,
-      "revenue": 100000
+      "qty": 11,
+      "revenue": 110000
      },
      {
       "name": "Latte Socola",
@@ -472,15 +472,15 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 69,
-    "revenue": 1020000
+    "qty": 74,
+    "revenue": 1098000
    },
    {
     "items": [
      {
       "name": "Thăng Long",
-      "qty": 6,
-      "revenue": 120000
+      "qty": 8,
+      "revenue": 160000
      },
      {
       "name": "SG Bạc",
@@ -494,8 +494,8 @@
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 13,
-    "revenue": 310000
+    "qty": 15,
+    "revenue": 350000
    },
    {
     "items": [
