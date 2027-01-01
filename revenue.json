@@ -23,19 +23,19 @@
   "daily": [],
   "invoices": 0,
   "label": "Tháng 01/2027 lũy kế",
-  "note": "Chưa phát sinh doanh thu tính đến 08:02 ngày 01/01/2027",
+  "note": "Chưa phát sinh doanh thu tính đến 08:17 ngày 01/01/2027",
   "revenue": 0
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 08:00–08:02 ngày 01/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 01/01/2027 vẫn 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh, Ca 2 chưa bắt đầu; tiền hàng 0đ, giảm giá 0đ, không đổi so với 07:42. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 0đ/0 HĐ.",
+ "source_note": "Quét live 08:15–08:17 ngày 01/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 01/01/2027 vẫn 0đ/0 HĐ/0 món, Ca 1 chưa phát sinh, Ca 2 chưa bắt đầu; tiền hàng 0đ, giảm giá 0đ, không đổi so với 08:02. Chưa hoàn tất 0 đơn/0đ (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 0đ/0 HĐ.",
  "totals": {
   "invoices": 0,
   "items": 0,
   "revenue": 0
  },
  "unpaid": {
-  "checked_at": "08:02 ngày 01/01/2027",
+  "checked_at": "08:17 ngày 01/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -64,7 +64,7 @@
    "total": 0
   }
  },
- "updated_label": "Quét live 08:02 ngày 01/01/2027",
+ "updated_label": "Quét live 08:17 ngày 01/01/2027",
  "views": {
   "ca1": [],
   "ca2": [],
