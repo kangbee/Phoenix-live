@@ -7,9 +7,9 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 32,
-  "items": 79,
-  "revenue": 2647500
+  "invoices": 33,
+  "items": 80,
+  "revenue": 2717250
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
@@ -23,31 +23,31 @@
   "daily": [
    {
     "date": "01/01",
-    "revenue": 6463000
+    "revenue": 6532750
    }
   ],
-  "invoices": 70,
+  "invoices": 71,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 01/01/2027",
-  "revenue": 6463000
+  "revenue": 6532750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 01:43 ngày 02/01/2027 (chỉ đọc; đăng nhập lại Sapo SSO 01:40, số live 01:41, tách ca/mặt hàng 01:42, widget/tab HĐ 01:43). Ngày vận hành 01/01/2027: 6.463.000đ/70 HĐ/172 món (tăng 372.000đ/+1 HĐ/+8 món so với 01:12), Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 2.647.500đ/32 HĐ/79 món; tiền hàng 6.463.000đ, giảm giá 0đ. Chưa hoàn tất 5 đơn/451.250đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 6.463.000đ/70 HĐ.",
+ "source_note": "Quét live 02:01 ngày 02/01/2027 (chỉ đọc; phiên còn hiệu lực, số live 02:00, tách ca/mặt hàng 02:00-02:01, widget/tab HĐ 02:01). Ngày vận hành 01/01/2027: 6.532.750đ/71 HĐ/173 món (tăng 69.750đ/+1 HĐ/+1 món so với 01:43), Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 2.717.250đ/33 HĐ/80 món; tiền hàng 6.532.750đ, giảm giá 0đ. Chưa hoàn tất 4 đơn/449.000đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 6.532.750đ/71 HĐ.",
  "totals": {
-  "invoices": 70,
-  "items": 172,
-  "revenue": 6463000
+  "invoices": 71,
+  "items": 173,
+  "revenue": 6532750
  },
  "unpaid": {
-  "checked_at": "01:43 ngày 02/01/2027",
+  "checked_at": "02:01 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 451250
+     "count": 4,
+     "total": 449000
     },
     {
      "channel": "Mang đi",
@@ -65,11 +65,11 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 451250
+   "count": 4,
+   "total": 449000
   }
  },
- "updated_label": "Quét live 01:43 ngày 02/01/2027",
+ "updated_label": "Quét live 02:01 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
@@ -223,13 +223,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 10,
-      "revenue": 679500
+      "qty": 11,
+      "revenue": 749250
      }
     ],
     "name": "Giờ chơi",
-    "qty": 26,
-    "revenue": 1733500
+    "qty": 27,
+    "revenue": 1803250
    },
    {
     "items": [
@@ -370,13 +370,13 @@
      },
      {
       "name": "Giờ Vip",
-      "qty": 24,
-      "revenue": 2097000
+      "qty": 25,
+      "revenue": 2166750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 65,
-    "revenue": 4671000
+    "qty": 66,
+    "revenue": 4740750
    },
    {
     "items": [
