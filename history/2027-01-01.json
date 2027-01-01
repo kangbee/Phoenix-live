@@ -7,47 +7,47 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 2,
-  "items": 6,
-  "revenue": 191000
+  "invoices": 4,
+  "items": 8,
+  "revenue": 217000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2027-01-01",
  "day_label": "Thứ sáu, 01/01/2027",
  "drinks": {
-  "qty": 41,
-  "revenue": 614000
+  "qty": 43,
+  "revenue": 640000
  },
  "month": {
   "daily": [
    {
     "date": "01/01",
-    "revenue": 4006500
+    "revenue": 4032500
    }
   ],
-  "invoices": 40,
+  "invoices": 42,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 01/01/2027",
-  "revenue": 4006500
+  "revenue": 4032500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:00 ngày 01/01/2027 (chỉ đọc; số live 20:01, widget/tab HĐ 20:03). Ngày vận hành 01/01/2027: 4.006.500đ/40 HĐ/99 món không đổi so với 19:40, Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 191.000đ/2 HĐ/6 món; tiền hàng 4.006.500đ, giảm giá/hủy/hoàn 0đ, tiền mặt 4.006.500đ, PTTT khác 0đ. Chưa hoàn tất 11 đơn/416.750đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 4.006.500đ/40 HĐ.",
+ "source_note": "Quét live 20:22 ngày 01/01/2027 (chỉ đọc; số live 20:23–20:24, widget/tab HĐ 20:26). Ngày vận hành 01/01/2027: 4.032.500đ/42 HĐ/101 món không đổi so với 20:15, Ca 1 3.815.500đ/38 HĐ/93 món, Ca 2 217.000đ/4 HĐ/8 món; tiền hàng 4.032.500đ, giảm giá/hủy/hoàn 0đ, tiền mặt 4.032.500đ, PTTT khác 0đ. Chưa hoàn tất 11 đơn/604.500đ tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 4.032.500đ/42 HĐ.",
  "totals": {
-  "invoices": 40,
-  "items": 99,
-  "revenue": 4006500
+  "invoices": 42,
+  "items": 101,
+  "revenue": 4032500
  },
  "unpaid": {
-  "checked_at": "20:03 ngày 01/01/2027",
+  "checked_at": "20:26 ngày 01/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 416750
+     "total": 604500
     },
     {
      "channel": "Mang đi",
@@ -66,10 +66,10 @@
     }
    ],
    "count": 11,
-   "total": 416750
+   "total": 604500
   }
  },
- "updated_label": "Quét live 20:00 ngày 01/01/2027",
+ "updated_label": "Quét live 20:22 ngày 01/01/2027",
  "views": {
   "ca1": [
    {
@@ -232,11 +232,21 @@
       "name": "Bò Húc",
       "qty": 3,
       "revenue": 51000
+     },
+     {
+      "name": "Latte Hỗn Hợp Dâu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
+      "name": "Tiền Hải Ngọt",
+      "qty": 1,
+      "revenue": 10000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 3,
-    "revenue": 51000
+    "qty": 5,
+    "revenue": 77000
    },
    {
     "items": [
@@ -302,6 +312,11 @@
       "revenue": 30000
      },
      {
+      "name": "Tiền Hải Ngọt",
+      "qty": 2,
+      "revenue": 20000
+     },
+     {
       "name": "Joco Sữa Việt Quất",
       "qty": 1,
       "revenue": 16000
@@ -322,19 +337,19 @@
       "revenue": 16000
      },
      {
+      "name": "Latte Hỗn Hợp Dâu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
       "name": "Trà Vải Joco",
       "qty": 1,
       "revenue": 15000
-     },
-     {
-      "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 41,
-    "revenue": 614000
+    "qty": 43,
+    "revenue": 640000
    },
    {
     "items": [
