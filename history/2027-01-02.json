@@ -37,21 +37,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:15–11:17 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 606.750đ/6 HĐ/17 món (tăng từ 394.250đ/4 HĐ/10 món lúc 11:01), toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 606.750đ, giảm giá 0đ, tiền mặt 606.750đ. Chưa hoàn tất 4 đơn/82.250đ Tại bàn (tải lại + cuộn widget 11:17); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 8.048.750đ/83 HĐ.",
+ "source_note": "Quét live 11:30–11:32 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 606.750đ/6 HĐ/17 món, không đổi so với 11:17, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 606.750đ, giảm giá 0đ, tiền mặt 606.750đ. Chưa hoàn tất 6 đơn/117.250đ Tại bàn (tải lại + cuộn widget 11:31, tăng từ 4 đơn/82.250đ lúc 11:17); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 8.048.750đ/83 HĐ.",
  "totals": {
   "invoices": 6,
   "items": 17,
   "revenue": 606750
  },
  "unpaid": {
-  "checked_at": "11:17 ngày 02/01/2027",
+  "checked_at": "11:31 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 4,
-     "total": 82250
+     "count": 6,
+     "total": 117250
     },
     {
      "channel": "Mang đi",
@@ -69,11 +69,11 @@
      "total": 0
     }
    ],
-   "count": 4,
-   "total": 82250
+   "count": 6,
+   "total": 117250
   }
  },
- "updated_label": "Quét live 11:17 ngày 02/01/2027",
+ "updated_label": "Quét live 11:31 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
