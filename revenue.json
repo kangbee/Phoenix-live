@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 2,
-  "items": 4,
-  "revenue": 186250
+  "invoices": 4,
+  "items": 10,
+  "revenue": 394250
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2027-01-02",
  "day_label": "Thứ bảy, 02/01/2027",
  "drinks": {
-  "qty": 1,
-  "revenue": 15000
+  "qty": 3,
+  "revenue": 46000
  },
  "month": {
   "daily": [
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 186250
+    "revenue": 394250
    }
   ],
-  "invoices": 79,
+  "invoices": 81,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 7628250
+  "revenue": 7836250
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 10:45–10:48 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 186.250đ/2 HĐ/4 món (tăng từ 83.000đ/1 HĐ/2 món lúc 10:42), toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 186.250đ, giảm giá 0đ, tiền mặt 186.250đ. Chưa hoàn tất 7 đơn/289.750đ Tại bàn (tải lại + cuộn widget 10:48); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 7.628.250đ/79 HĐ.",
+ "source_note": "Quét live 11:00–11:01 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 394.250đ/4 HĐ/10 món (tăng từ 186.250đ/2 HĐ/4 món lúc 10:48), toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 394.250đ, giảm giá 0đ, tiền mặt 394.250đ. Chưa hoàn tất 6 đơn/179.750đ Tại bàn (tải lại + cuộn widget 11:01); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 7.836.250đ/81 HĐ.",
  "totals": {
-  "invoices": 2,
-  "items": 4,
-  "revenue": 186250
+  "invoices": 4,
+  "items": 10,
+  "revenue": 394250
  },
  "unpaid": {
-  "checked_at": "10:48 ngày 02/01/2027",
+  "checked_at": "11:01 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 7,
-     "total": 289750
+     "count": 6,
+     "total": 179750
     },
     {
      "channel": "Mang đi",
@@ -69,53 +69,75 @@
      "total": 0
     }
    ],
-   "count": 7,
-   "total": 289750
+   "count": 6,
+   "total": 179750
   }
  },
- "updated_label": "Quét live 10:48 ngày 02/01/2027",
+ "updated_label": "Quét live 11:01 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
     "items": [
      {
+      "name": "Giờ Thường",
+      "qty": 3,
+      "revenue": 186000
+     },
+     {
       "name": "Giờ Vip",
       "qty": 1,
       "revenue": 74250
-     },
-     {
-      "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 68000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 142250
+    "qty": 4,
+    "revenue": 260250
    },
    {
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 1,
-      "revenue": 29000
+      "qty": 2,
+      "revenue": 58000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 1,
-    "revenue": 29000
+    "qty": 2,
+    "revenue": 58000
    },
    {
     "items": [
      {
-      "name": "Trà Đào",
+      "name": "Trà Vải Joco",
       "qty": 1,
       "revenue": 15000
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 1,
+      "revenue": 16000
      }
     ],
     "name": "Đồ Uống",
+    "qty": 3,
+    "revenue": 46000
+   },
+   {
+    "items": [
+     {
+      "name": "SG Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000
+     }
+    ],
+    "name": "Thuốc Lá",
     "qty": 1,
-    "revenue": 15000
+    "revenue": 30000
    }
   ],
   "ca2": [],
@@ -123,43 +145,65 @@
    {
     "items": [
      {
+      "name": "Giờ Thường",
+      "qty": 3,
+      "revenue": 186000
+     },
+     {
       "name": "Giờ Vip",
       "qty": 1,
       "revenue": 74250
-     },
-     {
-      "name": "Giờ Thường",
-      "qty": 1,
-      "revenue": 68000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 142250
+    "qty": 4,
+    "revenue": 260250
    },
    {
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 1,
-      "revenue": 29000
+      "qty": 2,
+      "revenue": 58000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 1,
-    "revenue": 29000
+    "qty": 2,
+    "revenue": 58000
    },
    {
     "items": [
      {
-      "name": "Trà Đào",
+      "name": "Trà Vải Joco",
       "qty": 1,
       "revenue": 15000
+     },
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 1,
+      "revenue": 16000
      }
     ],
     "name": "Đồ Uống",
+    "qty": 3,
+    "revenue": 46000
+   },
+   {
+    "items": [
+     {
+      "name": "SG Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000
+     }
+    ],
+    "name": "Thuốc Lá",
     "qty": 1,
-    "revenue": 15000
+    "revenue": 30000
    }
   ]
  }
