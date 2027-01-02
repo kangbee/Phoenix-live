@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 30,
-  "items": 74,
-  "revenue": 2866500
+  "invoices": 32,
+  "items": 76,
+  "revenue": 3056500
  },
  "ca2": {
   "closed": false,
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 2866500
+    "revenue": 3056500
    }
   ],
-  "invoices": 107,
+  "invoices": 109,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 10308500
+  "revenue": 10498500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 16:43–16:44 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc; danh sách món lạ lượt 16:42 đã loại, đọc lại đúng bộ lọc khớp đơn điệu với 16:13). Ngày vận hành 02/01/2027: 2.866.500đ/30 HĐ/74 món, tăng 396.250đ/5 HĐ/9 món so với 16:13, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 2.866.500đ, giảm giá 0đ. Chưa hoàn tất 5 đơn/297.250đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 10.308.500đ/107 HĐ.",
+ "source_note": "Quét live 17:00–17:03 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc; danh sách món generic lượt đầu đã loại, đọc lại nguyên văn khớp tổng và đơn điệu với 16:43). Ngày vận hành 02/01/2027: 3.056.500đ/32 HĐ/76 món, tăng 190.000đ/2 HĐ/2 món so với 16:43, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 3.056.500đ, giảm giá 0đ. Chưa hoàn tất 5 đơn/339.500đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 10.498.500đ/109 HĐ.",
  "totals": {
-  "invoices": 30,
-  "items": 74,
-  "revenue": 2866500
+  "invoices": 32,
+  "items": 76,
+  "revenue": 3056500
  },
  "unpaid": {
-  "checked_at": "16:44 ngày 02/01/2027",
+  "checked_at": "17:01 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 5,
-     "total": 297250
+     "total": 339500
     },
     {
      "channel": "Mang đi",
@@ -70,18 +70,18 @@
     }
    ],
    "count": 5,
-   "total": 297250
+   "total": 339500
   }
  },
- "updated_label": "Quét live 16:43 ngày 02/01/2027",
+ "updated_label": "Quét live 17:00 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 14,
-      "revenue": 984000
+      "qty": 15,
+      "revenue": 1166000
      },
      {
       "name": "Giờ Vip",
@@ -90,8 +90,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 28,
-    "revenue": 2059500
+    "qty": 29,
+    "revenue": 2241500
    },
    {
     "items": [
@@ -191,13 +191,13 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 5,
-      "revenue": 40000
+      "qty": 6,
+      "revenue": 48000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 5,
-    "revenue": 40000
+    "qty": 6,
+    "revenue": 48000
    },
    {
     "items": [
@@ -223,8 +223,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 14,
-      "revenue": 984000
+      "qty": 15,
+      "revenue": 1166000
      },
      {
       "name": "Giờ Vip",
@@ -233,8 +233,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 28,
-    "revenue": 2059500
+    "qty": 29,
+    "revenue": 2241500
    },
    {
     "items": [
@@ -334,13 +334,13 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 5,
-      "revenue": 40000
+      "qty": 6,
+      "revenue": 48000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 5,
-    "revenue": 40000
+    "qty": 6,
+    "revenue": 48000
    },
    {
     "items": [
