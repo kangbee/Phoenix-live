@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 2,
-  "items": 4,
-  "revenue": 179500
+  "invoices": 4,
+  "items": 8,
+  "revenue": 314750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2027-01-02",
  "day_label": "Thứ bảy, 02/01/2027",
  "drinks": {
-  "qty": 36,
-  "revenue": 547000
+  "qty": 38,
+  "revenue": 578000
  },
  "month": {
   "daily": [
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 4068500
+    "revenue": 4203750
    }
   ],
-  "invoices": 118,
+  "invoices": 120,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 11510500
+  "revenue": 11645750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:33 ngày 02/01/2027: ngày 4.068.500đ/41 HĐ/103 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 179.500đ/2 HĐ/4 món; giảm giá 0đ. Chưa hoàn tất 11 đơn/458.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 11.510.500đ/118 HĐ.",
+ "source_note": "Quét live 21:06 ngày 02/01/2027: ngày 4.203.750đ/43 HĐ/107 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 314.750đ/4 HĐ/8 món; giảm giá 0đ. Chưa hoàn tất 11 đơn/638.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 11.645.750đ/120 HĐ.",
  "totals": {
-  "invoices": 41,
-  "items": 103,
-  "revenue": 4068500
+  "invoices": 43,
+  "items": 107,
+  "revenue": 4203750
  },
  "unpaid": {
-  "checked_at": "20:33 ngày 02/01/2027",
+  "checked_at": "21:08 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 458000
+     "total": 638000
     },
     {
      "channel": "Mang đi",
@@ -70,10 +70,10 @@
     }
    ],
    "count": 11,
-   "total": 458000
+   "total": 638000
   }
  },
- "updated_label": "Quét live 20:33 ngày 02/01/2027",
+ "updated_label": "Quét live 21:06 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
@@ -231,17 +231,32 @@
    {
     "items": [
      {
+      "name": "Giờ Thường",
+      "qty": 1,
+      "revenue": 66000
+     },
+     {
       "name": "Giờ Vip",
-      "qty": 2,
-      "revenue": 148500
+      "qty": 3,
+      "revenue": 186750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 2,
-    "revenue": 148500
+    "qty": 4,
+    "revenue": 252750
    },
    {
     "items": [
+     {
+      "name": "ICE Trà Đào",
+      "qty": 1,
+      "revenue": 15000
+     },
+     {
+      "name": "Number One",
+      "qty": 1,
+      "revenue": 16000
+     },
      {
       "name": "Sting Vàng",
       "qty": 1,
@@ -254,8 +269,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 2,
-    "revenue": 31000
+    "qty": 4,
+    "revenue": 62000
    }
   ],
   "ca_ngay": [
@@ -263,18 +278,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 19,
-      "revenue": 1578000
+      "qty": 20,
+      "revenue": 1644000
      },
      {
       "name": "Giờ Vip",
-      "qty": 18,
-      "revenue": 1381500
+      "qty": 19,
+      "revenue": 1419750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 37,
-    "revenue": 2959500
+    "qty": 39,
+    "revenue": 3063750
    },
    {
     "items": [
@@ -322,8 +337,8 @@
      },
      {
       "name": "ICE Trà Đào",
-      "qty": 1,
-      "revenue": 15000
+      "qty": 2,
+      "revenue": 30000
      },
      {
       "name": "Nutri Dâu",
@@ -362,8 +377,8 @@
      },
      {
       "name": "Number One",
-      "qty": 1,
-      "revenue": 16000
+      "qty": 2,
+      "revenue": 32000
      },
      {
       "name": "Boncha Yuzu",
@@ -382,8 +397,8 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 36,
-    "revenue": 547000
+    "qty": 38,
+    "revenue": 578000
    },
    {
     "items": [
