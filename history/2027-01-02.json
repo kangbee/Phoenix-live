@@ -37,21 +37,21 @@
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 20:17 ngày 02/01/2027: ngày 4.068.500đ/41 HĐ/103 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 179.500đ/2 HĐ/4 món; giảm giá 0đ. Chưa hoàn tất 11 đơn/338.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 11.510.500đ/118 HĐ.",
+ "source_note": "Quét live 20:33 ngày 02/01/2027: ngày 4.068.500đ/41 HĐ/103 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 179.500đ/2 HĐ/4 món; giảm giá 0đ. Chưa hoàn tất 11 đơn/458.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 11.510.500đ/118 HĐ.",
  "totals": {
   "invoices": 41,
   "items": 103,
   "revenue": 4068500
  },
  "unpaid": {
-  "checked_at": "20:17 ngày 02/01/2027",
+  "checked_at": "20:33 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
      "count": 11,
-     "total": 338000
+     "total": 458000
     },
     {
      "channel": "Mang đi",
@@ -70,10 +70,10 @@
     }
    ],
    "count": 11,
-   "total": 338000
+   "total": 458000
   }
  },
- "updated_label": "Quét live 20:17 ngày 02/01/2027",
+ "updated_label": "Quét live 20:33 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
