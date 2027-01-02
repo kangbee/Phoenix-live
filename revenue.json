@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 32,
-  "items": 76,
-  "revenue": 3056500
+  "invoices": 33,
+  "items": 83,
+  "revenue": 3222500
  },
  "ca2": {
   "closed": false,
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 3056500
+    "revenue": 3222500
    }
   ],
-  "invoices": 109,
+  "invoices": 110,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 10498500
+  "revenue": 10664500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 17:00–17:03 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc; danh sách món generic lượt đầu đã loại, đọc lại nguyên văn khớp tổng và đơn điệu với 16:43). Ngày vận hành 02/01/2027: 3.056.500đ/32 HĐ/76 món, tăng 190.000đ/2 HĐ/2 món so với 16:43, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 3.056.500đ, giảm giá 0đ. Chưa hoàn tất 5 đơn/339.500đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 10.498.500đ/109 HĐ.",
+ "source_note": "Quét live 17:30 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 3.222.500đ/33 HĐ/83 món, tăng 166.000đ/1 HĐ/7 món so với 17:00, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 3.222.500đ, giảm giá 0đ. Chưa hoàn tất 4 đơn/177.500đ Tại bàn (tải lại + cuộn widget); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 10.664.500đ/110 HĐ.",
  "totals": {
-  "invoices": 32,
-  "items": 76,
-  "revenue": 3056500
+  "invoices": 33,
+  "items": 83,
+  "revenue": 3222500
  },
  "unpaid": {
-  "checked_at": "17:01 ngày 02/01/2027",
+  "checked_at": "17:31 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 5,
-     "total": 339500
+     "count": 4,
+     "total": 177500
     },
     {
      "channel": "Mang đi",
@@ -69,19 +69,19 @@
      "total": 0
     }
    ],
-   "count": 5,
-   "total": 339500
+   "count": 4,
+   "total": 177500
   }
  },
- "updated_label": "Quét live 17:00 ngày 02/01/2027",
+ "updated_label": "Quét live 17:30 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 15,
-      "revenue": 1166000
+      "qty": 16,
+      "revenue": 1262000
      },
      {
       "name": "Giờ Vip",
@@ -90,8 +90,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 29,
-    "revenue": 2241500
+    "qty": 30,
+    "revenue": 2337500
    },
    {
     "items": [
@@ -191,13 +191,13 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 6,
-      "revenue": 48000
+      "qty": 11,
+      "revenue": 88000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 6,
-    "revenue": 48000
+    "qty": 11,
+    "revenue": 88000
    },
    {
     "items": [
@@ -208,13 +208,13 @@
      },
      {
       "name": "SG Dưa Lưới",
-      "qty": 5,
-      "revenue": 150000
+      "qty": 6,
+      "revenue": 180000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 8,
-    "revenue": 210000
+    "qty": 9,
+    "revenue": 240000
    }
   ],
   "ca2": [],
@@ -223,8 +223,8 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 15,
-      "revenue": 1166000
+      "qty": 16,
+      "revenue": 1262000
      },
      {
       "name": "Giờ Vip",
@@ -233,8 +233,8 @@
      }
     ],
     "name": "Giờ chơi",
-    "qty": 29,
-    "revenue": 2241500
+    "qty": 30,
+    "revenue": 2337500
    },
    {
     "items": [
@@ -334,13 +334,13 @@
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 6,
-      "revenue": 48000
+      "qty": 11,
+      "revenue": 88000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 6,
-    "revenue": 48000
+    "qty": 11,
+    "revenue": 88000
    },
    {
     "items": [
@@ -351,13 +351,13 @@
      },
      {
       "name": "SG Dưa Lưới",
-      "qty": 5,
-      "revenue": 150000
+      "qty": 6,
+      "revenue": 180000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 8,
-    "revenue": 210000
+    "qty": 9,
+    "revenue": 240000
    }
   ]
  }
