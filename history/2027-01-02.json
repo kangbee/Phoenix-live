@@ -1,9 +1,9 @@
 {
  "ca1": {
   "closed": false,
-  "invoices": 6,
-  "items": 17,
-  "revenue": 606750
+  "invoices": 9,
+  "items": 23,
+  "revenue": 877500
  },
  "ca2": {
   "closed": false,
@@ -16,8 +16,8 @@
  "day": "2027-01-02",
  "day_label": "Thứ bảy, 02/01/2027",
  "drinks": {
-  "qty": 7,
-  "revenue": 108000
+  "qty": 8,
+  "revenue": 124000
  },
  "month": {
   "daily": [
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 606750
+    "revenue": 877500
    }
   ],
-  "invoices": 83,
+  "invoices": 86,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 8048750
+  "revenue": 8319500
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 11:30–11:32 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 606.750đ/6 HĐ/17 món, không đổi so với 11:17, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 606.750đ, giảm giá 0đ, tiền mặt 606.750đ. Chưa hoàn tất 6 đơn/117.250đ Tại bàn (tải lại + cuộn widget 11:31, tăng từ 4 đơn/82.250đ lúc 11:17); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 8.048.750đ/83 HĐ.",
+ "source_note": "Quét live 12:05–12:08 ngày 02/01/2027 (phiên Sapo còn hiệu lực; chỉ đọc). Ngày vận hành 02/01/2027: 877.500đ/9 HĐ/23 món, tăng 270.750đ/3 HĐ/6 món so với 11:31, toàn bộ Ca 1, Ca 2 chưa bắt đầu; tiền hàng 877.500đ, giảm giá 0đ, tiền mặt 877.500đ. Chưa hoàn tất 4 đơn/155.000đ Tại bàn (tải lại + cuộn widget 12:07); chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 8.319.500đ/86 HĐ.",
  "totals": {
-  "invoices": 6,
-  "items": 17,
-  "revenue": 606750
+  "invoices": 9,
+  "items": 23,
+  "revenue": 877500
  },
  "unpaid": {
-  "checked_at": "11:31 ngày 02/01/2027",
+  "checked_at": "12:07 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 6,
-     "total": 117250
+     "count": 4,
+     "total": 155000
     },
     {
      "channel": "Mang đi",
@@ -69,41 +69,41 @@
      "total": 0
     }
    ],
-   "count": 6,
-   "total": 117250
+   "count": 4,
+   "total": 155000
   }
  },
- "updated_label": "Quét live 11:31 ngày 02/01/2027",
+ "updated_label": "Quét live 12:05 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 240000
+      "qty": 6,
+      "revenue": 376000
      },
      {
       "name": "Giờ Vip",
-      "qty": 2,
-      "revenue": 150750
+      "qty": 3,
+      "revenue": 211500
      }
     ],
     "name": "Giờ chơi",
-    "qty": 6,
-    "revenue": 390750
+    "qty": 9,
+    "revenue": 587500
    },
    {
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 2,
-      "revenue": 58000
+      "qty": 4,
+      "revenue": 116000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 2,
-    "revenue": 58000
+    "qty": 4,
+    "revenue": 116000
    },
    {
     "items": [
@@ -138,14 +138,19 @@
       "revenue": 16000
      },
      {
+      "name": "Boncha Yuzu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
       "name": "Sting Vàng",
       "qty": 1,
       "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 7,
-    "revenue": 108000
+    "qty": 8,
+    "revenue": 124000
    },
    {
     "items": [
@@ -171,30 +176,30 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 4,
-      "revenue": 240000
+      "qty": 6,
+      "revenue": 376000
      },
      {
       "name": "Giờ Vip",
-      "qty": 2,
-      "revenue": 150750
+      "qty": 3,
+      "revenue": 211500
      }
     ],
     "name": "Giờ chơi",
-    "qty": 6,
-    "revenue": 390750
+    "qty": 9,
+    "revenue": 587500
    },
    {
     "items": [
      {
       "name": "Cơ Thuê",
-      "qty": 2,
-      "revenue": 58000
+      "qty": 4,
+      "revenue": 116000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 2,
-    "revenue": 58000
+    "qty": 4,
+    "revenue": 116000
    },
    {
     "items": [
@@ -229,14 +234,19 @@
       "revenue": 16000
      },
      {
+      "name": "Boncha Yuzu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
       "name": "Sting Vàng",
       "qty": 1,
       "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 7,
-    "revenue": 108000
+    "qty": 8,
+    "revenue": 124000
    },
    {
     "items": [
