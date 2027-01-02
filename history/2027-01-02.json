@@ -20,6 +20,10 @@
   "revenue": 818000
  },
  "month": {
+  "label": "Tháng 01/2027 lũy kế",
+  "revenue": 13129250,
+  "invoices": 137,
+  "note": "Tính đến hết ngày vận hành 02/01/2027",
   "daily": [
    {
     "date": "01/01",
@@ -29,22 +33,18 @@
     "date": "02/01",
     "revenue": 5687250
    }
-  ],
-  "invoices": 137,
-  "label": "Tháng 01/2027 lũy kế",
-  "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 13129250
+  ]
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 00:06 ngày 03/01/2027: ngày vận hành 02/01 5.687.250đ/60 HĐ/145 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 1.798.250đ/21 HĐ/46 món; giảm giá 0đ. Chưa hoàn tất 8 đơn/622.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 13.129.250đ/137 HĐ.",
+ "source_note": "Quét live 00:12 ngày 03/01/2027: ngày vận hành 02/01 5.687.250đ/60 HĐ/145 món không đổi so với 00:06; Ca 1 chốt 3.889.000đ/39/99, Ca 2 1.798.250đ/21 HĐ/46 món; giảm giá 0đ. Chưa hoàn tất 8 đơn/622.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 13.129.250đ/137 HĐ.",
  "totals": {
   "invoices": 60,
   "items": 145,
   "revenue": 5687250
  },
  "unpaid": {
-  "checked_at": "00:09 ngày 03/01/2027",
+  "checked_at": "00:15 ngày 03/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
@@ -73,7 +73,7 @@
    "total": 622250
   }
  },
- "updated_label": "Quét live 00:06 ngày 03/01/2027",
+ "updated_label": "Quét live 00:12 ngày 03/01/2027",
  "views": {
   "ca1": [
    {
