@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 6,
-  "items": 10,
-  "revenue": 444750
+  "invoices": 13,
+  "items": 29,
+  "revenue": 1133000
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2027-01-02",
  "day_label": "Thứ bảy, 02/01/2027",
  "drinks": {
-  "qty": 38,
-  "revenue": 578000
+  "qty": 48,
+  "revenue": 721000
  },
  "month": {
   "daily": [
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 4333750
+    "revenue": 5022000
    }
   ],
-  "invoices": 122,
+  "invoices": 129,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 11775750
+  "revenue": 12464000
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 21:28 ngày 02/01/2027: ngày 4.333.750đ/45 HĐ/109 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 444.750đ/6 HĐ/10 món; giảm giá 0đ. Chưa hoàn tất 10 đơn/636.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 11.775.750đ/122 HĐ.",
+ "source_note": "Quét live 22:10 ngày 02/01/2027: ngày 5.022.000đ/52 HĐ/128 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 1.133.000đ/13 HĐ/29 món; giảm giá 0đ. Chưa hoàn tất 6 đơn/486.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 12.464.000đ/129 HĐ.",
  "totals": {
-  "invoices": 45,
-  "items": 109,
-  "revenue": 4333750
+  "invoices": 52,
+  "items": 128,
+  "revenue": 5022000
  },
  "unpaid": {
-  "checked_at": "21:30 ngày 02/01/2027",
+  "checked_at": "22:12 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 10,
-     "total": 636000
+     "count": 6,
+     "total": 486000
     },
     {
      "channel": "Mang đi",
@@ -69,11 +69,11 @@
      "total": 0
     }
    ],
-   "count": 10,
-   "total": 636000
+   "count": 6,
+   "total": 486000
   }
  },
- "updated_label": "Quét live 21:28 ngày 02/01/2027",
+ "updated_label": "Quét live 22:10 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
@@ -232,45 +232,106 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 3,
-      "revenue": 196000
+      "qty": 6,
+      "revenue": 440000
      },
      {
       "name": "Giờ Vip",
-      "qty": 3,
-      "revenue": 186750
+      "qty": 5,
+      "revenue": 432000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 6,
-    "revenue": 382750
+    "qty": 11,
+    "revenue": 872000
    },
    {
     "items": [
+     {
+      "name": "Bài",
+      "qty": 1,
+      "revenue": 10000
+     }
+    ],
+    "name": "Dịch vụ",
+    "qty": 1,
+    "revenue": 10000
+   },
+   {
+    "items": [
+     {
+      "name": "Number One",
+      "qty": 3,
+      "revenue": 48000
+     },
+     {
+      "name": "Bò Húc",
+      "qty": 2,
+      "revenue": 34000
+     },
+     {
+      "name": "Sting Vàng",
+      "qty": 2,
+      "revenue": 30000
+     },
+     {
+      "name": "Nước Lọc",
+      "qty": 2,
+      "revenue": 20000
+     },
+     {
+      "name": "Nutri Dâu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
+      "name": "Latte Socola",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
+      "name": "Latte Hỗn Hợp Dâu",
+      "qty": 1,
+      "revenue": 16000
+     },
      {
       "name": "ICE Trà Đào",
       "qty": 1,
       "revenue": 15000
      },
      {
-      "name": "Number One",
+      "name": "Tiền Hải Ngọt",
       "qty": 1,
-      "revenue": 16000
-     },
-     {
-      "name": "Sting Vàng",
-      "qty": 1,
-      "revenue": 15000
-     },
-     {
-      "name": "Latte Hỗn Hợp Dâu",
-      "qty": 1,
-      "revenue": 16000
+      "revenue": 10000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 4,
-    "revenue": 62000
+    "qty": 14,
+    "revenue": 205000
+   },
+   {
+    "items": [
+     {
+      "name": "Bimbim Oishi",
+      "qty": 2,
+      "revenue": 16000
+     }
+    ],
+    "name": "Đồ Ăn",
+    "qty": 2,
+    "revenue": 16000
+   },
+   {
+    "items": [
+     {
+      "name": "SG Dưa Lưới",
+      "qty": 1,
+      "revenue": 30000
+     }
+    ],
+    "name": "Thuốc Lá",
+    "qty": 1,
+    "revenue": 30000
    }
   ],
   "ca_ngay": [
@@ -278,18 +339,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 22,
-      "revenue": 1774000
+      "qty": 25,
+      "revenue": 2018000
      },
      {
       "name": "Giờ Vip",
-      "qty": 19,
-      "revenue": 1419750
+      "qty": 21,
+      "revenue": 1665000
      }
     ],
     "name": "Giờ chơi",
-    "qty": 41,
-    "revenue": 3193750
+    "qty": 46,
+    "revenue": 3683000
    },
    {
     "items": [
@@ -300,13 +361,13 @@
      },
      {
       "name": "Bài",
-      "qty": 2,
-      "revenue": 20000
+      "qty": 3,
+      "revenue": 30000
      }
     ],
     "name": "Dịch vụ",
-    "qty": 6,
-    "revenue": 136000
+    "qty": 7,
+    "revenue": 146000
    },
    {
     "items": [
@@ -342,28 +403,28 @@
      },
      {
       "name": "Nutri Dâu",
-      "qty": 1,
-      "revenue": 16000
+      "qty": 2,
+      "revenue": 32000
      },
      {
       "name": "Nước Lọc",
-      "qty": 4,
-      "revenue": 40000
+      "qty": 6,
+      "revenue": 60000
      },
      {
       "name": "Bò Húc",
-      "qty": 11,
-      "revenue": 187000
+      "qty": 13,
+      "revenue": 221000
      },
      {
       "name": "Tiền Hải Ngọt",
-      "qty": 1,
-      "revenue": 10000
+      "qty": 2,
+      "revenue": 20000
      },
      {
       "name": "Latte Socola",
-      "qty": 3,
-      "revenue": 48000
+      "qty": 4,
+      "revenue": 64000
      },
      {
       "name": "Warriod Dâu",
@@ -377,8 +438,8 @@
      },
      {
       "name": "Number One",
-      "qty": 2,
-      "revenue": 32000
+      "qty": 4,
+      "revenue": 64000
      },
      {
       "name": "Boncha Yuzu",
@@ -387,8 +448,8 @@
      },
      {
       "name": "Sting Vàng",
-      "qty": 2,
-      "revenue": 30000
+      "qty": 3,
+      "revenue": 45000
      },
      {
       "name": "Latte Hỗn Hợp Dâu",
@@ -397,20 +458,20 @@
      }
     ],
     "name": "Đồ Uống",
-    "qty": 38,
-    "revenue": 578000
+    "qty": 48,
+    "revenue": 721000
    },
    {
     "items": [
      {
       "name": "Bimbim Oishi",
-      "qty": 12,
-      "revenue": 96000
+      "qty": 14,
+      "revenue": 112000
      }
     ],
     "name": "Đồ Ăn",
-    "qty": 12,
-    "revenue": 96000
+    "qty": 14,
+    "revenue": 112000
    },
    {
     "items": [
@@ -421,13 +482,13 @@
      },
      {
       "name": "SG Dưa Lưới",
-      "qty": 9,
-      "revenue": 270000
+      "qty": 10,
+      "revenue": 300000
      }
     ],
     "name": "Thuốc Lá",
-    "qty": 12,
-    "revenue": 330000
+    "qty": 13,
+    "revenue": 360000
    }
   ]
  }
