@@ -7,17 +7,17 @@
  },
  "ca2": {
   "closed": false,
-  "invoices": 13,
-  "items": 29,
-  "revenue": 1133000
+  "invoices": 16,
+  "items": 36,
+  "revenue": 1475750
  },
  "costs": {},
  "costs_updated_label": "Chưa nhập giá vốn trên Sapo — quét ngày 10/11/2026 mới 2/70 món có giá vốn.",
  "day": "2027-01-02",
  "day_label": "Thứ bảy, 02/01/2027",
  "drinks": {
-  "qty": 48,
-  "revenue": 721000
+  "qty": 51,
+  "revenue": 767000
  },
  "month": {
   "daily": [
@@ -27,31 +27,31 @@
    },
    {
     "date": "02/01",
-    "revenue": 5022000
+    "revenue": 5364750
    }
   ],
-  "invoices": 129,
+  "invoices": 132,
   "label": "Tháng 01/2027 lũy kế",
   "note": "Tính đến hết ngày vận hành 02/01/2027",
-  "revenue": 12464000
+  "revenue": 12806750
  },
  "provisional": false,
  "schema": 1,
- "source_note": "Quét live 22:10 ngày 02/01/2027: ngày 5.022.000đ/52 HĐ/128 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 1.133.000đ/13 HĐ/29 món; giảm giá 0đ. Chưa hoàn tất 6 đơn/486.000đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 12.464.000đ/129 HĐ.",
+ "source_note": "Quét live 22:42 ngày 02/01/2027: ngày 5.364.750đ/55 HĐ/135 món; Ca 1 chốt 3.889.000đ/39/99, Ca 2 1.475.750đ/16 HĐ/36 món; giảm giá 0đ. Chưa hoàn tất 7 đơn/508.250đ tại bàn; chờ xác nhận/ghi nợ 0. Tháng 01/2027 lũy kế 12.806.750đ/132 HĐ.",
  "totals": {
-  "invoices": 52,
-  "items": 128,
-  "revenue": 5022000
+  "invoices": 55,
+  "items": 135,
+  "revenue": 5364750
  },
  "unpaid": {
-  "checked_at": "22:12 ngày 02/01/2027",
+  "checked_at": "22:43 ngày 02/01/2027",
   "orders": [],
   "unfinished": {
    "channels": [
     {
      "channel": "Tại bàn",
-     "count": 6,
-     "total": 486000
+     "count": 7,
+     "total": 508250
     },
     {
      "channel": "Mang đi",
@@ -69,11 +69,11 @@
      "total": 0
     }
    ],
-   "count": 6,
-   "total": 486000
+   "count": 7,
+   "total": 508250
   }
  },
- "updated_label": "Quét live 22:10 ngày 02/01/2027",
+ "updated_label": "Quét live 22:42 ngày 02/01/2027",
  "views": {
   "ca1": [
    {
@@ -232,18 +232,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 6,
-      "revenue": 440000
+      "qty": 7,
+      "revenue": 442000
      },
      {
       "name": "Giờ Vip",
-      "qty": 5,
-      "revenue": 432000
+      "qty": 8,
+      "revenue": 726750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 11,
-    "revenue": 872000
+    "qty": 15,
+    "revenue": 1168750
    },
    {
     "items": [
@@ -303,11 +303,26 @@
       "name": "Tiền Hải Ngọt",
       "qty": 1,
       "revenue": 10000
+     },
+     {
+      "name": "Boncha Yuzu",
+      "qty": 1,
+      "revenue": 16000
+     },
+     {
+      "name": "O độ",
+      "qty": 1,
+      "revenue": 15000
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 14,
-    "revenue": 205000
+    "qty": 17,
+    "revenue": 251000
    },
    {
     "items": [
@@ -339,18 +354,18 @@
     "items": [
      {
       "name": "Giờ Thường",
-      "qty": 25,
-      "revenue": 2018000
+      "qty": 26,
+      "revenue": 2020000
      },
      {
       "name": "Giờ Vip",
-      "qty": 21,
-      "revenue": 1665000
+      "qty": 24,
+      "revenue": 1959750
      }
     ],
     "name": "Giờ chơi",
-    "qty": 46,
-    "revenue": 3683000
+    "qty": 50,
+    "revenue": 3979750
    },
    {
     "items": [
@@ -393,8 +408,8 @@
      },
      {
       "name": "O độ",
-      "qty": 1,
-      "revenue": 15000
+      "qty": 2,
+      "revenue": 30000
      },
      {
       "name": "ICE Trà Đào",
@@ -443,8 +458,8 @@
      },
      {
       "name": "Boncha Yuzu",
-      "qty": 2,
-      "revenue": 32000
+      "qty": 3,
+      "revenue": 48000
      },
      {
       "name": "Sting Vàng",
@@ -455,11 +470,16 @@
       "name": "Latte Hỗn Hợp Dâu",
       "qty": 1,
       "revenue": 16000
+     },
+     {
+      "name": "Latte Mãng Cầu",
+      "qty": 1,
+      "revenue": 15000
      }
     ],
     "name": "Đồ Uống",
-    "qty": 48,
-    "revenue": 721000
+    "qty": 51,
+    "revenue": 767000
    },
    {
     "items": [
